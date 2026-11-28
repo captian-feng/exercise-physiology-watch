@@ -1054,5 +1054,6 @@
       }
     }
   ],
-  "note": "pending abstract queue"
+  "note": "pending abstract queue",
+  "retry": 2
 }
