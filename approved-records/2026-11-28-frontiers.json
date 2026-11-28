@@ -1,0 +1,301 @@
+{
+  "records": [
+    {
+      "doi": "10.3389/fspor.2026.2049534",
+      "pmid": "",
+      "title": "Load Control in Comparisons of Hypoxic and Normoxic Exercise Training: A Systematic Review and Meta-Analysis",
+      "zh_title": "低氧与常氧运动训练比较中的负荷控制：系统综述与Meta分析",
+      "zh_abstract": "背景：以前的综合通常将低氧训练与常氧训练作为单一比较，对运动期间控制的负荷尺寸的考虑有限。这篇综述区分了内部强度指导和外部工作率指导的处方，以量化外部工作率、训练期间的生理反应和长期适应的差异。方法：对 PubMed/MEDLINE、Embase、Web of Science 核心合集、Scopus 和 Cochrane CENTRAL 进行检索，检索时间从最初到 2026 年 8 月 18 日。重复低氧和常氧运动训练的随机试验根据用于指导处方的主要负荷维度进行分类。使用均值比 (RoM)、使用变化分数 Hedges g 的训练适应、训练心率 (HR)、通过脉搏血氧饱和度测量的外周血氧饱和度 (SpO2) 以及使用均值差的心率储备百分比 (%HRR) 来总结外部工作率。使用带有 REML 估计和 Hartung-Knapp 调整的随机效应模型，并使用 GRADE 评估证据的确定性。结果：43 份报告符合系统审查标准，11 份独立研究，所有这些都使用常压缺氧，有助于至少一种定量合成。在内部强度引导的初步分析（5 个随机对照试验）中，缺氧情况下平均户外工作率降低 14.5%（RoM 0.855，95% CI 0.783–0.933；I² = 22.6%），95% 预测区间为 0.751–0.972。最大摄氧量/峰值摄氧量、体重、HOMA-IR 和 LDL-C 的 95% CI 均穿过零值。在外部工作率指导研究（4 个随机对照试验）中，实现的工作率没有显示明显的组间差异（RoM 1.024，95% CI 0.928-1.130；I²=0%）。在这些条件下，缺氧使平均训练 HR 增加 8.67 bpm，%HRR 增加 8.80 个百分点，而 SpO2 降低 11.74 个百分点。各种结果的证据质量较低或非常低。结论：常压低氧训练与常氧训练的解释取决于处方控制的负荷维度。当内部强度为目标时，缺氧情况下的平均外部做功率较低，而大致可比的外部做功在缺氧情况下会引起较高的心率反应和较低的 SpO2。目前的证据不足以在缺氧条件下观察到的较低外部工作率下建立等效的长期适应。系统审评注册：PROSPERO CRD420261515217。",
+      "article_type": "系统综述与证据整合",
+      "topic": "心肺与整合生理",
+      "first_seen": "2026-11-28",
+      "article": {
+        "doi": "10.3389/fspor.2026.2049534",
+        "pmid": "",
+        "title": "Load Control in Comparisons of Hypoxic and Normoxic Exercise Training: A Systematic Review and Meta-Analysis",
+        "author": "",
+        "date": "2026-11-28",
+        "type": "系统综述与证据整合",
+        "venue": "Frontiers in Sports and Active Living（运动与积极生活前沿）",
+        "journal": "Frontiers in Sports and Active Living（运动与积极生活前沿）",
+        "url": "https://doi.org/10.3389/fspor.2026.2049534",
+        "sources": [
+          "Frontiers"
+        ],
+        "topics": [
+          "心肺与整合生理"
+        ]
+      }
+    },
+    {
+      "doi": "10.3389/fphys.2026.2006591",
+      "pmid": "",
+      "title": "Lower-Limb Neuromuscular Asymmetry and Athletic Performance in Soccer and Futsal Players: A Systematic Review and Multilevel Meta-Analysis",
+      "zh_title": "足球及五人制足球运动员下肢神经肌肉不对称性与运动表现：系统综述与多层Meta分析",
+      "zh_abstract": "背景：左右下肢神经肌肉不对称在足球运动员中很常见，但其与短跑、跳跃和变向表现的关联仍然不一致。先前的研究经常报告同一队列中的多个相关结果，而传统的两级荟萃分析可能会低估参数的不确定性。\n目的：通过对 21 项研究和 505 个效应量进行多层次荟萃分析，量化足球和五人制足球运动员下肢神经肌肉不对称性与运动表现之间的关联，并检查不对称域、表现结果、年龄、性别和竞技水平的调节作用。\n方法：从开始到 2026 年 11 月 15 日检索六个来源（PubMed、Web of Science、Embase、SPORTDiscus、Scopus 和 Cochrane 图书馆），没有出版年份限制；英文报告符合条件。在 2,474 条记录中，删除重复后仍保留 1,090 条；评估了 43 份全文，纳入了 21 项贡献 505 个效应量的研究。相关性被定向协调，Fisher-z 通过相关多级模型和 CR2 稳健推理进行转换和分析；确定性of 证据按 GRADE 评级。\n结果：在 21 项研究和 505 个效应中，相关工作模型得出 r = -0.122（95% CR2 CI -0.232 至 -0.009；P = 0.036）。性能域调节器测试没有检测到差异（P = 0.733），并且不对称域综合测试的分母 df 约为 1，并且不进行解释。排除来自同一测试的不对称性和性能的效应大小，得出 r = -0.132（-0.234 至 -0.028）。总体关联的证据质量较低，大多数特定结果估计的证据质量也非常低。\n结论：下肢神经肌肉不对称与足球和五人制足球运动员的运动表现稍差相关（r = -0.122），水平跳跃和冲刺表现的信号最一致。这些数据不支持因果推理或个人重返运动的决定，并且表现类别之间的差异仍未解决。",
+      "article_type": "系统综述与证据整合",
+      "topic": "力量与肌肉适应",
+      "first_seen": "2026-11-28",
+      "article": {
+        "doi": "10.3389/fphys.2026.2006591",
+        "pmid": "",
+        "title": "Lower-Limb Neuromuscular Asymmetry and Athletic Performance in Soccer and Futsal Players: A Systematic Review and Multilevel Meta-Analysis",
+        "author": "",
+        "date": "2026-11-28",
+        "type": "系统综述与证据整合",
+        "venue": "Frontiers in Physiology（生理学前沿）",
+        "journal": "Frontiers in Physiology（生理学前沿）",
+        "url": "https://doi.org/10.3389/fphys.2026.2006591",
+        "sources": [
+          "Frontiers"
+        ],
+        "topics": [
+          "力量与肌肉适应"
+        ]
+      }
+    },
+    {
+      "doi": "10.3389/fspor.2026.1954632",
+      "pmid": "",
+      "title": "Biomechanical Responses to Rolling Resistance and Treadmill Speed during Double Poling",
+      "zh_title": "双杖推进运动中滚动阻力及跑台速度引起的生物力学反应",
+      "zh_abstract": "背景：在雪上进行双撑（DP）时，撑杆提供推进力，而滑雪板通常保持与雪接触。滑雪-雪摩擦可能会影响滑雪者如何协调撑杆与滑雪和身体运动，但这些反应仍然没有得到充分描述。我们使用跑步机滚轴滑雪研究了这些适应性。\n\n方法：八名优秀的男性越野滑雪运动员在三种滚动阻力 (RR) 水平和三种速度下进行跑步机 DP。杆力和三维运动学记录产生了两个杆上的前杆力之和、循环平均前杆功率、关节和节段角度以及相对于跑步机带的质心（CoM）行程。我们使用线性混合效应模型和统计参数映射（SPM）。\n\n结果：平均速度情况下，最高 RR 处的峰值和平均前杆力以及前向冲力大于两个较低水平处的。所有三个 RR 级别的循环平均前极功率均不同，并随着 RR 的增加而增加。更高的 RR 缩短了周期和恢复时间，并减少了恢复期间的 CoM 行程。极化时间和极化过程中的 CoM 行程没有显示出显着的 RR 影响。更高的速度缩短d 周期和极化时间以及增加的前极力、功率和极化阶段 CoM 行程。不同速度的向前冲量也不同。较高的 RR 增加了水平滑雪和垂直 CoM 位移范围以及臀部和膝盖角度范围，并减少了肘部角度范围。对于躯干倾斜范围或水平 CoM 位移范围，没有检测到显着的 RR 效应。没有检测到显着的 RR × 速度交互作用。 SPM 识别出极化过程中前杆力的差异以及延伸到恢复过程中的运动学差异。\n\n结论：在规定的跑步机速度下，较高的 RR 会改变滑雪杖的推进、恢复以及滑雪和身体运动。轮询持续时间和 CoM 行程提供了有关速度响应的补充信息。在比较生物力学测量值或选择训练设备时，应考虑轮滑 RR。",
+      "article_type": "原创研究",
+      "topic": "力量与肌肉适应",
+      "first_seen": "2026-11-28",
+      "article": {
+        "doi": "10.3389/fspor.2026.1954632",
+        "pmid": "",
+        "title": "Biomechanical Responses to Rolling Resistance and Treadmill Speed during Double Poling",
+        "author": "",
+        "date": "2026-11-28",
+        "type": "原创研究",
+        "venue": "Frontiers in Sports and Active Living（运动与积极生活前沿）",
+        "journal": "Frontiers in Sports and Active Living（运动与积极生活前沿）",
+        "url": "https://doi.org/10.3389/fspor.2026.1954632",
+        "sources": [
+          "Frontiers"
+        ],
+        "topics": [
+          "力量与肌肉适应"
+        ]
+      }
+    },
+    {
+      "doi": "10.3389/fspor.2026.1997088",
+      "pmid": "",
+      "title": "Effects of different fatigue protocols on lower-Limb kinematics and muscle activation during single-leg landing in elite badminton players",
+      "zh_title": "不同疲劳诱导方案对优秀羽毛球运动员单腿落地时下肢运动学及肌肉激活的影响",
+      "zh_abstract": "背景：疲劳可能会改变着陆控制，但其影响可能取决于其产生的方式。这项研究将代谢驱动的疲劳方案与特定运动的多向方案在精英羽毛球运动员单腿落地时的下肢运动学和肌肉激活方面进行了比较。方法：12 名优秀羽毛球运动员在两种条件下完成基线和疲劳后测试。代谢驱动的疲劳是使用 Yo-Yo 间歇性恢复测试 1 级诱发的，该测试在连续两次未能达到要求的线后终止，而运动特定的多向疲劳是使用个性化修改的六边形敏捷性测试诱发的，该测试涉及重复的羽毛球特定多向运动。记录羽毛球跳杀后落地时左前脚初次接触前 20 毫秒至后 80 毫秒的关节运动学和表面肌电图。比较不同条件下的关节运动范围 (ROM) 和 MVC 标准化肌肉激活。结果：观察到 ROM 存在显着的疲劳 × 关节 × 角度交互作用（F = 5.820，p = 0.002，η²p = 0.125），条件间差异为髋关节内收-外展、膝关节屈曲-伸展、膝关节内收-外展以及踝关节整体活动度（全部 p < 0.05）。肌肉激活显示出显着的疲劳×肌肉相互作用（F = 3.21，p = 0.027，η²p = 0.186）。在特定运动的多向疲劳下，股直肌和腓肠肌外侧激活程度更高。结论：这两种方案产生了不同的下肢着陆反应。因此，在评估羽毛球运动员的着地控制和设计体能策略时，应考虑特定于疲劳的任务要求。",
+      "article_type": "原创研究",
+      "topic": "力量与肌肉适应",
+      "first_seen": "2026-11-28",
+      "article": {
+        "doi": "10.3389/fspor.2026.1997088",
+        "pmid": "",
+        "title": "Effects of different fatigue protocols on lower-Limb kinematics and muscle activation during single-leg landing in elite badminton players",
+        "author": "",
+        "date": "2026-11-28",
+        "type": "原创研究",
+        "venue": "Frontiers in Sports and Active Living（运动与积极生活前沿）",
+        "journal": "Frontiers in Sports and Active Living（运动与积极生活前沿）",
+        "url": "https://doi.org/10.3389/fspor.2026.1997088",
+        "sources": [
+          "Frontiers"
+        ],
+        "topics": [
+          "力量与肌肉适应"
+        ]
+      }
+    },
+    {
+      "doi": "10.3389/fphys.2026.1996900",
+      "pmid": "",
+      "title": "Readiness decay and re-warm-up across competition intervals: a mechanism-based time-course framework",
+      "zh_title": "竞赛间歇期间运动准备状态衰减与再次热身：基于生理机制的时间进程框架",
+      "zh_abstract": "热身的好处是短暂的，但比赛和训练会带来十分钟到一个多小时的被动间隔：开始过渡、半场休息、替补替补的替补时间、多场比赛以及训练之间的休息。早期的综合仅限于单一运动，或者没有为每项益处计时。这篇叙述性评论将每种机制的衰退放在一个概念时间轴上，并询问给定的间隔、环境和运动员消除了什么以及恢复什么。肌肉温度是唯一重复测量并与表现相匹配的因素。每休息一分钟，温度就会下降约 0.1°C，相当于实验室研究中每度的速率相关功率的 3% 到 6%，而一项竞技足球半场研究观察到每度冲刺下降约 1%，这代表了特定于研究的观察结果，而不是经过验证或可概括的系数。激活后性能增强在调节活动后 4 至 12 分钟达到峰值，并与温度曲线重叠。代谢启动主要与耐力有关，摄氧动力学的持续变化本身并不能产生持久的增力作用。时间跨被动间隔的心理准备过程仍然没有得到充分的表征。被动热维持保持了核心温度，并且在大多数试验中保持了峰值功率。在实验室和模拟试验中，最后几分钟进行 1 分钟的接近最大强度的活动或 3 分钟的低至中等强度的活动可以恢复冲刺和跳跃的表现，但会消耗体力，而在橄榄球联盟中，将热量维持与活动结合起来的效果优于单独进行的任何一种。在炎热天气下，在间歇期降温是一种看似合理但未经测试的重新升温替代方案。寒冷会加速肌肉温度的下降。女性和青少年的反应方向相同，但幅度不确定，基于运动员自己的热身后基线的触发是一个尚未得到验证的假设。由此产生的实用框架是临时的。它根据证据的数量、独立性和一致性而不是确定性为每个选项分配一个证据类别（类别 A 到 C），并标记其设置。这些证据仍然是基于实验室的、男性的，并且集中在少数研究小组中，并且该框架需要针对特定​​运动和运动员的验证。",
+      "article_type": "原创研究",
+      "topic": "其他或题名信息不足",
+      "first_seen": "2026-11-28",
+      "article": {
+        "doi": "10.3389/fphys.2026.1996900",
+        "pmid": "",
+        "title": "Readiness decay and re-warm-up across competition intervals: a mechanism-based time-course framework",
+        "author": "",
+        "date": "2026-11-28",
+        "type": "原创研究",
+        "venue": "Frontiers in Physiology（生理学前沿）",
+        "journal": "Frontiers in Physiology（生理学前沿）",
+        "url": "https://doi.org/10.3389/fphys.2026.1996900",
+        "sources": [
+          "Frontiers"
+        ],
+        "topics": [
+          "其他或题名信息不足"
+        ]
+      }
+    },
+    {
+      "doi": "10.3389/fphys.2026.1958509",
+      "pmid": "",
+      "title": "Effects of Blood Flow Restriction Combined with Small-Sided Games Training on Soccer-Specific Performance and Fatigue-Related Responses: A Randomized Controlled Trial",
+      "zh_title": "血流限制结合小场地比赛训练对足球专项表现及疲劳相关反应的影响：随机对照试验",
+      "zh_abstract": "在疲劳状态下保持生理稳定性和足球特有的表现对于比赛表现至关重要，但增强抗疲劳能力的有效运动训练策略仍然有限。本研究调查了血流限制与小场比赛训练（SSG+BFR）相结合是否可以诱导生理适应并提高足球运动员的抗疲劳足球表现。 40 名年轻男子足球运动员被随机分配到 SSG+BFR 组或 SSG 组，进行为期 6 周的干预。在标准化的 51 分钟改良拉夫堡间歇性穿梭测试后立即进行干预前和干预后评估。结果测量包括拉夫堡足球通过测试（LSPT）总分、绕桩运球和射门时间、血乳酸、血氨、感知用力等级、斯特鲁干扰效应、30米冲刺时间和反向运动跳跃高度。与SSG组相比，SSG+BFR组在干预后在LSPT和绕回运球和投篮表现方面表现出更大的改善。还观察到血乳酸、血氨、血氧饱和度等方面存在显着的组×时间交互作用。受力、斯特鲁干扰、30 米冲刺时间和反向运动跳跃高度。这些发现表明，SSG+BFR 可能比传统的 SSG 训练更有效地在疲劳条件下保持足球特定的技术和身体表现。",
+      "article_type": "原创研究",
+      "topic": "其他或题名信息不足",
+      "first_seen": "2026-11-28",
+      "article": {
+        "doi": "10.3389/fphys.2026.1958509",
+        "pmid": "",
+        "title": "Effects of Blood Flow Restriction Combined with Small-Sided Games Training on Soccer-Specific Performance and Fatigue-Related Responses: A Randomized Controlled Trial",
+        "author": "",
+        "date": "2026-11-28",
+        "type": "原创研究",
+        "venue": "Frontiers in Physiology（生理学前沿）",
+        "journal": "Frontiers in Physiology（生理学前沿）",
+        "url": "https://doi.org/10.3389/fphys.2026.1958509",
+        "sources": [
+          "Frontiers"
+        ],
+        "topics": [
+          "其他或题名信息不足"
+        ]
+      }
+    },
+    {
+      "doi": "10.3389/fphys.2026.1997479",
+      "pmid": "",
+      "title": "Neck-Specific Training Is Associated with Cervical Endurance but Not Maximal Strength in Athletes and Para-Athletes",
+      "zh_title": "颈部专项训练与运动员及残疾人运动员颈部肌肉耐力相关，但与最大力量无明确关联",
+      "zh_abstract": "背景：针对颈部的锻炼被广泛纳入运动调节、康复和头颈风险管理中。然而，报告颈部训练并不能确定运动员的颈部功能能力，最大力量和肌肉耐力可能与训练暴露表现出不同的关联。\n目的：在调整年龄、体重指数（BMI）和运动领域后，检查自我报告的颈部特定训练与最大颈部力量和屈肌耐力的关系。\n方法：这项横断面研究包括 195 名成年男性，他们来自加速运动、接触运动、目标运动、残疾人运动和身体活动对照。通过结构化访谈确定了颈部特定培训（是/否）。结果是最大等长颈部屈肌和伸肌力量以及颈部屈肌耐力。分析包括未调整的比较、多变量回归和排除残疾人运动员的敏感性分析、应用异方差稳健（HC3）标准误、对数转换耐力和不同的人体测量调整。\n结果：55 名参与者 (28.2%) 报告了颈部特定训练。在未经调整的比较中，平均屈肌 e那些报告训练的人的耐力更高（3.76 分钟 vs 2.51 分钟；Holm 调整 p=0.010），而最大力量没有显着差异。调整后，训练与更大的屈肌耐力相关（β=1.25 分钟，95% CI [0.67, 1.84]，p<0.001；ΔR²=0.079），但未检测到与最大屈肌或伸肌力量存在显着关联。在排除残障运动员后（β=1.37 分钟，95% CI [0.77, 1.97]，p<0.001；ΔR²=0.099）并且在 HC3 推断下（95% CI [0.49, 2.01]，p=0.0014），耐力关联仍然存在。在对数尺度上，训练组的几何平均耐力高出约 41%（exp[β]=1.41；HC3 p=0.00042）。结果对于替代人体测量调整和排除三个有影响的观察结果是稳健的（β=0.78 分钟；HC3 p=0.006）。\n结论：自我报告的颈部特定训练与更大的屈肌耐力相关，但与最大颈部力量没有显着相关。这些横断面研究结果并未建立因果关系，并表明颈椎耐力和最大力量应单独评估，而不是从自我报告的训练暴露中推断。",
+      "article_type": "原创研究",
+      "topic": "力量与肌肉适应",
+      "first_seen": "2026-11-28",
+      "article": {
+        "doi": "10.3389/fphys.2026.1997479",
+        "pmid": "",
+        "title": "Neck-Specific Training Is Associated with Cervical Endurance but Not Maximal Strength in Athletes and Para-Athletes",
+        "author": "",
+        "date": "2026-11-28",
+        "type": "原创研究",
+        "venue": "Frontiers in Physiology（生理学前沿）",
+        "journal": "Frontiers in Physiology（生理学前沿）",
+        "url": "https://doi.org/10.3389/fphys.2026.1997479",
+        "sources": [
+          "Frontiers"
+        ],
+        "topics": [
+          "力量与肌肉适应"
+        ]
+      }
+    },
+    {
+      "doi": "10.3389/fphys.2026.2042373",
+      "pmid": "",
+      "title": "PPAR-Related Signaling Across Exercise Modalities in Metabolic Dysfunction-Associated Steatotic Liver Disease: A Critical Narrative Review",
+      "zh_title": "代谢功能障碍相关脂肪性肝病中不同运动方式的PPAR相关信号通路：批判性叙述综述",
+      "zh_abstract": "代谢功能障碍相关的脂肪肝病 (MASLD) 是由脂质通量改变、胰岛素抵抗以及肝脏、脂肪组织和骨骼肌代谢灵活性受损引起的。结构化运动可减少肝脏脂肪变性，但不同的运动模式是否会招募不同的过氧化物酶体增殖物激活受体（PPAR）网络仍悬而未决。这篇重要的叙述性评论比较了不同运动方式的人类结果，并评估了肝脏、脂肪组织和骨骼肌中 PPAR 信号传导的证据强度。我们区分关联发现、受体测定或协调靶基因反应的机制支持，以及证明 PPAR 依赖性的实验的因果证据。 MICT 拥有关于肝脏脂肪减少的最广泛的人类证据，并且与候选肝脏 PPARα、脂肪 PPARγ 和骨骼肌 PPARβ/δ 适应相关。 HIIT可以减少肝脏脂肪。将这种反应与 PPAR 信号传导联系起来的证据主要来自临床前研究。 RT 可改善肝脏脂肪、胰岛素敏感性、瘦体重和外周底物处理，但直接肝脏 PPAR 激活尚未建立避难所。尽管尚未确定相加或协同的分子效应，但联合训练可能会扩大全身适应能力。在各种模式中，AMPK-PGC-1α-PPAR 相关信号传导提供了一个合理的整合框架，但受体丰度或下游标记本身并不能建立因果关系。运动可以通过全身代谢和身体成分效应来补充 PPAR 靶向药物治疗，尽管肝脏特异性的临床协同作用尚未得到证实。未来的研究应使用标准化、剂量匹配的方案，并将组织分辨受体活性测定与代谢通量和多组学测量相结合，以确定 PPAR 信号传导是否对运动反应有因果关系，以及这些反应在人类 MASLD 的模式之间是否存在差异。",
+      "article_type": "系统综述与证据整合",
+      "topic": "营养、能量代谢与补剂",
+      "first_seen": "2026-11-28",
+      "article": {
+        "doi": "10.3389/fphys.2026.2042373",
+        "pmid": "",
+        "title": "PPAR-Related Signaling Across Exercise Modalities in Metabolic Dysfunction-Associated Steatotic Liver Disease: A Critical Narrative Review",
+        "author": "",
+        "date": "2026-11-28",
+        "type": "系统综述与证据整合",
+        "venue": "Frontiers in Physiology（生理学前沿）",
+        "journal": "Frontiers in Physiology（生理学前沿）",
+        "url": "https://doi.org/10.3389/fphys.2026.2042373",
+        "sources": [
+          "Frontiers"
+        ],
+        "topics": [
+          "营养、能量代谢与补剂"
+        ]
+      }
+    },
+    {
+      "doi": "10.3389/fspor.2026.1994463",
+      "pmid": "",
+      "title": "Associations between dryland and in-water biomechanical variables and performance in junior competitive surfers",
+      "zh_title": "青少年竞技冲浪运动员陆上及水中生物力学指标与运动表现的关联",
+      "zh_abstract": "本研究旨在比较具有不同竞技比赛得分的竞技冲浪者之间的旱地和水中生物力学变量，并探讨与表现的可能关联。将参加区域冲浪巡回赛（2024-2025赛季）的14名男性冲浪运动员（年龄16.7±1.4岁，身高173.9±5.9厘米，体重69.0±9.0公斤，臂展178.9±7.9厘米）根据竞技比赛得分分为第1组（G1，N = 6，≥1000分）和组别2（G2，N = 8，˂1000 点）。他们参加了两次会议来完成旱地和水中协议。旱地测试包括握力、膝盖到墙测试、核心耐力、反向运动跳跃和功能运动屏幕电池。水中评估是在他们的常规冲浪板上进行的，包括 3 x 25 m 最大冲刺划桨，以收集速度、划水频率、划水长度和划水指数，以及 30\" 系绳划桨，以确定峰值和平均划水力。与 G2（非显性 = 39.86 和显性 = 43.64 kgf）相比，G1 显示出更高的握力强度（非显性 = 39.86 和显性 = 43.64 kgf）。 33.68 和主导 = 34.35 kgf）。与 G2（峰值 = 220.07，平均值 = 118.01 N）相比，G1（峰值 = 270.48，平均值 = 145.58 N）中的 s 也更高。右手握力（ρ = 0.54）和平均划桨力（ρ = 0.61）是与竞技得分有中等关联的单一变量。可以得出的结论是，青少年冲浪的竞技表现似乎与更大的握力和划水力有关，这表明力量能力对竞技表现达到更高的指向分数有重要贡献。",
+      "article_type": "原创研究",
+      "topic": "其他或题名信息不足",
+      "first_seen": "2026-11-28",
+      "article": {
+        "doi": "10.3389/fspor.2026.1994463",
+        "pmid": "",
+        "title": "Associations between dryland and in-water biomechanical variables and performance in junior competitive surfers",
+        "author": "",
+        "date": "2026-11-28",
+        "type": "原创研究",
+        "venue": "Frontiers in Sports and Active Living（运动与积极生活前沿）",
+        "journal": "Frontiers in Sports and Active Living（运动与积极生活前沿）",
+        "url": "https://doi.org/10.3389/fspor.2026.1994463",
+        "sources": [
+          "Frontiers"
+        ],
+        "topics": [
+          "其他或题名信息不足"
+        ]
+      }
+    },
+    {
+      "doi": "10.3389/fspor.2026.1961263",
+      "pmid": "",
+      "title": "Performance and well-being factors for non-contact lower limb injury risk prediction in male elite football players: development and internal validation of a machine learning model",
+      "zh_title": "男性优秀足球运动员非接触性下肢损伤风险预测中的运动表现与健康状态因素：机器学习模型开发及内部验证",
+      "zh_abstract": "简介：非接触性下肢损伤是职业足球的一大负担；它们的多因素性质限制了传统方法的预测价值。将表现和健康指标整合到伤害风险预测模型中可以改善对伤害相关模式的识别。因此，本研究旨在基于常规收集的监测数据开发和内部验证非接触性下肢损伤的预测模型，并探索所包含预测因子的稳定性。方法：这项回顾性病例对照分析使用了来自一家比利时俱乐部的男性职业足球运动员的监测数据。训练负荷、感知劳累 (RPE)、自我报告的健康状况和睡眠持续时间是在 53 名球员发生非接触性韧带 (n=17) 和肌肉 (n=75) 损伤之前的 28 天窗口以及无损伤控制期 (n=39) 中提取的。设计了急性：慢性工作负载比率（ACWR）和偏差指标（DEV）。使用 SMOTE 和递归特征消除开发了针对韧带和肌肉损伤的单独正则化逻辑回归模型；所有预处理步骤都嵌套在留一玩家交叉验证中鉴定。性能（AUC、准确度、精确度、召回率、F1 分数、校准）通过玩家级别的引导程序以 95% CI 进行评估。使用引导选择频率评估预测变量的稳定性。结果：韧带（AUC 0.50；95% CI 0.31-0.68；准确度 0.56）和肌肉模型（AUC 0.49；95% CI 0.37-0.62；准确度 0.54）的交叉验证判别均处于机会水平，并且校准斜率接近于零（0.04 和 -0.04）表明预测概率不能推广到新模型。玩家。特征选择不稳定（1,000 个 bootstrap 样本中的选择频率≤75%）；冲刺距离 DEV 在两种模型中都是最常选择的。在交叉验证之前应用过采样、缩放和特征选择将表观 AUC 夸大到 0.62-0.77，说明数据泄漏。讨论：在这个单俱乐部数据集中，受伤前和无伤期之间的工作量、感知劳累和幸福感特征没有区别，并且个体特征的关联并不强健。鉴于回顾性病例对照设计和抽样依赖类别分布，该模型无法估计绝对的个人伤害风险。目前的研究结果并没有不支持使用此类模型进行个人伤害风险预测或个性化预防，并且它们强调了严格验证的必要性。在这些模型可以为实践提供信息之前，需要多俱乐部合作来获取更大的、针对特定伤病的数据集和可靠的统计分析。",
+      "article_type": "原创研究",
+      "topic": "力量与肌肉适应",
+      "first_seen": "2026-11-28",
+      "article": {
+        "doi": "10.3389/fspor.2026.1961263",
+        "pmid": "",
+        "title": "Performance and well-being factors for non-contact lower limb injury risk prediction in male elite football players: development and internal validation of a machine learning model",
+        "author": "",
+        "date": "2026-11-28",
+        "type": "原创研究",
+        "venue": "Frontiers in Sports and Active Living（运动与积极生活前沿）",
+        "journal": "Frontiers in Sports and Active Living（运动与积极生活前沿）",
+        "url": "https://doi.org/10.3389/fspor.2026.1961263",
+        "sources": [
+          "Frontiers"
+        ],
+        "topics": [
+          "力量与肌肉适应"
+        ]
+      }
+    },
+    {
+      "doi": "10.3389/fspor.2026.2036347",
+      "pmid": "",
+      "title": "Cardiovascular health as a potential mediator between physical activity and executive functions in prepubertal children: an exploratory cross-sectional study",
+      "zh_title": "心血管健康作为青春期前儿童身体活动与执行功能之间的潜在中介因素：探索性横断面研究",
+      "zh_abstract": "目的：研究青春期前儿童体力活动（PA）、心肺健康（CRF）和执行功能之间的关联，并确定 CRF 是否介导 PA 和认知表现之间的关系。设计：横断面研究 方法：74 名儿童（9.5 ± 0.9 岁）参与了这项横断面研究。连续 7 天使用加速度计客观评估 PA 和久坐行为。使用 20 米往返跑测试评估心肺健康 CRF（估计 VO2 峰值），并按照标准化程序测量静息收缩压 (SBP)。执行功能，即计划、抑制、工作记忆更新、认知灵活性，分别使用经过验证的神经心理学测试进行评估，分别是伦敦塔（ToL）、斯特鲁普测试、2-back任务和儿童轨迹制作测试（CTMT）。进行了相关、回归、比较和中介分析。结果：较高水平的中度至剧烈 PA (MVPA) 与较低的体脂百分比、较低的 SBP 和较高的 VO2 PeakCRF 相关。 SBP 与 ToL 表现相关，而 VO2CRF 峰值与具有 CTMT 性能。中介分析表明，SBP 完全中介了 MVPA 和 ToL 表现之间的关系。此外，CRF VO2 峰值调节 MVPA（和活跃的 PA）与 CTMT-B 表现之间的关联。在斯特鲁普测试中，久坐行为与较少的干扰成本呈正相关。结论：心血管健康似乎是将青春期前儿童的体力活动与特定认知过程（特别是认知灵活性与处理速度相结合）联系起来的关键生理途径。以及青春期前儿童的一些执行功能（计划和认知灵活性）促进更高强度的 PA 和改善心肺健康可能支持儿童时期的心血管和认知发展。",
+      "article_type": "原创研究",
+      "topic": "心肺与整合生理",
+      "first_seen": "2026-11-28",
+      "article": {
+        "doi": "10.3389/fspor.2026.2036347",
+        "pmid": "",
+        "title": "Cardiovascular health as a potential mediator between physical activity and executive functions in prepubertal children: an exploratory cross-sectional study",
+        "author": "",
+        "date": "2026-11-28",
+        "type": "原创研究",
+        "venue": "Frontiers in Sports and Active Living（运动与积极生活前沿）",
+        "journal": "Frontiers in Sports and Active Living（运动与积极生活前沿）",
+        "url": "https://doi.org/10.3389/fspor.2026.2036347",
+        "sources": [
+          "Frontiers"
+        ],
+        "topics": [
+          "心肺与整合生理"
+        ]
+      }
+    }
+  ]
+}
