@@ -37,7 +37,7 @@ jobs:
           items=[]
           for p in sorted(Path("approved-records").glob("*.json")): items += json.loads(p.read_text(encoding="utf-8"))["records"]
           for x in items:
-            if "article" in x: continue
+            if "article" not in x: continue
             doi=x["doi"].lower(); msg=json.load(urllib.request.urlopen("https://api.crossref.org/works/"+urllib.parse.quote(doi,safe="")))["message"]
             h=Text(); h.feed(msg.get("abstract","")); abstract=h.out().strip()
             assert len(abstract)>30, "No verified abstract: "+doi
