@@ -48,8 +48,8 @@ jobs:
             x["article"]={"doi":doi,"pmid":"","title":msg["title"][0],"author":(msg.get("author") or [{}])[0].get("family",""),"date":date,"type":x["article_type"],"venue":(msg.get("container-title") or [""])[0],"journal":(msg.get("container-title") or [""])[0],"url":"https://doi.org/"+doi,"sources":["Crossref"],"topics":[x["topic"]]}
           with gzip.open("catalog.sqlite.gz","rb") as s,open("catalog.sqlite","wb") as d:d.write(s.read())
           db=sqlite3.connect("catalog.sqlite"); existing={r[0].lower() for r in db.execute("select doi from articles where doi is not null")}
-          new=[x for x in items if x["article"]["doi"] not in existing]
-          updates=[x for x in items if x["article"]["doi"] in existing and x.get("zh_abstract")]
+          new=[x for x in items if x.get("article") and x["article"]["doi"] not in existing]
+          updates=[x for x in items if x.get("article") and x["article"]["doi"] in existing and x.get("zh_abstract")]
           for x in updates:
             doi=x["article"]["doi"]
             row=db.execute("select id,data from articles where lower(doi)=?",(doi,)).fetchone()
