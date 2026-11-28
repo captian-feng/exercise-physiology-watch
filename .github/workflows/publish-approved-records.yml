@@ -49,6 +49,13 @@ jobs:
           with gzip.open("catalog.sqlite.gz","rb") as s,open("catalog.sqlite","wb") as d:d.write(s.read())
           db=sqlite3.connect("catalog.sqlite"); existing={r[0].lower() for r in db.execute("select doi from articles where doi is not null")}
           new=[x for x in items if x["article"]["doi"] not in existing]
+          updates=[x for x in items if x["article"]["doi"] in existing and x.get("zh_abstract")]
+          for x in updates:
+            doi=x["article"]["doi"]
+            row=db.execute("select id,data from articles where lower(doi)=?",(doi,)).fetchone()
+            if row:
+              q=json.loads(row[1]); q["abstract_zh"]=x["zh_abstract"]; q["abstract_en"]=q.get("abstract_en","")
+              db.execute("update articles set data=? where id=?",(json.dumps(q,ensure_ascii=False),row[0]))
           page=Path("dist/index.html").read_text(encoding="utf-8"); tag='<script id="dataset" type="application/json">'; a=page.index(tag)+len(tag); b=page.index("</script>",a); data=json.loads(page[a:b]); before=len(data["records"]); pd={r.get("d","").lower() for r in data["records"]}
           for x in new:
             q=x["article"]; assert q["doi"] not in pd
@@ -56,6 +63,12 @@ jobs:
             for f,v in (("venues",q["journal"]),("topics",x["topic"]),("articleTypes",x["article_type"])):
               if v not in data[f]:data[f].append(v)
             data["records"].append({"j":data["venues"].index(q["journal"]),"f":1,"r":0,"t":data["topics"].index(x["topic"]),"c":0,"a":data["articleTypes"].index(x["article_type"]),"e":q["title"],"d":q["doi"],"m":"","p":q["date"],"od":1,"s":x["first_seen"],"z":x["zh_title"],"summary":x["zh_abstract"],"summary_source":"https://doi.org/"+q["doi"]})
+          for x in updates:
+            doi=x["article"]["doi"]
+            for row in data["records"]:
+              if row.get("d","").lower()==doi:
+                row["summary"]=x["zh_abstract"]
+                row["summary_source"]="publisher/PubMed"
           assert len(data["records"])==before+len(new)
           db.commit();db.close();Path("dist/index.html").write_text(page[:a]+json.dumps(data,ensure_ascii=False,separators=(",",":"))+page[b:],encoding="utf-8")
           with open("catalog.sqlite","rb") as s,gzip.open("catalog.sqlite.gz","wb",compresslevel=9) as d:d.write(s.read())
