@@ -1,0 +1,100 @@
+Warning: truncated output (original token count: 12532)
+Total output lines: 1229
+
+{
+  "records": [
+    {
+      "record_id": 1,
+      "pmid": "42982574",
+      "doi": "10.1136/bjsports-2026-112656",
+      "title_en": "Physical activity as an adjuvant strategy to pharmacological treatment of glaucoma (PhD Academy Award).",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 2,
+      "pmid": "42982575",
+      "doi": "10.1136/bjsports-2026-111992",
+      "title_en": "Considering the case for computational epidemiology infrastructure in sport and exercise medicine.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 3,
+      "pmid": "42982571",
+      "doi": "10.1136/bjsports-2026-111791",
+      "title_en": "Co-producing research on violence in sport with people with lived experience: value, tension and the case for researcher preparation.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4,
+      "pmid": "42982572",
+      "doi": "10.1136/bjsports-2026-111879",
+      "title_en": "Return to play and performance in professional football and sport: politics, pressures and science insights beyond evidence.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5,
+      "pmid": "42982573",
+      "doi": "10.1136/bjsports-2026-112638",
+      "title_en": "From prediction to prevention: a translational pathway for preventing frailty and falls in older adults (PhD Academy Award).",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 6,
+      "pmid": "42988575",
+      "doi": "10.1136/bjsports-2026-112206",
+      "title_en": "Normalising enhancement: the real risk of the Enhanced Games extends beyond the competition.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 7,
+      "pmid": "42988574",
+      "doi": "10.1136/bjsports-2026-112266",
+      "title_en": "Structural racism in sport and exercise medicine publishing: whose knowledge is deemed universal?",…11532 tokens truncated…,
+      "doi": "10.1177/03635465261478581",
+      "title_en": "Rethinking Obesity-Driven Urgency in Rotator Cuff Repair: Response",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 1425,
+      "pmid": "42407027",
+      "doi": "10.1249/jes.0000000000000396",
+      "title_en": "Exercise and Sport Sciences Reviews: 2025 Paper of the Year",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 1429,
+      "pmid": "42230233",
+      "doi": "10.1016/j.jsams.2026.05.007",
+      "title_en": "Corrigendum to \"What lies behind injury prevention behaviour in youth handball and football? A cross-sectional nationwide study of behavioural constructs in 865 coaches and players\" [J Sci Med Sport volume 29, issue 4 (2026). Pages 385-392, DOI: 10.1016/j.jsams.2025.10.009].",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 1445,
+      "pmid": "42161704",
+      "doi": "10.1016/j.jsams.2026.04.017",
+      "title_en": "Physical activity intensity in active learning: Implications for sports medicine and early childhood cognitive development",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 1494,
+      "pmid": "42827018",
+      "doi": "10.1016/j.jsams.2026.09.015",
+      "title_en": "A new risk factor for non-contact lower-limb injuries?",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 1616,
+      "pmid": "42580941",
+      "doi": "10.1016/j.jsams.2026.07.019",
+      "title_en": "Physical activity intensity and embodied learning in preschool children: A response",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 1639,
+      "pmid": "42808292",
+      "doi": "10.1111/sms.70372",
+      "title_en": "Correction to “Exercise Snacks Improve Cognitive Processing Efficiency: Evidence From Behavioral and fNIRS Studies”",
+      "reason": "PubMed returned no abstract"
+    }
+  ]
+}
