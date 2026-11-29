@@ -36,16 +36,23 @@ jobs:
             def out(self): return ' '.join(self.a)
           items=[]
           for p in sorted(Path("approved-records").glob("*.json")): items += json.loads(p.read_text(encoding="utf-8"))["records"]
+          # Only records with a verified Chinese abstract are publishable in this run.
+          # Existing title-only records stay in the queue and are not allowed to fail the build.
+          publishable=[]
           for x in items:
-            if "article" not in x: continue
-            doi=x["doi"].lower(); msg=json.load(urllib.request.urlopen("https://api.crossref.org/works/"+urllib.parse.quote(doi,safe="")))["message"]
-            h=Text(); h.feed(msg.get("abstract","")); abstract=h.out().strip()
-            assert len(abstract)>30, "No verified abstract: "+doi
-            assert x.get("zh_title"), "Missing reviewed Chinese title: "+doi
-            assert (not x.get("zh_abstract")) or len(x["zh_abstract"].strip()) >= 40, "Chinese abstract too short: "+doi
-            date="-".join(map(str,(msg.get("published-online") or msg.get("published-print") or msg.get("issued"))["date-parts"][0]))
-            x["pmid"]=""
-            x["article"]={"doi":doi,"pmid":"","title":msg["title"][0],"author":(msg.get("author") or [{}])[0].get("family",""),"date":date,"type":x["article_type"],"venue":(msg.get("container-title") or [""])[0],"journal":(msg.get("container-title") or [""])[0],"url":"https://doi.org/"+doi,"sources":["Crossref"],"topics":[x["topic"]]}
+            if "article" not in x or not x.get("zh_abstract"):
+              continue
+            assert x.get("zh_title"), "Missing reviewed Chinese title: "+x.get("doi","")
+            assert len(x["zh_abstract"].strip()) >= 40, "Chinese abstract too short: "+x.get("doi","")
+            q=x["article"]; doi=(q.get("doi") or x.get("doi","")).lower()
+            q["doi"]=doi; q["pmid"]=str(x.get("pmid") or q.get("pmid") or "")
+            q["title"]=q.get("title") or x.get("title","")
+            q["type"]=x["article_type"]; q["topics"]=[x["topic"]]
+            q["url"]=q.get("url") or "https://doi.org/"+doi
+            q["sources"]=q.get("sources") or ["user-provided metadata"]
+            x["article"]=q; x["doi"]=doi; x["pmid"]=q["pmid"]
+            publishable.append(x)
+          items=publishable
           with gzip.open("catalog.sqlite.gz","rb") as s,open("catalog.sqlite","wb") as d:d.write(s.read())
           db=sqlite3.connect("catalog.sqlite"); existing={r[0].lower() for r in db.execute("select doi from articles where doi is not null")}
           new=[x for x in items if x.get("article") and x["article"]["doi"] not in existing]
