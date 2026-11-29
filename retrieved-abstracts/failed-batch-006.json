@@ -1,0 +1,98 @@
+Warning: truncated output (original token count: 30357)
+Total output lines: 2951
+
+{
+  "records": [
+    {
+      "record_id": 1,
+      "pmid": "42982574",
+      "doi": "10.1136/bjsports-2026-112656",
+      "title_en": "Physical activity as an adjuvant strategy to pharmacological treatment of glaucoma (PhD Academy Award).",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 2,
+      "pmid": "42982575",
+      "doi": "10.1136/bjsports-2026-111992",
+      "title_en": "Considering the case for computational epidemiology infrastructure in sport and exercise medicine.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 3,
+      "pmid": "42982571",
+      "doi": "10.1136/bjsports-2026-111791",
+      "title_en": "Co-producing research on violence in sport with people with lived experience: value, tension and the case for researcher preparation.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4,
+      "pmid": "42982572",
+      "doi": "10.1136/bjsports-2026-111879",
+      "title_en": "Return to play and performance in professional football and sport: politics, pressures and science insights beyond evidence.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5,
+      "pmid": "42982573",
+      "doi": "10.1136/bjsports-2026-112638",
+      "title_en": "From prediction to prevention: a translational pathway for preventing frailty and falls in older adults (PhD Academy Award).",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 6,
+      "pmid": "42988575",
+      "doi": "10.1136/bjsports-2026-112206",
+      "title_en": "Normalising enhancement: the real risk of the Enhanced Games extends beyond the competition.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 7,
+      "pmid": "42988574",
+      "doi": "10.1136/bjsports-2026-112266",
+      "title_en": "Structural racism in sport and exercise medicine publishing: whose knowledge is deemed universal?",…29357 tokens truncated…ponse to Comment on \"Periodizing Exercise Medicine Prescription for Patients with Cancer: A Narrative Opinion\".",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4704,
+      "pmid": "41298986",
+      "doi": "10.1007/s40279-025-02351-x",
+      "title_en": "Response to Comment on \"Aerobic Exercise Preconditioning Does Not Augment Muscle Hypertrophy During Subsequent Resistance Exercise Training in Healthy Older Adults\".",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4705,
+      "pmid": "42250010",
+      "doi": "10.1007/s40279-026-02465-w",
+      "title_en": "Correction to: Fueling Women's Football: Evidence-Informed Practical Nutrition Strategies for Performance and Health.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4719,
+      "pmid": "42545592",
+      "doi": "10.1007/s40279-026-02489-2",
+      "title_en": "Comment on: Effects of the FIFA 11+ Program on Physical Fitness in Youth and Adult Soccer Players: A Systematic Review and Meta‑analysis.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4724,
+      "pmid": "42228339",
+      "doi": "10.1007/s40279-026-02466-9",
+      "title_en": "World Cup Challenges Are Not New: Increasing Complexity and the Evolution of Preparation Across 48 Years of FIFA World Cups.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4725,
+      "pmid": "42151692",
+      "doi": "10.1007/s40279-026-02427-2",
+      "title_en": "Obstructive Sleep Apnea: A Potential Sleeping Giant of Sport Performance and Health?",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4742,
+      "pmid": "42283976",
+      "doi": "10.1007/s40279-026-02454-z",
+      "title_en": "Correction to: Stiffness and Running Performance: From the Tissue to the Body: A Narrative Review.",
+      "reason": "PubMed returned no abstract"
+    }
+  ]
+}
