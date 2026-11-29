@@ -1,0 +1,31 @@
+Warning: truncated output (original token count: 225148)
+Total output lines: 3260
+
+{
+  "records": [
+    {
+      "record_id": 47,
+      "pmid": "41421649",
+      "doi": "10.1016/j.jshs.2025.101113",
+      "title_en": "Exercise-induced β-hydroxybutyrate contributes to cognitive improvement in aging mice.",
+      "abstract_en": "Aging is a major contributor to cognitive decline and neurodegeneration, yet effective interventions to counteract aging-related neuronal dysfunction remain limited. β-hydroxybutyrate (β-HB), a ketone body elevated during fasting or aerobic exercise, functions as both an energy substrate and a signaling metabolite. We assessed the effects of exercise-induced and exogenously supplemented β-HB on cognitive performance in aging mice. To examine the role of endogenous β-HB metabolism, we used 3-hydroxybutyrate dehydrogenase 1 (BDH1) knockout mice. In vitro, we investigated the impact of G protein-coupled receptor 109A (GPR109A) knockdown on β-HB-mediated activation of peroxisome proliferator-activated receptor gamma (PPARγ) and downstream pathways. Exercise elevated circulating β-HB levels and improved cognitive outcomes in aging mice. Exogenous β-HB supplementation mimicked these benefits. Loss of BDH1 impaired endogenous β-HB production and attenuated both exercise- and β-HB-induced cognitive improvements. In vitro, GPR109A knockdown suppressed β-HB-driven activation of PPARγ and downstream neuroprotective pathways linked to inflammation and oxidative stress. These findings identify the β-HB/GPR109A-PPARγ axis as a key mediator of exercise-induced cognitive enhancement in aging. β-HB emerges as a potential therapeutic candidate to mitigate brain aging and cognitive decline.",
+      "abstract_zh": ""
+    },
+    {
+      "record_id": 80,
+      "pmid": "42155766",
+      "doi": "10.1016/j.jshs.2026.101146",
+      "title_en": "Exercise suppresses breast cancer and reprograms the immune tumor microenvironment, cancer cell intrinsic features, and their interaction.",
+      "abstract_en": "Exercise links w…224148 tokens truncated…ght the importance of cautious, individualised RTP decision-making following repeat concussions, particularly in contact and collision sports.",
+      "abstract_zh": ""
+    },
+    {
+      "record_id": 705,
+      "pmid": "42986000",
+      "doi": "10.1111/sms.70393",
+      "title_en": "Effects of Multicomponent Training on Body Composition and Cardiorespiratory Fitness in Adults With Type 2 Diabetes: A Randomized Controlled Trial.",
+      "abstract_en": "We investigated whether 14 weeks of multicomponent training delivered as small-sided soccer improves body composition, cardiorespiratory fitness, and metabolic outcomes in adults with type 2 diabetes. Adults aged 40-70 years (n = 111) were randomized to exercise (n = 66; three 60-min sessions per week) or usual care (n = 45). Constrained linear mixed models estimated between-group differences in change. No between-group difference was detected in the primary outcome, lean body mass (0.04 kg, 95% CI -0.97 to 1.05), or in fat mass, body fat percentage, or HbA1c. Compared with usual care, exercise produced greater increases in relative VO2peak (between-group difference: 2.80 mL·kg-1·min-1, 95% CI 1.69 to 3.92), absolute VO2peak (237 mL/min, 95% CI 143 to 331), and Yo-Yo Intermittent Endurance Level 1 test performance (122 m, 95% CI 12 to 232). Exploratory analyses showed lower C-peptide (-10.3%, 95% CI -19.0 to -0.6) and HOMA2-IR (-10.8%, 95% CI -20.1 to -0.6), and higher HOMA2-%S (+12.2%, 95% CI 0.6 to 25.1), in the exercise group relative to usual care. Exploratory three-way interaction tests provided no clear evidence that glucagon-like peptide-1 receptor agonist (GLP-1RA) use modified the effects on lean body mass, fat mass, or absolute VO2peak. Small-sided soccer improved cardiorespiratory fitness, whereas a benefit for lean body mass was not demonstrated. The metabolic findings require confirmation. Trial Registration: ClinicalTrials.gov identifier: NCT06478173.",
+      "abstract_zh": ""
+    }
+  ]
+}
