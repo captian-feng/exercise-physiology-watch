@@ -1,0 +1,98 @@
+Warning: truncated output (original token count: 33206)
+Total output lines: 3210
+
+{
+  "records": [
+    {
+      "record_id": 1,
+      "pmid": "42982574",
+      "doi": "10.1136/bjsports-2026-112656",
+      "title_en": "Physical activity as an adjuvant strategy to pharmacological treatment of glaucoma (PhD Academy Award).",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 2,
+      "pmid": "42982575",
+      "doi": "10.1136/bjsports-2026-111992",
+      "title_en": "Considering the case for computational epidemiology infrastructure in sport and exercise medicine.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 3,
+      "pmid": "42982571",
+      "doi": "10.1136/bjsports-2026-111791",
+      "title_en": "Co-producing research on violence in sport with people with lived experience: value, tension and the case for researcher preparation.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4,
+      "pmid": "42982572",
+      "doi": "10.1136/bjsports-2026-111879",
+      "title_en": "Return to play and performance in professional football and sport: politics, pressures and science insights beyond evidence.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5,
+      "pmid": "42982573",
+      "doi": "10.1136/bjsports-2026-112638",
+      "title_en": "From prediction to prevention: a translational pathway for preventing frailty and falls in older adults (PhD Academy Award).",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 6,
+      "pmid": "42988575",
+      "doi": "10.1136/bjsports-2026-112206",
+      "title_en": "Normalising enhancement: the real risk of the Enhanced Games extends beyond the competition.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 7,
+      "pmid": "42988574",
+      "doi": "10.1136/bjsports-2026-112266",
+      "title_en": "Structural racism in sport and exercise medicine publishing: whose knowledge is deemed universal?",…32206 tokens truncated…0 Years After Anterior Cruciate Ligament Reconstruction: Exploring the Consequences of Subsequent Surgery With Causal Mediation Analysis in the MOON Cohort\".",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5038,
+      "pmid": "41321092",
+      "doi": "10.1177/03635465251389009",
+      "title_en": "Isolated ACL Reconstruction Versus Combined ACL and Anterolateral Ligament Reconstruction: Functional Outcomes, Return to Sport, and Survivorship: Response.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5043,
+      "pmid": "42676092",
+      "doi": "10.1177/03635465261461215",
+      "title_en": "PASS Thresholds and Denominators After Nonoperative Management of Femoroacetabular Impingement Syndrome: Letter to the Editor",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5044,
+      "pmid": "42676091",
+      "doi": "10.1177/03635465261456229",
+      "title_en": "Methodological Concerns Regarding the Ankle-GO Score for Predicting Lateral Ankle Sprain in Elite Basketball Players: Response",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5046,
+      "pmid": "42381452",
+      "doi": "10.1177/03635465261448576",
+      "title_en": "The Long-term Radiographic Fate of the Chronically ACL-Deficient Knee: Letter to the Editor.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5050,
+      "pmid": "41321087",
+      "doi": "10.1177/03635465251389003",
+      "title_en": "Clinical Outcomes and Sports Participation After the Modified Broström Procedure in Children and Adolescents With Chronic Lateral Ankle Instability: Letter to the Editor.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5073,
+      "pmid": "42085175",
+      "doi": "10.1177/03635465261440183",
+      "title_en": "Hail to the Mentors.",
+      "reason": "PubMed returned no abstract"
+    }
+  ]
+}
