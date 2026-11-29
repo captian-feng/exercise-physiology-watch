@@ -30,7 +30,7 @@ jobs:
       - name: Fetch and translate one batch
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          ABSTRACT_BATCH_SIZE: "100"
+          ABSTRACT_BATCH_SIZE: "500"
         run: python -X utf8 scripts/backfill_abstracts.py
       - name: Rebuild compact page dataset
         run: |
