@@ -7,7 +7,7 @@ English abstracts through DeepSeek. A later run continues from the next missing 
 import gzip, json, os, re, sqlite3, time, urllib.parse, urllib.request
 from html.parser import HTMLParser
 
-BATCH = int(os.getenv("ABSTRACT_BATCH_SIZE", "100"))  # bounded daily batch
+BATCH = int(os.getenv("ABSTRACT_BATCH_SIZE", "500"))
 DB = "catalog.sqlite"
 
 class Strip(HTMLParser):
@@ -26,6 +26,21 @@ def pubmed(pmid):
     for c in chunks:
         p=Strip(); p.feed(re.sub(r"<[^>]+>", " ", c)); clean.append(p.text())
     return " ".join(x for x in clean if x)
+
+def pubmed_batch(pmids):
+    if not pmids: return {}
+    url="https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id="+urllib.parse.quote(','.join(map(str,pmids)))+"&retmode=xml"
+    raw=get(url).decode("utf-8", "ignore")
+    result={}
+    for block in re.findall(r"<PubmedArticle>(.*?)</PubmedArticle>", raw, flags=re.S|re.I):
+        m=re.search(r"<PMID[^>]*>(\d+)</PMID>", block)
+        if not m: continue
+        chunks=re.findall(r"<AbstractText[^>]*>(.*?)</AbstractText>", block, flags=re.S|re.I)
+        clean=[]
+        for c in chunks:
+            p=Strip(); p.feed(re.sub(r"<[^>]+>", " ", c)); clean.append(p.text())
+        result[m.group(1)]=" ".join(x for x in clean if x)
+    return result
 
 def crossref(doi):
     raw=json.loads(get("https://api.crossref.org/works/"+urllib.parse.quote(doi,safe="")).decode("utf-8"))
@@ -52,11 +67,15 @@ for rid,doi,pmid,raw in db.execute("select id,doi,pmid,data from articles order 
     if len(rows)>=BATCH: break
 print("candidates",len(rows))
 done=0; fetched=0; translated=0; failed=[]
+try:
+    batch_abstracts=pubmed_batch([str(p).strip() for _,_,p,_,en in rows if str(p).strip() and not en])
+except Exception as e:
+    print("PubMed batch failed:",str(e)[:300]); batch_abstracts={}
 for rid,doi,pmid,x,en in rows:
     try:
         source="existing"
         if not en:
-            if str(pmid).strip(): en=pubmed(str(pmid).strip()); source="PubMed"
+            if str(pmid).strip(): en=batch_abstracts.get(str(pmid).strip()) or pubmed(str(pmid).strip()); source="PubMed"
             if not en and doi: en=crossref(doi); source="Crossref"
             if en:
                 x["abstract_en"]=en; fetched+=1
