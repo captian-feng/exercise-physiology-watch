@@ -1,0 +1,104 @@
+Warning: truncated output (original token count: 8638)
+Total output lines: 858
+
+{
+  "records": [
+    {
+      "record_id": 1,
+      "pmid": "42982574",
+      "doi": "10.1136/bjsports-2026-112656",
+      "title_en": "Physical activity as an adjuvant strategy to pharmacological treatment of glaucoma (PhD Academy Award).",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 2,
+      "pmid": "42982575",
+      "doi": "10.1136/bjsports-2026-111992",
+      "title_en": "Considering the case for computational epidemiology infrastructure in sport and exercise medicine.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 3,
+      "pmid": "42982571",
+      "doi": "10.1136/bjsports-2026-111791",
+      "title_en": "Co-producing research on violence in sport with people with lived experience: value, tension and the case for researcher preparation.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4,
+      "pmid": "42982572",
+      "doi": "10.1136/bjsports-2026-111879",
+      "title_en": "Return to play and performance in professional football and sport: politics, pressures and science insights beyond evidence.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5,
+      "pmid": "42982573",
+      "doi": "10.1136/bjsports-2026-112638",
+      "title_en": "From prediction to prevention: a translational pathway for preventing frailty and falls in older adults (PhD Academy Award).",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 6,
+      "pmid": "42988575",
+      "doi": "10.1136/bjsports-2026-112206",
+      "title_en": "Normalising enhancement: the real risk of the Enhanced Games extends beyond the competition.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 7,
+      "pmid": "42988574",
+      "doi": "10.1136/bjsports-2026-112266",
+      "title_en": "Structural racism in sport and exercise medicine publishing: whose knowledge is deemed universal?",…7638 tokens truncated…PubMed returned no abstract"
+    },
+    {
+      "record_id": 1013,
+      "pmid": "42926134",
+      "doi": "10.1123/ijspp.2026-0419",
+      "title_en": "I Am Not a Writer. . . or Am I?",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 1025,
+      "pmid": "42920498",
+      "doi": "10.3389/fphys.2026.1976423",
+      "title_en": "Contribution to foundations from avian biology foundational studies in Japanese quail and domestic chickens demonstrate conserved mechanisms in reproduction throughout the lifespan.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 1034,
+      "pmid": "42913786",
+      "doi": "10.1016/j.jshs.2026.101185",
+      "title_en": "Effects of GLP-1 medications on skeletal muscle and exercise as a countermeasure.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 1050,
+      "pmid": "42908537",
+      "doi": "10.3389/fphys.2026.1970067",
+      "title_en": "Commentary: Calcium arrhythmogenicity of Purkinje fibers: importance of the animal model.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 1055,
+      "pmid": "42906744",
+      "doi": "10.1016/j.jshs.2026.101184",
+      "title_en": "Authors reply: Reframing exercise training \"non-response\" as dose vulnerability in AI-guided cardiac rehabilitation.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 1061,
+      "pmid": "42903151",
+      "doi": "10.3389/fphys.2026.1943318",
+      "title_en": "Foreword - why this research topic matters: timely imperatives for aeromedical readiness in next-generation aviation operations.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 1069,
+      "pmid": "43001756",
+      "doi": "10.3389/fphys.2011.00079",
+      "title_en": "Grand Challenges in Computational Physiology and Medicine.",
+      "reason": "PubMed returned no abstract"
+    }
+  ]
+}
