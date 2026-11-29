@@ -1,0 +1,20 @@
+Warning: truncated output (original token count: 190263)
+Total output lines: 2604
+
+{
+  "records": [
+    {
+      "record_id": 1128,
+      "pmid": "43029634",
+      "doi": "10.3390/s26216837",
+      "title_en": "Smartphone Accelerometer Assessment of HRV: Concurrent Agreement of the KubiosHRV App.",
+      "abstract_en": "Heart rate variability (HRV) is widely used to monitor athlete recovery and adaptation. Recent technological advances have enabled HRV assessment through smartphone applications without the need for external devices. This study aimed to assess the concurrent agreement between the accelerometer-based HRV measurement feature of the KubiosHRV app and the Polar H10 in supine, seated, and standing positions. A total of 52 participants (30 males and 22 females) across performance tiers 0-4 completed a 2 min resting recording, with the first minute discarded and the second minute analysed in each position. HRV was measured simultaneously using a Polar H10 chest strap and the accelerometer-based feature of the KubiosHRV app on an iPhone 14. The analysed variables included Mean RR, RMSSD, SDNN, LF power, HF power, SD1, and SD2. Data were automatically processed by the KubiosHRV app and manually extracted into a database. Results showed excellent intraclass correlation coefficients (≥0.985) and small magnitudes of error for time-domains and non-linear variables in the three analysed positions with the reference criterion. Frequency-domain variables showed larger error estimates. Bland-Altman analysis showed no evidence of proportional bias across the measurement range (p > 0.05). These findings suggest that, during 1 min recordings, the accelerometer-based feature of the KubiosHRV app showed strong concurrent agreement with the Polar H10 for time-domain variables and acceptable agreement for selected non-linear variables across positions. Therefore, it may represent a practical alternative for routine monitoring of these HRV metrics when external hardware is unavailable.",
+      "abstract_zh": ""
+    },
+    {
+      "record_id": 1…189263 tokens truncated…   "title_en": "Aerobic Capacity at the Limits of Professional Cycling: Field-Based Estimates of V˙O2max.",
+      "abstract_en": "Maximal oxygen uptake (V˙O2max) is a primary determinant of endurance performance. However, its upper physiological limits remain unknown, partly due to the limited ecological validity of laboratory testing. We aimed to estimate power output and V˙O2max during decisive competitive efforts in a world-class male cyclist. Competition data during the 2024 and 2025 seasons were analyzed. We first validated the model for estimating power output during competition efforts (accounting for gravitational, aerodynamic, and rolling resistance forces) against publicly available power meter data in different professional cyclists. A model for estimating V˙O2max (with adjustments for altitude, gross efficiency, and fractional utilization based on effort duration and competitive context) was also validated in a former Grand Tour winner for whom laboratory measures were available. Then, we estimated the mean power output during 4 key climbing efforts, and back-calculated V˙O2max. Power output (mean absolute error = 11.7 W, bias = -9.5 W, 95% limits of agreement = -32.4 to 13.4 W) and V˙O2max estimations (mean difference from laboratory measurement = 0.9 mL·kg-1·min-1) showed acceptable validity. V˙O2max estimations in the world-class cyclist ranged 90 to 102 mL·kg-1·min-1 for assumed gross efficiency 22% to 24%, with a mean V˙O2max of ∼96 mL·kg-1·min-1 across multiple efforts differing in duration (17-40 min), altitude (723-1444 m.a.s.L.) and accumulated fatigue. Using competition-derived data and conservative physiological assumptions, this study provides potential evidence of an exceptionally high V˙O2max in a world-class cyclist. These findings extend beyond commonly reported values and might support the utility of field-based analyses for exploring the upper limits of endurance performance.",
+      "abstract_zh": ""
+    }
+  ]
+}
