@@ -1,0 +1,102 @@
+Warning: truncated output (original token count: 33862)
+Total output lines: 3273
+
+{
+  "records": [
+    {
+      "record_id": 1,
+      "pmid": "42982574",
+      "doi": "10.1136/bjsports-2026-112656",
+      "title_en": "Physical activity as an adjuvant strategy to pharmacological treatment of glaucoma (PhD Academy Award).",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 2,
+      "pmid": "42982575",
+      "doi": "10.1136/bjsports-2026-111992",
+      "title_en": "Considering the case for computational epidemiology infrastructure in sport and exercise medicine.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 3,
+      "pmid": "42982571",
+      "doi": "10.1136/bjsports-2026-111791",
+      "title_en": "Co-producing research on violence in sport with people with lived experience: value, tension and the case for researcher preparation.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4,
+      "pmid": "42982572",
+      "doi": "10.1136/bjsports-2026-111879",
+      "title_en": "Return to play and performance in professional football and sport: politics, pressures and science insights beyond evidence.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5,
+      "pmid": "42982573",
+      "doi": "10.1136/bjsports-2026-112638",
+      "title_en": "From prediction to prevention: a translational pathway for preventing frailty and falls in older adults (PhD Academy Award).",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 6,
+      "pmid": "42988575",
+      "doi": "10.1136/bjsports-2026-112206",
+      "title_en": "Normalising enhancement: the real risk of the Enhanced Games extends beyond the competition.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 7,
+      "pmid": "42988574",
+      "doi": "10.1136/bjsports-2026-112266",
+      "title_en": "Structural racism in sport and exercise medicine publishing: whose knowledge is deemed universal?",…32862 tokens truncated…  {
+      "record_id": 5093,
+      "pmid": "41476418",
+      "doi": "10.1177/03635465251399638",
+      "title_en": "Time Is of the Essence.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5096,
+      "pmid": "41321089",
+      "doi": "10.1177/03635465251389004",
+      "title_en": "Clinical Outcomes and Sports Participation After the Modified Broström Procedure in Children and Adolescents With Chronic Lateral Ankle Instability: Response.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5103,
+      "pmid": "41918319",
+      "doi": "10.1177/03635465261425597",
+      "title_en": "Mechanistic Mismatch, Diagnostic Ambiguity, and Feasibility Constraints in Proximal Hamstring Tendinopathy Trials: Response.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5104,
+      "pmid": "41626724",
+      "doi": "10.1177/03635465261417180",
+      "title_en": "Cartilage Restoration: We Have Made Progress, Yet So Much Remains Unanswered.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5115,
+      "pmid": "42219993",
+      "doi": "10.1177/03635465261444033",
+      "title_en": "Patient-Reported Outcomes and Revision Rates After ACL Reconstruction With Quadriceps Versus Hamstring and Patellar Tendon Autografts: Response.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5117,
+      "pmid": "41918317",
+      "doi": "10.1177/03635465261426983",
+      "title_en": "Critical Appraisal of a Meta-analysis on Liposomal Bupivacaine: Letter to the Editor.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5118,
+      "pmid": "41321093",
+      "doi": "10.1177/03635465251387704",
+      "title_en": "LET and Tibial Slope in ACL Reconstruction: Without Rigorous Methods and Controls, Conclusions Fall Short: Response.",
+      "reason": "PubMed returned no abstract"
+    }
+  ]
+}
