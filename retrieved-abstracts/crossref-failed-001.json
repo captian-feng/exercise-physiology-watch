@@ -1,0 +1,105 @@
+Warning: truncated output (original token count: 14150)
+Total output lines: 1390
+
+{
+  "records": [
+    {
+      "record_id": 1,
+      "pmid": "42982574",
+      "doi": "10.1136/bjsports-2026-112656",
+      "title_en": "Physical activity as an adjuvant strategy to pharmacological treatment of glaucoma (PhD Academy Award).",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 2,
+      "pmid": "42982575",
+      "doi": "10.1136/bjsports-2026-111992",
+      "title_en": "Considering the case for computational epidemiology infrastructure in sport and exercise medicine.",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 3,
+      "pmid": "42982571",
+      "doi": "10.1136/bjsports-2026-111791",
+      "title_en": "Co-producing research on violence in sport with people with lived experience: value, tension and the case for researcher preparation.",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4,
+      "pmid": "42982572",
+      "doi": "10.1136/bjsports-2026-111879",
+      "title_en": "Return to play and performance in professional football and sport: politics, pressures and science insights beyond evidence.",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 5,
+      "pmid": "42982573",
+      "doi": "10.1136/bjsports-2026-112638",
+      "title_en": "From prediction to prevention: a translational pathway for preventing frailty and falls in older adults (PhD Academy Award).",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 6,
+      "pmid": "42988575",
+      "doi": "10.1136/bjsports-2026-112206",
+      "title_en": "Normalising enhancement: the real risk of the Enhanced Games extends beyond the competition.",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 7,
+      "pmid": "42988574",
+      "doi": "10.1136/bjsports-2026-112266",
+      "title_en": "Structural racism in sport and exercise medicine publishing: whose knowledge is deemed …13150 tokens truncated…,
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4012,
+      "pmid": "42606621",
+      "doi": "10.1007/s00421-026-06394-4",
+      "title_en": "Beyond covariate adjustment: body size and sex in the interpretation of the association between pulmonary function and handgrip strength",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4016,
+      "pmid": "42440089",
+      "doi": "10.1007/s00421-026-06348-w",
+      "title_en": "Mechanical stiffness and clinical severity in fibromyalgia: a peripheral-central paradox",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4017,
+      "pmid": "42742699",
+      "doi": "10.1007/s00421-026-06436-x",
+      "title_en": "Reply to: mechanical stiffness and clinical severity in fibromyalgia: a peripheral-central paradox",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4018,
+      "pmid": "42709154",
+      "doi": "10.1007/s00421-026-06420-5",
+      "title_en": "Matching exposure resolution to physiological resolution in training- adaptation studies",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4019,
+      "pmid": "42806074",
+      "doi": "10.1007/s00421-026-06438-9",
+      "title_en": "Reply to: matching exposure resolution to physiological resolution in training-adaptation studies",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4111,
+      "pmid": "41778925",
+      "doi": "10.1113/ep093703",
+      "title_en": "Exercise training and dynamic cerebral autoregulation: Is adaptation possible?",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4115,
+      "pmid": "41185414",
+      "doi": "10.1113/ep093410",
+      "title_en": "The effect of respiratory metaboreflex on cerebral haemodynamics during exercise",
+      "reason": "Crossref returned no abstract"
+    }
+  ]
+}
