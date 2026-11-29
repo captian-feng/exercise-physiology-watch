@@ -280,5 +280,6 @@
         ]
       }
     }
-  ]
+  ],
+  "batch_note": "rerun publish after summary-only refresh"
 }
