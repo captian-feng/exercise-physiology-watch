@@ -1,0 +1,96 @@
+Warning: truncated output (original token count: 31639)
+Total output lines: 3063
+
+{
+  "records": [
+    {
+      "record_id": 1,
+      "pmid": "42982574",
+      "doi": "10.1136/bjsports-2026-112656",
+      "title_en": "Physical activity as an adjuvant strategy to pharmacological treatment of glaucoma (PhD Academy Award).",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 2,
+      "pmid": "42982575",
+      "doi": "10.1136/bjsports-2026-111992",
+      "title_en": "Considering the case for computational epidemiology infrastructure in sport and exercise medicine.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 3,
+      "pmid": "42982571",
+      "doi": "10.1136/bjsports-2026-111791",
+      "title_en": "Co-producing research on violence in sport with people with lived experience: value, tension and the case for researcher preparation.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4,
+      "pmid": "42982572",
+      "doi": "10.1136/bjsports-2026-111879",
+      "title_en": "Return to play and performance in professional football and sport: politics, pressures and science insights beyond evidence.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 5,
+      "pmid": "42982573",
+      "doi": "10.1136/bjsports-2026-112638",
+      "title_en": "From prediction to prevention: a translational pathway for preventing frailty and falls in older adults (PhD Academy Award).",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 6,
+      "pmid": "42988575",
+      "doi": "10.1136/bjsports-2026-112206",
+      "title_en": "Normalising enhancement: the real risk of the Enhanced Games extends beyond the competition.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 7,
+      "pmid": "42988574",
+      "doi": "10.1136/bjsports-2026-112266",
+      "title_en": "Structural racism in sport and exercise medicine publishing: whose knowledge is deemed universal?",…30639 tokens truncated…
+    {
+      "record_id": 4809,
+      "pmid": "42545590",
+      "doi": "10.1007/s40279-026-02507-3",
+      "title_en": "Comment on: \"35 Years of Joyner's Endurance Performance Model: Assessing the Contribution of Physiological Determinants of Performance Proxies in 888 Individuals from Recreational to World Class\".",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4812,
+      "pmid": "42700345",
+      "doi": "10.1007/s40279-026-02533-1",
+      "title_en": "Correction to: Sport-Specific Impact Loading is Associated with Bone Mineral Density in Athletes: Implications for Relative Energy Deficiency in Sport (REDs) Assessment.",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4827,
+      "pmid": "42223830",
+      "doi": "10.1007/s40279-026-02460-1",
+      "title_en": "Response to: Comment on \"The Practical Value of Bayesian Inference in Describing the Epidemiology of Sports Injuries\".",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4832,
+      "pmid": "41712098",
+      "doi": "10.1007/s40279-025-02385-1",
+      "title_en": "Response to Comment on: \"Cardiac Fatigue in Male Athletes with Exercise-Induced Pulmonary Impairments After a Very Long-Distance Triathlon\".",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4834,
+      "pmid": "42189494",
+      "doi": "10.1007/s40279-026-02445-0",
+      "title_en": "Comment on \"Periodizing Exercise Medicine Prescription for Patients with Cancer: A Narrative Opinion\".",
+      "reason": "PubMed returned no abstract"
+    },
+    {
+      "record_id": 4841,
+      "pmid": "41298990",
+      "doi": "10.1007/s40279-025-02358-4",
+      "title_en": "Response to Comment on \"Caffeine and Sports Performance: The Conflict between Caffeine Intake to Enhance Performance and Avoiding Caffeine to Ensure Sleep Quality\".",
+      "reason": "PubMed returned no abstract"
+    }
+  ]
+}
