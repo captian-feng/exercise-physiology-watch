@@ -1,0 +1,108 @@
+Warning: truncated output (original token count: 14604)
+Total output lines: 1404
+
+{
+  "records": [
+    {
+      "record_id": 4118,
+      "pmid": "42593053",
+      "doi": "10.1113/ep093979",
+      "title_en": "Celebrating Rodolfo Margaria and applied physiology in Milan",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4127,
+      "pmid": "42574566",
+      "doi": "10.1113/ep093955",
+      "title_en": "The importance of cross‐talk in research and the body: An early career researcher perspective",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4130,
+      "pmid": "42687420",
+      "doi": "10.1113/ep092866",
+      "title_en": "The longevity dividend: Why governments and markets must catch up",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4140,
+      "pmid": "42536713",
+      "doi": "10.1113/ep094011",
+      "title_en": "The physiology of survival: From the third man to placebo escape hatch?",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4143,
+      "pmid": "41316904",
+      "doi": "10.1113/ep093488",
+      "title_en": "Bridging brain, respiratory, and locomotor muscle: Integrated view of between-sex differences during exercise.",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4144,
+      "pmid": "40493493",
+      "doi": "10.1113/ep092765",
+      "title_en": "RETRACTED: Surgery in space: The ultimate frontier",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4146,
+      "pmid": "41076724",
+      "doi": "10.1113/ep093309",
+      "title_en": "Defying gravity: Breath, beat and brain",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4178,
+      "pmid": "42153637",
+      "doi": "10.1113/ep093853",
+      "title_en": "Integrative regulation of cerebral blood flow in response to exercise and environmental extremes.",
+      "reason": "Crossref returned no abstract"
+    },
+  …13604 tokens truncated… between exercise and hepatic steatosis: A systematic review with Bayesian network meta-analysis of randomized controlled trials\".",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4612,
+      "pmid": "40541690",
+      "doi": "10.1016/j.jshs.2025.101068",
+      "title_en": "Exercise and cancer outcomes: What do we know and where next?",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4621,
+      "pmid": "42705457",
+      "doi": "10.1016/j.jshs.2026.101174",
+      "title_en": "Lifelong strength training in knee osteoarthritis: Functional reserve rather than disease modification.",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4622,
+      "pmid": "39490652",
+      "doi": "10.1016/j.jshs.2024.101003",
+      "title_en": "Massive sarcomerogenesis in human skeletal muscle following long-term eccentric exercise intervention.",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4628,
+      "pmid": "40349842",
+      "doi": "10.1016/j.jshs.2025.101054",
+      "title_en": "Artificial intelligence in health and sport sciences: Promise, progress, and prudence.",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4633,
+      "pmid": "39592092",
+      "doi": "10.1016/j.jshs.2024.101013",
+      "title_en": "Corrigendum to \"Can changes in midsole bending stiffness of shoes affect the onset of joint work redistribution during a prolonged run?\" [J Sport Health Sci 11 (2022) 293-302].",
+      "reason": "Crossref returned no abstract"
+    },
+    {
+      "record_id": 4636,
+      "pmid": "42497950",
+      "doi": "10.1016/j.jshs.2026.101163",
+      "title_en": "Comment on: Dose-response relationship between exercise and hepatic steatosis: A systematic review with Bayesian network meta-analysis of randomized controlled trials.",
+      "reason": "Crossref returned no abstract"
+    }
+  ]
+}
