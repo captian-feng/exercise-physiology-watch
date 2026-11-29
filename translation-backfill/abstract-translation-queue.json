@@ -1,0 +1,56 @@
+Warning: truncated output (original token count: 23274)
+Total output lines: 581
+
+{
+  "instructions": "只填写 abstract_zh；不得修改 queue_id、PMID、DOI、英文标题和 abstract_en。",
+  "records": [
+    {
+      "queue_id": "AB-000038",
+      "record_id": 38,
+      "pmid": "41276165",
+      "doi": "10.1016/j.jshs.2025.101103",
+      "title_en": "Expert consensus statement for basic research of animal exercise intervention studies in chronic disease prevention and treatment: A joint position paper of the Exercise Science branch of the Biophysical Society of China and the Metabolism and Genetics branch of the Genetics Society of China",
+      "title_zh": "",
+      "journal_en": "Journal of Sport and Health Science",
+      "journal_zh": "",
+      "article_type": "",
+      "topic": "",
+      "abstract_en": "Chronic diseases, broadly defined as long-duration conditions that require sustained medical care and/or limit activities of daily living, are a major problem that threatens human health and imposes large social and economic burdens. Physical activity has many beneficial effects for human health and is among the most cost-effective ways to prevent and treat chronic diseases. Animal exercise intervention studies are widely used and provide valuable scientific evidence about the cellular and molecular mechanisms underlying the effects of exercise training in a variety of chronic disease models. This consensus statement will provide expert opinions and recommendations for the appropriate design and application of animal exercise intervention studies and models in fundamental investigations of prevention and treatment of chronic diseases, especially focusing on cardiovascular and cerebrovascular diseases (coronary artery disease and stroke), metabolic diseases (obesity and type 2 diabetes mellitus), chronic respiratory diseases (chronic obstructive pulmonary disease), and neurological diseases (Alzheimer's disease). This statement highlights various exercise models (as determined by frequency, intensity, time, and type of exercise intervention) utilized for each disease. Additionally, it includes a list of functional, structural, biochemical, and disease-specific evaluation metrics of exercise effects, followed by outlined recommendations for the exercise study design and evaluations for the mentioned chronic diseases. This consensus aimed to offer practical recommendations for better design and conduct of fundamental research in animal exercise intervention studies to improve our understanding of the effects of exercise on chronic diseases, and to further develop physical exercise or exercise-mimetic interventions for disease prevention and treatment.",
+      "abstract_zh": "",
+      "official_url": "https://doi.org/10.1016/j.jshs.2025.101103",
+      "backup_url": ""
+    },
+    {
+      "queue_id": "AB-000039",
+      "record_id": 39,
+      "pmid": "41276164",
+      "doi": "10.1016/j.jshs.2025.101104",
+      "title_en": "Load-induced human skeletal muscle hypertrophy: Mechanisms, myths, and misconceptions",
+      "title_zh": "",
+      "journal_en": "Journal of Sport and Health Science",
+      "journal_zh": "",
+      "article_type": "",
+      "topic": "",
+      "abstract_en": "Mechanical tension is widely recognized as the primary stimulus underlying the molecular mechanisms that influence muscle hypertrophy induced by resistance training. Despite this, several outdated or overstated concepts continue to persist, both in the scientific literature and in the practical application of resistance training coaching and program design. Claims that acute hormonal responses, metabolic stress, cell swelling or \"the pump\" meaningfully contribute to hypertrophy are not supported by scientific evidence. Additionally, the concept of sarcoplasmic hypertrophy as a distinct and functionally meaningful contributor to hypertrophy lacks strong evidence. In this review, we critically evaluate several persistent misconceptions and contrast them with evidence-based mechanistic insights into l…21274 tokens truncated…ncer in men. These findings suggest that CRF may represent a modifiable risk factor in the prevention of male breast cancer, underscoring the broader importance of physical fitness in reducing cancer risk across sexes.",
+      "abstract_zh": "",
+      "official_url": "https://doi.org/10.1016/j.jshs.2026.101167",
+      "backup_url": ""
+    },
+    {
+      "queue_id": "AB-000099",
+      "record_id": 99,
+      "pmid": "42685978",
+      "doi": "10.1016/j.jshs.2026.101171",
+      "title_en": "Differential neurological adaptations during rehabilitation and at the time of return to sports in individuals with anterior cruciate ligament reconstruction: A systematic review and meta-analysis.",
+      "title_zh": "",
+      "journal_en": "Journal of Sport and Health Science",
+      "journal_zh": "",
+      "article_type": "",
+      "topic": "",
+      "abstract_en": "Individuals with anterior cruciate ligament reconstruction (ACLR) demonstrated neurological adaptations, but it remains unclear how these changes evolve from rehabilitation to return to sport (RTS) and how they affect quadriceps neuromuscular weakness. Therefore, this review aims to: (a) compare the activation in the cerebral cortex as well as the corticospinal and spinal tract of quadriceps between individuals with ACLR and healthy controls; (b) determine the effects of the neurological alterations on quadriceps neuromuscular function during rehabilitation and RTS. A systematic search was conducted across PubMed, Web of Science, Medline, and SPORTDiscus. Risk of bias was assessed by the Methodological Index for Non-randomized Studies checklist and Egger's test. The evidence certainty was evaluated by the Grading of Recommendations Assessment, Development, and Evaluation guidelines. Participant characteristics, time of data collection, the stage of rehabilitation (<12 months post-ACLR) or RTS (≥12 months post-ACLR), data on neurological measures (cortical activation, corticospinal and spinal excitability), data on quadriceps neuromuscular function (strength, rate of torque development (RTD), central activation ratio (CAR)), and relevant results in individual studies were extracted and synthesized in a narrative or quantitative format. Twenty studies involving 504 individuals with ACLR and 362 healthy controls were included, with certainty levels rated low to very low. Compared to healthy controls, individuals with ACLR exhibited increased active/resting motor threshold (AMT/RMT) in the nonsurgical limb only (standardized mean difference (SMD) = 0.64, p = 0.009), comparable interval intracortical facilitation and short interval intracortical inhibition, bilateral increased motor evoked potential (MEP) amplitudes (surgical: SMD = 0.71, p = 0.02; nonsurgical: SMD = 0.32, p = 0.03), and comparable H-reflex/M-wave ratio (H/M ratio), with the MEP amplitudes negatively associated with quadriceps strength during rehabilitation. At RTS, individuals with ACLR presented greater activation in frontal and parietal regions in the brain cortex contralateral to the surgical limb during knee flexion/extension movements, increased AMT/RMT (SMD = 0.73, p = 0.003) and H/M ratio (SMD = 0.33, p = 0.0009) in the surgical limb, with a negative association between AMT/RMT and quadriceps CAR. Individuals with ACLR demonstrate bilateral corticospinal maladaptations in the quadriceps during rehabilitation (<12 months post-ACLR), and the alterations in the cortical, corticospinal, and spinal excitability in the surgical limb remain unresolved at the time of RTS (≥12 months post-ACLR). These neurological alterations are associated with quadriceps neuromuscular function, which underscores the importance of incorporating bilateral neurophysiological interventions and assessments into rehabilitation protocols and RTS criteria to improve the outcomes of ACLR.",
+      "abstract_zh": "",
+      "official_url": "https://pubmed.ncbi.nlm.nih.gov/42685978/",
+      "backup_url": ""
+    }
+  ]
+}
