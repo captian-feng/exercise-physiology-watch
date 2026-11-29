@@ -7,7 +7,7 @@ English abstracts through DeepSeek. A later run continues from the next missing 
 import gzip, json, os, re, sqlite3, time, urllib.parse, urllib.request
 from html.parser import HTMLParser
 
-BATCH = int(os.getenv("ABSTRACT_BATCH_SIZE", "100"))
+BATCH = int(os.getenv("ABSTRACT_BATCH_SIZE", "100"))  # bounded daily batch
 DB = "catalog.sqlite"
 
 class Strip(HTMLParser):
