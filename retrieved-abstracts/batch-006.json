@@ -1,0 +1,23 @@
+Warning: truncated output (original token count: 46254)
+Total output lines: 636
+
+{
+  "records": [
+    {
+      "record_id": 4654,
+      "pmid": "39743136",
+      "doi": "10.1016/j.jshs.2024.101022",
+      "title_en": "Commentary on \"A systematic review and meta-analysis comparing objectively measured and estimated fitness to predict all-cause and cardiovascular disease mortality in adults\".",
+      "abstract_en": "• Higher cardiorespiratory fitness (CRF) reduces all-cause and cardiovascular disease (CVD) mortality risks. • CRF measured from cardiopulmonary exercise testing and estimated from maximal treadmill duration, submaximal exercise tests, and non-exercise algorithms show similar associations between CRF and all-cause and CVD mortality. • Protective associations between higher CRF and all-cause and CVD mortality were consistent when stratified by measurement year, global region, age, gender, follow-up duration, number of mortality events, and exercise test modality. • Populations with low CRF are encouraged to engage in moderate-intensity physical activity to reduce their risks for all-cause and CVD mortality.",
+      "abstract_zh": ""
+    },
+    {
+      "record_id": 4655,
+      "pmid": "40210151",
+      "doi": "10.1016/j.jshs.2025.101040",
+      "title_en": "Association of physical activity, cardiorespiratory fitness, grip strength, and grip strength asymmetry with incident musculoskeletal disorders in 406,080 White adults.",
+      "abstract_en": "Musculoskeletal disorders (MSDs) represent a significant global health burden. While physical activity (PA) and physical fitness are both thought to reduce MSD risk, their independent and joint associations with MSD incidence have not been fully explored. This study investigated the independent and combined effects of PA, cardiorespiratory fitness (CRF), grip strength (GS), and GS asymmetry on MSD incidence in a large prospective cohort. We analyzed data from the UK Biobank cohort (2006-2023), including 406,080 participants aged 37-73 years (age = 55.7 ± 8.2 years, mean …45254 tokens truncated…ro, Elicit and Google Scholar. Articles were included if they were quantitative, published in English between 1990 and 2023, focused on young athletes aged 10-24 years, measured mental health/well-being and were an all-complaints sports injury that ranged across all levels of sport. Of 397 studies screened, 84 studies were included. The final sample included 221,095 adolescents and young people. A narrative synthesis indicated that sports injuries were associated with worse mental health and well-being in the majority of studies, and vice versa. Meta-analyses revealed that sports injury incidence was significantly associated with worse mental health/well-being (Zr = 0.34, 95% confidence interval 0.17, 0.50), and concussion incidence was significantly associated with worse mental health/well-being (Zr = 0.19, 95% confidence interval 0.08, 0.30), with no evidence of publication bias. Conversely, worse mental health/well-being was associated with a significantly increased risk of sports injury incidence (odds ratio = 1.54, 95% confidence interval 1.13, 2.10). However, after accounting for potential publication bias, the pooled association between mental health/well-being and sports injury risk was no longer statistically significant, highlighting the need for caution in interpreting this relationship. Regarding mechanisms, a small number of studies revealed psychosocial factors (e.g. athletic identity, social support) that could influence this reciprocal relationship. We found evidence for a bidirectional relationship between sports injuries and mental health in adolescent athletes. Further research is needed to elucidate the mechanisms underlying this relationship. Early interventions focusing on supporting mental health after sports injury, and addressing pre-existing mental health issues to reduce the risk of subsequent injury, should be tailored towards psychosocial mechanisms that particularly impact adolescent athletes.",
+      "abstract_zh": ""
+    }
+  ]
+}
