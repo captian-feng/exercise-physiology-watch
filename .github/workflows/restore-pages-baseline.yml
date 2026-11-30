@@ -23,8 +23,9 @@ jobs:
       - name: Restore full archive and merge latest translated catalog
         run: |
           git fetch origin archive-state
+          git fetch origin 1b6ffcb3fa4733c67ac44a55179301a2f0004922
           git show FETCH_HEAD:catalog.sqlite.gz > archive.sqlite.gz
-          git show 1b6ffcb:catalog.sqlite.gz > latest.sqlite.gz
+          git show 1b6ffcb3fa4733c67ac44a55179301a2f0004922:catalog.sqlite.gz > latest.sqlite.gz
           gzip -dkf archive.sqlite.gz
           gzip -dkf latest.sqlite.gz
           python - <<'PY'
