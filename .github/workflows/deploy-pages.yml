@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "dist/**"
+      - "catalog.sqlite.gz"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
@@ -26,6 +27,25 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v6
+      - name: Validate full archive before deployment
+        run: |
+          test -f catalog.sqlite.gz
+          python - <<'PY'
+          import gzip, json, re, sqlite3
+          from pathlib import Path
+          with gzip.open("catalog.sqlite.gz","rb") as f:
+              Path("catalog.sqlite").write_bytes(f.read())
+          db=sqlite3.connect("catalog.sqlite")
+          count=db.execute("select count(*) from articles").fetchone()[0]
+          db.close()
+          page=Path("dist/index.html").read_text(encoding="utf-8")
+          m=re.search(r'<script id="dataset" type="application/json">(.*?)</script>', page, re.S)
+          assert m, "dataset missing from dist/index.html"
+          records=len(json.loads(m.group(1))["records"])
+          print(f"catalog_articles={count} page_records={records}")
+          assert count > 15000, f"refusing to deploy small catalog: {count}"
+          assert records > 15000, f"refusing to deploy small Pages dataset: {records}"
+          PY
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
