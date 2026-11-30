@@ -1,4 +1,4 @@
-name: Restore preserved literature site baseline
+name: Restore and merge full literature site
 
 on:
   push:
@@ -20,35 +20,70 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: Restore archived catalog and rebuild full site
+      - name: Restore full archive and merge latest translated catalog
         run: |
           git fetch origin archive-state
-          git show FETCH_HEAD:catalog.sqlite.gz > catalog.sqlite.gz
-          gzip -dkf catalog.sqlite.gz
+          git show FETCH_HEAD:catalog.sqlite.gz > archive.sqlite.gz
+          git show 1b6ffcb:catalog.sqlite.gz > latest.sqlite.gz
+          gzip -dkf archive.sqlite.gz
+          gzip -dkf latest.sqlite.gz
           python - <<'PY'
-          import sqlite3
-          import static_site
+          import json, sqlite3, gzip, shutil
+          from pathlib import Path
+          full=sqlite3.connect("archive.sqlite")
+          latest=sqlite3.connect("latest.sqlite")
+          rows_full=full.execute("select id,doi,pmid,data,first_seen from articles").fetchall()
+          keys={}
+          for rid,doi,pmid,data,seen in rows_full:
+              for k in (doi, pmid):
+                  if k and str(k).strip(): keys[str(k).strip().lower()]=(rid,data)
+          added=updated=0
+          for rid,doi,pmid,data,seen in latest.execute("select id,doi,pmid,data,first_seen from articles"):
+              match=None
+              for k in (doi, pmid):
+                  if k and str(k).strip().lower() in keys:
+                      match=keys[str(k).strip().lower()][0]; break
+              if match is None:
+                  full.execute("insert into articles(doi,pmid,fingerprint,data,first_seen) values (?,?,?,?,?)",
+                    (doi,pmid,"",data,seen)); added+=1
+              else:
+                  old=full.execute("select data from articles where id=?",(match,)).fetchone()
+                  if old:
+                      a=json.loads(old[0]); b=json.loads(data)
+                      changed=False
+                      for field in ("abstract_en","abstract_zh","title_zh","zh_title","title_en"):
+                          if b.get(field) and (not a.get(field) or field in ("abstract_zh","title_zh","zh_title")):
+                              if a.get(field)!=b.get(field): a[field]=b[field]; changed=True
+                      if changed:
+                          full.execute("update articles set data=? where id=?",(json.dumps(a,ensure_ascii=False),match)); updated+=1
+          full.commit()
+          full.close(); latest.close()
+          with open("archive.sqlite","rb") as s, gzip.open("catalog.sqlite.gz","wb",compresslevel=6) as d: shutil.copyfileobj(s,d)
+          print("merged_added",added,"merged_updated",updated)
+          PY
+          mv archive.sqlite catalog.sqlite
+          python - <<'PY'
+          import sqlite3, static_site, json
+          from pathlib import Path
           db=sqlite3.connect("catalog.sqlite")
           static_site.write_site(db, [])
           db.close()
-          PY
-          mkdir -p dist
-          cp site/index.html dist/index.html
-          python - <<'PY'
-          import json
-          from pathlib import Path
+          Path("dist").mkdir(exist_ok=True)
+          Path("dist/index.html").write_text(Path("site/index.html").read_text(encoding="utf-8"),encoding="utf-8")
           page=Path("dist/index.html").read_text(encoding="utf-8")
           payload=page.split('<script id="dataset" type="application/json">',1)[1].split("</script>",1)[0]
           records=json.loads(payload)["records"]
-          print("records",len(records))
-          assert len(records) > 15000, len(records)
+          summaries=sum(bool(x.get("abstract_zh")) for x in records)
+          print("records",len(records),"summaries",summaries)
+          assert len(records)>15000
+          assert summaries>0
           PY
-      - name: Commit restored site
+      - name: Commit merged full site
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add catalog.sqlite.gz dist/index.html
-          git diff --cached --quiet || git commit -m "Restore full literature site from archive"
+          git diff --cached --quiet || git commit -m "Merge latest papers and translations into full archive"
           git push
       - uses: actions/upload-pages-artifact@v4
         with:
