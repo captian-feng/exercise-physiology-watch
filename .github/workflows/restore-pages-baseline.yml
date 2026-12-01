@@ -99,7 +99,10 @@ jobs:
           for path in sorted(Path("translation-backfills").glob("*.jsonl")):
               for line in path.read_text(encoding="utf-8").splitlines():
                   if not line.strip(): continue
-                  try:\n                      patch=json.loads(line)\n                  except json.JSONDecodeError:\n                      continue
+                  try:
+                      patch=json.loads(line)
+                  except json.JSONDecodeError:
+                      continue
                   match=None
                   for k in (patch.get("doi"),patch.get("pmid")):
                       if k and str(k).strip().lower() in keys: match=keys[str(k).strip().lower()]; break
