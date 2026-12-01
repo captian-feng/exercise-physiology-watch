@@ -57,7 +57,7 @@ def write_site(db, journals):
             "clinical": is_clinical_study(item),
             "en": title,
             "zh": translated.get(title, ""),
-            "abstract_zh": item.get("abstract_zh", ""),
+            "abstract_zh": ("" if (item.get("abstract_zh", "").strip() in {translated.get(title, "").strip(), title.strip(), str(item.get("title_zh") or "").strip(), str(item.get("zh_title") or "").strip()}) else item.get("abstract_zh", "")),
             "article_type": item.get("article_type") or item.get("type") or "类型待确认",
             "abstract_available": bool(item.get("abstract_zh") or item.get("abstract_en")),
             "doi": doi,
