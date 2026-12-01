@@ -103,6 +103,7 @@
     if (!grouped) {
       meta.append(node("span", "", record.journal), node("span", "topic", record.topic));
     }
+    if (record.article_type) meta.append(node("span", "article-type", record.article_type));
     if (record.clinical) meta.append(node("span", "clinical-tag", clinicalLabel));
     if (!record.focused) meta.append(node("span", "", "刊外补漏"));
     const title = node("div", "article-title");
@@ -121,10 +122,17 @@
       original.lang = "en";
       row.append(original);
     }
-    if (record.abstract_zh) {
-      const abstract = node("p", "abstract", record.abstract_zh);
+    if (record.abstract_available || record.abstract_zh) {
+      const button = node("button", "abstract-toggle", "查看摘要");
+      button.type = "button";
+      const abstract = node("p", "abstract", record.abstract_zh || "暂无中文摘要");
       abstract.lang = "zh-CN";
-      row.append(abstract);
+      abstract.hidden = true;
+      button.addEventListener("click", () => {
+        abstract.hidden = !abstract.hidden;
+        button.textContent = abstract.hidden ? "查看摘要" : "收起摘要";
+      });
+      row.append(button, abstract);
     }
     return row;
   }
