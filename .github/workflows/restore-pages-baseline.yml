@@ -88,6 +88,31 @@ jobs:
           db.commit(); db.close()
           PY
           python - <<'PY'
+          import json, sqlite3
+          from pathlib import Path
+          db=sqlite3.connect("catalog.sqlite")
+          keys={}
+          for rid,doi,pmid,data in db.execute("select id,doi,pmid,data from articles"):
+              for k in (doi,pmid):
+                  if k and str(k).strip(): keys[str(k).strip().lower()]=(rid,data)
+          filled=skipped=0
+          for path in sorted(Path("translation-backfills").glob("*.jsonl")):
+              for line in path.read_text(encoding="utf-8").splitlines():
+                  if not line.strip(): continue
+                  patch=json.loads(line)
+                  match=None
+                  for k in (patch.get("doi"),patch.get("pmid")):
+                      if k and str(k).strip().lower() in keys: match=keys[str(k).strip().lower()]; break
+                  if not match: continue
+                  rid,raw=match; item=json.loads(raw)
+                  if item.get("abstract_zh"): skipped+=1; continue
+                  if patch.get("abstract_zh"):
+                      item["abstract_zh"]=patch["abstract_zh"]
+                      db.execute("update articles set data=? where id=?",(json.dumps(item,ensure_ascii=False),rid)); filled+=1
+          db.commit(); db.close()
+          print("append_only_filled",filled,"append_only_skipped_existing",skipped)
+          PY
+          python - <<'PY'
           import sqlite3, static_site, json
           from pathlib import Path
           db=sqlite3.connect("catalog.sqlite")
