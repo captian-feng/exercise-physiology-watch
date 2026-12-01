@@ -118,9 +118,9 @@
     }
     row.append(meta, title);
     if (record.zh) {
-      const original = node("p", "english", record.en);
-      original.lang = "en";
-      row.append(original);
+      const translation = node("p", "translation", record.zh);
+      translation.lang = "zh-CN";
+      row.append(translation);
     }
     if (record.abstract_available || record.abstract_zh) {
       const button = node("button", "abstract-toggle", "查看摘要");
