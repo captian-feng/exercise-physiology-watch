@@ -58,6 +58,8 @@ def write_site(db, journals):
             "en": title,
             "zh": translated.get(title, ""),
             "abstract_zh": item.get("abstract_zh", ""),
+            "article_type": item.get("article_type") or item.get("type") or "类型待确认",
+            "abstract_available": bool(item.get("abstract_zh") or item.get("abstract_en")),
             "doi": doi,
             "url": url,
             "published": published if VALID_DATE.fullmatch(published) else "",
@@ -67,7 +69,8 @@ def write_site(db, journals):
     updated = db.execute("SELECT MAX(day) FROM runs").fetchone()[0]
     data = {
         "records": records,
-        "journals": [name for name in dict.fromkeys((*PRIORITY_JOURNALS, *journals)) if name in journals],
+        present_journals = {item.get("journal") or item.get("venue") or "期刊待核实" for item, _, _ in candidates}
+        "journals": [name for name in dict.fromkeys((*PRIORITY_JOURNALS, *journals)) if name in present_journals],
         "topics": [*PATTERNS, PUBLICATION_NOTICE, OTHER],
         "updated": updated,
     }
