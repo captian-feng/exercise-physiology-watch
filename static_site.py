@@ -67,9 +67,9 @@ def write_site(db, journals):
         })
 
     updated = db.execute("SELECT MAX(day) FROM runs").fetchone()[0]
+    present_journals = {item.get("journal") or item.get("venue") or "期刊待核实" for item, _, _ in candidates}
     data = {
         "records": records,
-        present_journals = {item.get("journal") or item.get("venue") or "期刊待核实" for item, _, _ in candidates}
         "journals": [name for name in dict.fromkeys((*PRIORITY_JOURNALS, *journals)) if name in present_journals],
         "topics": [*PATTERNS, PUBLICATION_NOTICE, OTHER],
         "updated": updated,
