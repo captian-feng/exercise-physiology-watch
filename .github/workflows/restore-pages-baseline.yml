@@ -59,6 +59,17 @@ jobs:
           PY
           mv archive.sqlite catalog.sqlite
           python - <<'PY'
+          import sqlite3,json
+          db=sqlite3.connect("catalog.sqlite")
+          for rid,data in db.execute("select id,data from articles"):
+              d=json.loads(data)
+              titles={str(d.get(k) or "").strip() for k in ("title","title_en","title_zh","zh_title","zh")}
+              if d.get("abstract_zh") and str(d.get("abstract_zh")).strip() in titles:
+                  d["abstract_zh"]=""
+                  db.execute("update articles set data=? where id=?",(json.dumps(d,ensure_ascii=False),rid))
+          db.commit(); db.close()
+          PY
+          python - <<'PY'
           import sqlite3, static_site, json
           from pathlib import Path
           db=sqlite3.connect("catalog.sqlite")
