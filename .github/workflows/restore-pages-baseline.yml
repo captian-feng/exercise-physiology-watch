@@ -23,42 +23,46 @@ jobs:
       - name: Restore full archive and merge latest translated catalog
         run: |
           git fetch origin archive-state
+          git fetch origin 08d361bd2fa82521bb9d56b7152be88bc059b546
           git fetch origin 1b6ffcb3fa4733c67ac44a55179301a2f0004922
-          git show FETCH_HEAD:catalog.sqlite.gz > archive.sqlite.gz
-          git show 1b6ffcb3fa4733c67ac44a55179301a2f0004922:catalog.sqlite.gz > latest.sqlite.gz
+          git show origin/archive-state:catalog.sqlite.gz > archive.sqlite.gz
+          git show 08d361bd2fa82521bb9d56b7152be88bc059b546:catalog.sqlite.gz > translated.sqlite.gz
+          git show 1b6ffcb3fa4733c67ac44a55179301a2f0004922:catalog.sqlite.gz > incoming.sqlite.gz
           gzip -dkf archive.sqlite.gz
-          gzip -dkf latest.sqlite.gz
+          gzip -dkf translated.sqlite.gz
+          gzip -dkf incoming.sqlite.gz
           python - <<'PY'
           import json, sqlite3, gzip, shutil
-          from pathlib import Path
           full=sqlite3.connect("archive.sqlite")
-          latest=sqlite3.connect("latest.sqlite")
-          rows_full=full.execute("select id,doi,pmid,data,first_seen from articles").fetchall()
+          sources=[sqlite3.connect("translated.sqlite"),sqlite3.connect("incoming.sqlite")]
           keys={}
-          for rid,doi,pmid,data,seen in rows_full:
-              for k in (doi, pmid):
-                  if k and str(k).strip(): keys[str(k).strip().lower()]=(rid,data)
+          for rid,doi,pmid,data,seen in full.execute("select id,doi,pmid,data,first_seen"):
+              for k in (doi,pmid):
+                  if k and str(k).strip(): keys[str(k).strip().lower()]=rid
           added=updated=0
-          for rid,doi,pmid,data,seen in latest.execute("select id,doi,pmid,data,first_seen from articles"):
-              match=None
-              for k in (doi, pmid):
-                  if k and str(k).strip().lower() in keys:
-                      match=keys[str(k).strip().lower()][0]; break
-              if match is None:
-                  full.execute("insert into articles(doi,pmid,fingerprint,data,first_seen) values (?,?,?,?,?)",
-                    (doi,pmid,"",data,seen)); added+=1
-              else:
+          def merge_source(src):
+              global added,updated
+              for rid,doi,pmid,data,seen in src.execute("select id,doi,pmid,data,first_seen from articles"):
+                  b=json.loads(data)
+                  titles={str(b.get(k) or "").strip() for k in ("title","title_en","title_zh","zh_title")}
+                  if str(b.get("abstract_zh") or "").strip() in titles: b["abstract_zh"]=""
+                  match=None
+                  for k in (doi,pmid):
+                      if k and str(k).strip().lower() in keys: match=keys[str(k).strip().lower()]; break
+                  if match is None:
+                      full.execute("insert into articles(doi,pmid,fingerprint,data,first_seen) values (?,?,?,?,?)",(doi,pmid,"",json.dumps(b,ensure_ascii=False),seen)); added+=1; continue
                   old=full.execute("select data from articles where id=?",(match,)).fetchone()
-                  if old:
-                      a=json.loads(old[0]); b=json.loads(data)
-                      changed=False
-                      for field in ("abstract_en","abstract_zh","title_zh","zh_title","title_en"):
-                          if b.get(field) and (not a.get(field) or field in ("abstract_zh","title_zh","zh_title")):
-                              if a.get(field)!=b.get(field): a[field]=b[field]; changed=True
-                      if changed:
-                          full.execute("update articles set data=? where id=?",(json.dumps(a,ensure_ascii=False),match)); updated+=1
+                  if not old: continue
+                  a=json.loads(old[0]); changed=False
+                  for field in ("abstract_en","abstract_zh","title_zh","zh_title","title_en"):
+                      value=b.get(field)
+                      if field=="abstract_zh" and str(value or "").strip() in titles: continue
+                      if value and (not a.get(field) or field in ("abstract_zh","title_zh","zh_title")) and a.get(field)!=value:
+                          a[field]=value; changed=True
+                  if changed: full.execute("update articles set data=? where id=?",(json.dumps(a,ensure_ascii=False),match)); updated+=1
+          for src in sources: merge_source(src)
           full.commit()
-          full.close(); latest.close()
+          for src in sources: src.close()
           with open("archive.sqlite","rb") as s, gzip.open("catalog.sqlite.gz","wb",compresslevel=6) as d: shutil.copyfileobj(s,d)
           print("merged_added",added,"merged_updated",updated)
           PY
