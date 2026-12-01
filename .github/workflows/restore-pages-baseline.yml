@@ -42,7 +42,7 @@ jobs:
           added=updated=0
           def merge_source(src):
               global added,updated
-              for doi,pmid,data,seen in src.execute("select id,doi,pmid,data,first_seen from articles"):
+              for doi,pmid,data,seen in src.execute("select doi,pmid,data,first_seen from articles"):
                   b=json.loads(data)
                   titles={str(b.get(k) or "").strip() for k in ("title","title_en","title_zh","zh_title")}
                   if str(b.get("abstract_zh") or "").strip() in titles: b["abstract_zh"]=""
