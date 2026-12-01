@@ -44,6 +44,7 @@ jobs:
               global added,updated
               for rid,data,seen in src.execute("select id,data,first_seen from articles"):\n                  doi=pmid=""
                   b=json.loads(data)
+                  doi=b.get("doi",""); pmid=b.get("pmid","")
                   titles={str(b.get(k) or "").strip() for k in ("title","title_en","title_zh","zh_title")}
                   if str(b.get("abstract_zh") or "").strip() in titles: b["abstract_zh"]=""
                   match=None
