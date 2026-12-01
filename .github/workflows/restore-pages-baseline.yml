@@ -59,6 +59,24 @@ jobs:
           PY
           mv archive.sqlite catalog.sqlite
           python - <<'PY'
+          import json, sqlite3
+          db=sqlite3.connect("catalog.sqlite")
+          translated={k:v for k,v in db.execute("select title,zh from translations")}
+          cleared=0
+          for rid,data in db.execute("select id,data from articles"):
+              d=json.loads(data)
+              title=d.get("title_en") or d.get("title") or ""
+              zh_title=d.get("title_zh") or d.get("zh_title") or translated.get(title,"")
+              bad={str(x or "").strip() for x in (title,zh_title,d.get("title"),d.get("title_en"),d.get("title_zh"),d.get("zh_title"))}
+              if d.get("abstract_zh") and str(d["abstract_zh"]).strip() in bad:
+                  d["abstract_zh"]=""
+                  db.execute("update articles set data=? where id=?",(json.dumps(d,ensure_ascii=False),rid))
+                  cleared+=1
+          db.commit()
+          db.close()
+          print("cleared_title_placeholders",cleared)
+          PY
+          python - <<'PY'
           import sqlite3,json
           db=sqlite3.connect("catalog.sqlite")
           for rid,data in db.execute("select id,data from articles"):
