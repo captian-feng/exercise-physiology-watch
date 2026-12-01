@@ -122,3 +122,9 @@ input:focus, select:focus { border-color:#117d74; }
   .article { padding:.8rem; }
 }
 
+
+
+.article-type { color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: .12rem .45rem; font-size: .82rem; }
+.abstract-toggle { display: inline-block; margin-top: .55rem; border: 0; background: transparent; color: var(--accent); font: inherit; font-weight: 700; cursor: pointer; padding: 0; }
+.abstract-toggle:hover { text-decoration: underline; }
+.abstract[hidden] { display: none; }
