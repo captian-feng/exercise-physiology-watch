@@ -36,7 +36,7 @@ jobs:
           full=sqlite3.connect("archive.sqlite")
           sources=[sqlite3.connect("translated.sqlite"),sqlite3.connect("incoming.sqlite")]
           keys={}
-          for rid,doi,pmid,data,seen in full.execute("select id,doi,pmid,data,first_seen"):
+          for rid,doi,pmid,data,seen in full.execute("select rowid,doi,pmid,data,first_seen"):
               for k in (doi,pmid):
                   if k and str(k).strip(): keys[str(k).strip().lower()]=rid
           added=updated=0
@@ -51,7 +51,7 @@ jobs:
                       if k and str(k).strip().lower() in keys: match=keys[str(k).strip().lower()]; break
                   if match is None:
                       full.execute("insert into articles(doi,pmid,fingerprint,data,first_seen) values (?,?,?,?,?)",(doi,pmid,"",json.dumps(b,ensure_ascii=False),seen)); added+=1; continue
-                  old=full.execute("select data from articles where id=?",(match,)).fetchone()
+                  old=full.execute("select data from articles where rowid=?",(match,)).fetchone()
                   if not old: continue
                   a=json.loads(old[0]); changed=False
                   for field in ("abstract_en","abstract_zh","title_zh","zh_title","title_en"):
@@ -59,7 +59,7 @@ jobs:
                       if field=="abstract_zh" and str(value or "").strip() in titles: continue
                       if value and (not a.get(field) or field in ("abstract_zh","title_zh","zh_title")) and a.get(field)!=value:
                           a[field]=value; changed=True
-                  if changed: full.execute("update articles set data=? where id=?",(json.dumps(a,ensure_ascii=False),match)); updated+=1
+                  if changed: full.execute("update articles set data=? where rowid=?",(json.dumps(a,ensure_ascii=False),match)); updated+=1
           for src in sources: merge_source(src)
           full.commit()
           for src in sources: src.close()
