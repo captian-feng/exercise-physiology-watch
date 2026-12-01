@@ -108,13 +108,13 @@
     if (!record.focused) meta.append(node("span", "", "刊外补漏"));
     const title = node("div", "article-title");
     if (record.url) {
-      const link = node("a", "", record.zh || record.en);
+      const link = node("a", "", record.en || record.zh);
       link.href = record.url;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       title.append(link);
     } else {
-      title.textContent = record.zh || record.en;
+      title.textContent = record.en || record.zh;
     }
     row.append(meta, title);
     if (record.zh) {
