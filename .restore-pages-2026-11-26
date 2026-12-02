@@ -44,3 +44,5 @@ apply user completed abstract translation master
 user abstract translations have priority
 
 apply user source abstract backfills
+
+protect user short abstracts
