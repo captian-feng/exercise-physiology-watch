@@ -89,6 +89,8 @@ def write_site(db, journals):
     present_journals = {item.get("journal") or item.get("venue") or "期刊待核实" for item, _, _ in candidates}
     data = {
         "records": records,
+        "core_total": sum(1 for item in all_records if item.get("tier") == "core"),
+        "total_records": len(all_records),
         "journals": [name for name in PRIORITY_JOURNALS if name in present_journals],
         "topics": [*PATTERNS, PUBLICATION_NOTICE, OTHER],
         "updated": updated,
