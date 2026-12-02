@@ -124,6 +124,8 @@ jobs:
                   if item.get("abstract_zh") and not (path.name.startswith("short-") or path.name.startswith("user-abstracts-")): skipped+=1; continue
                   if patch.get("abstract_zh"):
                       item["abstract_zh"]=patch["abstract_zh"]
+                      if path.name.startswith("user-"):
+                          item["translation_source"]="user_completed_master_2026-12-02"
                       db.execute("update articles set data=? where id=?",(json.dumps(item,ensure_ascii=False),rid)); filled+=1
           db.commit(); db.close()
           print("append_only_filled",filled,"append_only_skipped_existing",skipped)
@@ -163,7 +165,7 @@ jobs:
               title = str(item.get("title") or "").strip()
               tr = db.execute("select zh from translations where title=?",(title,)).fetchone()
               title_zh = str(tr[0] if tr else "").strip()
-              if (title_zh and az == title_zh) or len(az) < 80:
+              if not str(item.get("translation_source") or "").startswith("user") and ((title_zh and az == title_zh) or len(az) < 80):
                   item.pop("abstract_zh", None)
                   db.execute("update articles set data=? where id=?",(json.dumps(item,ensure_ascii=False),rid))
                   if title_zh and az == title_zh: echo_count += 1
