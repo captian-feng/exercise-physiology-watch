@@ -181,6 +181,9 @@ jobs:
           db.close()
           Path("dist").mkdir(exist_ok=True)
           Path("dist/index.html").write_text(Path("site/index.html").read_text(encoding="utf-8"),encoding="utf-8")
+          import shutil
+          if Path("dist/data").exists(): shutil.rmtree("dist/data")
+          shutil.copytree("site/data", "dist/data")
           page=Path("dist/index.html").read_text(encoding="utf-8")
           payload=page.split('<script id="dataset" type="application/json">',1)[1].split("</script>",1)[0]
           records=json.loads(payload)["records"]
