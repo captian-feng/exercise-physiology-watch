@@ -65,7 +65,7 @@ def write_site(db, journals):
         published = item.get("date") or ""
         records.append({
             "journal": item.get("journal") or item.get("venue") or "期刊待核实",
-            "focused": bool(item.get("journal")),
+            "focused": (item.get("journal") or item.get("venue") or "") in PRIORITY_JOURNALS,
             "tier": tier,
             "topic": topic_for(item),
             "clinical": is_clinical_study(item),
@@ -84,7 +84,7 @@ def write_site(db, journals):
     present_journals = {item.get("journal") or item.get("venue") or "期刊待核实" for item, _, _ in candidates}
     data = {
         "records": records,
-        "journals": [name for name in dict.fromkeys((*PRIORITY_JOURNALS, *journals)) if name in present_journals],
+        "journals": [name for name in PRIORITY_JOURNALS if name in present_journals],
         "topics": [*PATTERNS, PUBLICATION_NOTICE, OTHER],
         "updated": updated,
     }
