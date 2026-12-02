@@ -38,3 +38,5 @@ filter short pseudo abstracts
 clear title-echo abstracts
 
 recover historical abstract translations by DOI
+
+apply user completed abstract translation master
