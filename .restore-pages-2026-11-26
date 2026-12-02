@@ -54,3 +54,6 @@ progressive loading architecture
 fix progressive build assertion
 
 cache-first loader
+
+
+fix stable progressive display and full core count 2026-12-02
