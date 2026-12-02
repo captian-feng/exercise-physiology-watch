@@ -1,0 +1,16 @@
+{
+  "version": "2026-12-02",
+  "key_order": [
+    "doi",
+    "pmid"
+  ],
+  "fields": {
+    "title": "official English title",
+    "title_zh": "Chinese title",
+    "abstract_en": "English abstract",
+    "abstract_zh": "Chinese abstract",
+    "translation_source": "translation provenance",
+    "abstract_source": "abstract provenance"
+  },
+  "append_only": true
+}
