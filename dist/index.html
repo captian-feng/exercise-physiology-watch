@@ -342,7 +342,8 @@ input:focus, select:focus { border-color:#117d74; }
     while (true) {
       const url = "data/pages/page-" + String(pageNo).padStart(3, "0") + ".json";
       let payload = null;
-      try { const res = await fetch(url); if (!res.ok) break; payload = await res.json(); } catch (_) { break; }
+      if (db) { try { payload = await new Promise(resolve => { const tx=db.transaction("pages","readonly"); const q=tx.objectStore("pages").get(pageNo); q.onsuccess=() => resolve(q.result ? {records:q.result} : null); q.onerror=() => resolve(null); }); } catch (_) {} }
+      if (!payload) { try { const res = await fetch(url); if (!res.ok) break; payload = await res.json(); } catch (_) { break; } }
       if (!payload.records || !payload.records.length) break;
       const fresh = payload.records.map(normalizeRecord);
       records = records.concat(fresh);
