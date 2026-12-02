@@ -660,7 +660,7 @@ def translations(db, records):
     for title, zh in cached.items():
         if title in tried:
             continue
-        if quality_score(title, zh) < 0:
+        if title not in approved_titles and quality_score(title, zh) < 0:
             weak.append(title)
             if len(weak) >= 1500:
                 break
