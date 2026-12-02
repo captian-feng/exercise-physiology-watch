@@ -87,7 +87,7 @@ def write_site(db, journals):
 
     updated = datetime.now(timezone.utc).date().isoformat()
     present_journals = {item.get("journal") or item.get("venue") or "期刊待核实" for item, _, _ in candidates}
-    data = {
+    all_records = records\n    data = {
         "records": records,
         "core_total": sum(1 for item in all_records if item.get("tier") == "core"),
         "total_records": len(all_records),
