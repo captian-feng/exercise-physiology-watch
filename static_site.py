@@ -3,6 +3,7 @@
 import json
 from pathlib import Path
 import re
+from datetime import datetime, timezone
 from urllib.parse import quote, urlsplit
 
 from presentation import OTHER, PATTERNS, PUBLICATION_NOTICE, topic_for, translations
@@ -80,7 +81,7 @@ def write_site(db, journals):
             "seen": seen,
         })
 
-    updated = db.execute("SELECT MAX(day) FROM runs").fetchone()[0]
+    updated = datetime.now(timezone.utc).date().isoformat()
     present_journals = {item.get("journal") or item.get("venue") or "期刊待核实" for item, _, _ in candidates}
     data = {
         "records": records,
