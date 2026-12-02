@@ -121,7 +121,7 @@ jobs:
                       if k and str(k).strip().lower() in keys: match=keys[str(k).strip().lower()]; break
                   if not match: continue
                   rid,raw=match; item=json.loads(raw)
-                  if item.get("abstract_zh") and not (path.name.startswith("short-") or path.name.startswith("user-abstracts-")): skipped+=1; continue
+                  if item.get("abstract_zh") and not (path.name.startswith("short-") or path.name.startswith("user-")): skipped+=1; continue
                   if patch.get("abstract_zh"):
                       item["abstract_zh"]=patch["abstract_zh"]
                       if path.name.startswith("user-"):
