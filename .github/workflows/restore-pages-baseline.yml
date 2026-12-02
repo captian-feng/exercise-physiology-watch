@@ -137,10 +137,13 @@ jobs:
               for line in path.read_text(encoding="utf-8").splitlines():
                   if not line.strip(): continue
                   patch=json.loads(line); rid=patch.get("id"); zh=patch.get("zh")
-                  if not rid or not zh: continue
-                  row=db.execute("select data from articles where id=?",(int(rid),)).fetchone()
+                  if not zh: continue
+                  row=db.execute("select id,data from articles where id=?",(int(rid),)).fetchone() if rid else None
+                  if not row and patch.get("doi"):
+                      row=db.execute("select id,data from articles where lower(doi)=lower(?)",(str(patch["doi"]).strip(),)).fetchone()
                   if not row: continue
-                  item=json.loads(row[0]); title=item.get("title") or item.get("title_en") or ""
+                  rid,row_data=row
+                  item=json.loads(row_data); title=item.get("title") or item.get("title_en") or ""
                   existing=item.get("title_zh") or item.get("zh_title") or ""
                   if existing: skipped+=1; continue
                   item["title_zh"]=zh
