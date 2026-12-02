@@ -78,7 +78,7 @@
       records = records.concat(fresh);
       if (db) { try { const tx=db.transaction("pages","readwrite"); tx.objectStore("pages").put(fresh,pageNo); } catch (_) {} }
       pageNo += 1;
-      if (pageNo % 2 === 0) { render(); await new Promise(r => setTimeout(r, 40)); }
+      await new Promise(r => setTimeout(r, 40));
     }
     render();
   }
@@ -332,7 +332,7 @@
   addOptions(topic, allTopics.sort(compareTopic));
   addExclusion(clinicalTag, clinicalLabel + "（跨专题）");
   for (const name of allTopics) addExclusion(name, name);
-  get("total-articles").textContent = records.filter(record => record.tier === "core").length.toLocaleString("zh-CN");
+  get("total-articles").textContent = (data.core_total ?? records.filter(record => record.tier === "core").length).toLocaleString("zh-CN");
   get("total-journals").textContent = data.journals.length;
   get("updated").textContent = data.updated ? "最近检索 " + data.updated : "暂未收录";
   get("results-heading").tabIndex = -1;
