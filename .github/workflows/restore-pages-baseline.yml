@@ -154,8 +154,22 @@ jobs:
                   item["title_zh"]=zh
                   db.execute("update articles set data=? where id=?",(json.dumps(item,ensure_ascii=False),int(rid)))
                   db.execute("insert or ignore into translations(title,zh) values (?,?)",(title,zh)); filled+=1
+          # Remove title-echo/very-short Chinese abstracts written by the title pass.
+          echo_count = short_count = 0
+          for rid, raw in db.execute("select id,data from articles"):
+              item = json.loads(raw)
+              az = str(item.get("abstract_zh") or "").strip()
+              if not az: continue
+              title = str(item.get("title") or "").strip()
+              tr = db.execute("select zh from translations where title=?",(title,)).fetchone()
+              title_zh = str(tr[0] if tr else "").strip()
+              if (title_zh and az == title_zh) or len(az) < 80:
+                  item.pop("abstract_zh", None)
+                  db.execute("update articles set data=? where id=?",(json.dumps(item,ensure_ascii=False),rid))
+                  if title_zh and az == title_zh: echo_count += 1
+                  else: short_count += 1
           db.commit(); db.close()
-          print("title_append_filled",filled,"title_append_skipped_existing",skipped)
+          print("title_append_filled",filled,"title_append_skipped_existing",skipped,"cleared_title_echo_abstracts",echo_count,"cleared_short_abstracts",short_count)
           PY
           python - <<'PY'
           import sqlite3, static_site, json
