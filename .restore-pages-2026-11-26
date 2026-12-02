@@ -63,3 +63,5 @@ syntax fix for progressive count 2026-12-02
 correct newline encoding 2026-12-02
 
 final no-rerender loader 2026-12-02
+
+fix priority journal checkbox filtering 2026-12-02
