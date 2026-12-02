@@ -42,3 +42,5 @@ recover historical abstract translations by DOI
 apply user completed abstract translation master
 
 user abstract translations have priority
+
+apply user source abstract backfills
