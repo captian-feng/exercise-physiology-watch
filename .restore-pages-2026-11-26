@@ -40,3 +40,5 @@ clear title-echo abstracts
 recover historical abstract translations by DOI
 
 apply user completed abstract translation master
+
+user abstract translations have priority
