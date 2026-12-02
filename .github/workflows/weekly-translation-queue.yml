@@ -1,0 +1,122 @@
+name: Weekly translation quality queue
+
+on:
+  schedule:
+    - cron: "0 3 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-translation-queue
+  cancel-in-progress: false
+
+jobs:
+  queue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Build weekly translation queue
+        run: |
+          gzip -dkf catalog.sqlite.gz
+          python -X utf8 - <<'PY'
+          import json, sqlite3
+          from datetime import date, timedelta
+          from pathlib import Path
+
+          today = date.today()
+          start = today - timedelta(days=7)
+          db = sqlite3.connect("catalog.sqlite")
+          rows = db.execute(
+              "select id, doi, pmid, data, first_seen from articles "
+              "where first_seen >= ? and first_seen < ? order by first_seen, id",
+              (start.isoformat(), (today + timedelta(days=1)).isoformat()),
+          ).fetchall()
+          db.close()
+
+          def bad_title(item):
+              en = (item.get("title_en") or item.get("title") or "").strip()
+              zh = (item.get("title_zh") or item.get("zh_title") or "").strip()
+              return not zh or zh == en
+
+          def bad_abstract(item):
+              en = (item.get("abstract_en") or "").strip()
+              zh = (item.get("abstract_zh") or "").strip()
+              title_values = {
+                  (item.get("title_en") or item.get("title") or "").strip(),
+                  (item.get("title_zh") or item.get("zh_title") or "").strip(),
+              }
+              if not en:
+                  return False
+              if not zh or zh in title_values:
+                  return True
+              if len(zh) < 30 and len(en) > 180:
+                  return True
+              return False
+
+          queue = []
+          for rid, doi, pmid, raw, first_seen in rows:
+              item = json.loads(raw)
+              if not (bad_title(item) or bad_abstract(item)):
+                  continue
+              queue.append({
+                  "id": rid,
+                  "pmid": pmid or item.get("pmid") or "",
+                  "doi": doi or item.get("doi") or "",
+                  "first_seen": first_seen,
+                  "journal_en": item.get("journal") or item.get("venue") or "",
+                  "title_en": item.get("title_en") or item.get("title") or "",
+                  "title_zh": item.get("title_zh") or item.get("zh_title") or "",
+                  "abstract_en": item.get("abstract_en") or "",
+                  "abstract_zh": item.get("abstract_zh") or "",
+                  "needs_title_translation": bad_title(item),
+                  "needs_abstract_translation": bad_abstract(item),
+                  "official_url": item.get("publisher_url") or item.get("url") or "",
+                  "backup_url": item.get("pubmed_url") or "",
+              })
+
+          out = Path("translation-queue")
+          out.mkdir(exist_ok=True)
+          stamp = today.isoformat()
+          md = out / f"weekly-{stamp}.md"
+          jl = out / f"weekly-{stamp}.jsonl"
+          lines = [
+              f"# 每周中文翻译复核清单（{start.isoformat()} 至 {today.isoformat()}）",
+              "",
+              f"共 {len(queue)} 篇。本文件只列出本周首次收录且中文标题或摘要缺失/疑似质量不足的论文。",
+              "回填时不得修改 PMID、DOI、英文标题或英文摘要；已有中文翻译只在人工确认后补充。",
+              "",
+              "|序号|PMID|DOI|期刊|英文标题|中文标题现状|英文摘要|中文摘要现状|处理项|官网链接|备用链接|",
+              "|---:|---|---|---|---|---|---|---|---|---|---|",
+          ]
+          for i, x in enumerate(queue, 1):
+              def cell(v):
+                  return str(v or "").replace("|", "/").replace("\n", " ")
+              needs = []
+              if x["needs_title_translation"]:
+                  needs.append("中文标题")
+              if x["needs_abstract_translation"]:
+                  needs.append("中文摘要")
+              lines.append("|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|{}|".format(
+                  i, cell(x["pmid"]), cell(x["doi"]), cell(x["journal_en"]),
+                  cell(x["title_en"]), cell(x["title_zh"]), cell(x["abstract_en"]),
+                  cell(x["abstract_zh"]), "、".join(needs),
+                  cell(x["official_url"]), cell(x["backup_url"]),
+              ))
+          md.write_text("\n".join(lines) + "\n", encoding="utf-8")
+          with jl.open("w", encoding="utf-8") as f:
+              for x in queue:
+                  f.write(json.dumps(x, ensure_ascii=False) + "\n")
+          print(f"weekly_translation_queue={len(queue)}")
+          PY
+      - name: Commit weekly queue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add translation-queue
+          git diff --cached --quiet || git commit -m "Generate weekly translation quality queue"
+          git push
