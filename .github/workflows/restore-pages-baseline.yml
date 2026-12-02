@@ -59,6 +59,19 @@ jobs:
           PY
           mv archive.sqlite catalog.sqlite
           python - <<'PY'
+          import sqlite3
+          from pathlib import Path
+          doomed={line.strip().lower() for line in Path("exclusions/high-confidence-dois-2026-12-02.txt").read_text(encoding="utf-8").splitlines() if line.strip() and not line.startswith("#")}
+          db=sqlite3.connect("catalog.sqlite")
+          removed=0
+          for rid,doi in db.execute("select id,doi from articles"):
+              if doi and str(doi).strip().lower() in doomed:
+                  db.execute("delete from articles where id=?",(rid,))
+                  removed += 1
+          db.commit(); db.close()
+          print("high_confidence_exclusions_removed", removed)
+          PY
+          python - <<'PY'
           import json, sqlite3
           db=sqlite3.connect("catalog.sqlite")
           translated={k:v for k,v in db.execute("select title,zh from translations")}
