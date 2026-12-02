@@ -93,8 +93,25 @@ def write_site(db, journals):
         "topics": [*PATTERNS, PUBLICATION_NOTICE, OTHER],
         "updated": updated,
     }
-    # Titles and journal metadata are untrusted text. Keep them inside the JSON script.
+    # Export a small recent-first payload for fast first paint, plus deferred pages.
+    all_records = data["records"]
+    recent_count = 300
+    data["records"] = all_records[:recent_count]
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    deferred = ROOT / "site" / "data" / "pages"
+    deferred.mkdir(parents=True, exist_ok=True)
+    page_size = 500
+    for old_page in deferred.glob("page-*.json"):
+        old_page.unlink()
+    for offset in range(recent_count, len(all_records), page_size):
+        page = all_records[offset:offset + page_size]
+        (deferred / f"page-{offset // page_size + 1:03d}.json").write_text(
+            json.dumps({"records": page}, ensure_ascii=False, separators=(",", ":")),
+            encoding="utf-8")
+    (ROOT / "site" / "data" / "version.json").write_text(
+        json.dumps({"version": updated, "total": len(all_records), "recent": recent_count,
+                    "page_size": page_size}, ensure_ascii=False),
+        encoding="utf-8")
     sources = ROOT / "site-src"
     page = (sources / "index.html").read_text(encoding="utf-8-sig")
     content = {
