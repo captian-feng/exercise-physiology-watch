@@ -51,11 +51,38 @@
     return [value, value];
   }
 
-  const records = data.records.map(record => ({
+  let records = data.records.map(record => ({
     ...record,
     publishedBounds: bounds(record.published),
     searchable: normal([record.zh, record.en, record.doi].join(" ")),
   }));
+
+  // Progressive loading: keep the first paint small, then append cached pages.
+  const loadedPages = new Set();
+  function cacheOpen() { return new Promise(resolve => {
+    if (!window.indexedDB) return resolve(null);
+    const req = indexedDB.open("exercise-physiology-watch", 1);
+    req.onupgradeneeded = () => req.result.createObjectStore("pages");
+    req.onsuccess = () => resolve(req.result); req.onerror = () => resolve(null);
+  }); }
+  function normalizeRecord(record) { return { ...record, publishedBounds: bounds(record.published), searchable: normal([record.zh, record.en, record.doi].join(" ")) }; }
+  async function loadDeferredPages() {
+    let pageNo = 1; let db = await cacheOpen();
+    while (true) {
+      const url = "data/pages/page-" + String(pageNo).padStart(3, "0") + ".json";
+      let payload = null;
+      try { const res = await fetch(url); if (!res.ok) break; payload = await res.json(); } catch (_) { break; }
+      if (!payload.records || !payload.records.length) break;
+      const fresh = payload.records.map(normalizeRecord);
+      records = records.concat(fresh);
+      if (db) { try { const tx=db.transaction("pages","readwrite"); tx.objectStore("pages").put(fresh,pageNo); } catch (_) {} }
+      pageNo += 1;
+      if (pageNo % 2 === 0) { render(); await new Promise(r => setTimeout(r, 40)); }
+    }
+    render();
+  }
+  if ("requestIdleCallback" in window) requestIdleCallback(() => loadDeferredPages());
+  else setTimeout(loadDeferredPages, 250);
 
   function node(tag, className, text) {
     const element = document.createElement(tag);
