@@ -1,0 +1,46 @@
+name: Daily journal watch
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Lookback days for recovery"
+        required: false
+        default: "4"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-journal-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Restore current catalog
+        run: |
+          gzip -dkf catalog.sqlite.gz
+      - name: Collect current 32 priority journals
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: |
+          python -X utf8 watch.py --log --days ${{ inputs.days || '4' }}
+          mkdir -p dist
+          cp site/index.html dist/index.html
+          gzip -c catalog.sqlite > catalog.sqlite.gz.new
+          mv catalog.sqlite.gz.new catalog.sqlite.gz
+      - name: Commit daily additions and report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.sqlite.gz site reports dist
+          git diff --cached --quiet || git commit -m "Daily priority-journal literature update"
+          git push
