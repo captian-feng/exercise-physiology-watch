@@ -1,19 +1,19 @@
-# 摘要翻译回填说明
+# 统一翻译数据源（唯一正式位置）
 
-当前队列包含 36 篇已经找到英文摘要、但网页尚无中文摘要的论文。
+网页最终只从根目录 `catalog.sqlite` 生成。论文按 DOI，其次 PMID 匹配；不使用批次编号或本地行号作为最终身份。
 
-推荐交给在线大模型处理：
+## 正式字段
 
-- Markdown：直接填写最后一列“中文摘要”；
-- JSON：只修改每个对象的 `abstract_zh`；
-- 必须保持 `queue_id`、`record_id`、PMID、DOI、`title_en`、`abstract_en` 完全不变；
-- 每篇只填写对应论文的简体中文摘要；
-- 不要改变对象顺序、删除记录或合并论文；
-- 翻译完成后将 Markdown 或 JSON 文件放回 `translation-backfill/`，工作流会按 DOI/PMID 去重并更新网页。
+每篇论文在 `articles.data` 中维护：`title`（英文标题）、`title_zh`（中文标题）、`abstract_en`（英文原摘要）、`abstract_zh`（中文摘要）、`doi`/`pmid`（唯一匹配键）、`translation_source`、`abstract_source`。
 
-文件：
+## 唯一回填入口
 
-- [abstract-translation-queue.md](./abstract-translation-queue.md)
-- [abstract-translation-queue.json](./abstract-translation-queue.json)
+新的翻译回填文件必须放在 `translation-backfills/*.jsonl`。每行至少包含 `doi` 或 `pmid`，以及 `title_zh` 或 `abstract_zh`。工作流按 DOI/PMID 合并，默认只补空字段，不覆盖已有人工翻译。
 
-当前还有 69,271 条记录连英文摘要都没有。这些记录需要先从 PubMed、Europe PMC 或 Crossref 检索英文摘要，不能直接进入中文翻译任务。
+## 旧文件
+
+根目录、`tmp/`、历史 worktree 和带日期的清单只作为审计证据或备份，不是网页数据源。网页构建不会读取这些位置。
+
+## 审计规则
+
+中文摘要少于 80 个字符，或与中文标题完全相同，视为疑似标题式伪摘要；该字段会被清除，英文摘要保留并进入待翻译队列。没有英文摘要的记录进入多来源检索队列。
