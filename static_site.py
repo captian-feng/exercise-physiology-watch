@@ -64,6 +64,10 @@ def write_site(db, journals):
         if urlsplit(url).scheme not in {"http", "https"}:
             url = ""
         published = item.get("date") or ""
+        # Very short “abstracts” are usually title echoes or truncated metadata.
+        abstract_zh = str(item.get("abstract_zh") or "").strip()
+        if len(abstract_zh) < 80:
+            abstract_zh = ""
         records.append({
             "journal": item.get("journal") or item.get("venue") or "期刊待核实",
             "focused": (item.get("journal") or item.get("venue") or "") in PRIORITY_JOURNALS,
@@ -72,7 +76,7 @@ def write_site(db, journals):
             "clinical": is_clinical_study(item),
             "en": title,
             "zh": translated.get(title) or str(item.get("title_zh") or item.get("zh_title") or "").strip(),
-            "abstract_zh": ("" if (item.get("abstract_zh", "").strip() in {translated.get(title, "").strip(), title.strip(), str(item.get("title_zh") or "").strip(), str(item.get("zh_title") or "").strip()}) else item.get("abstract_zh", "")),
+            "abstract_zh": ("" if (abstract_zh in {translated.get(title, "").strip(), title.strip(), str(item.get("title_zh") or "").strip(), str(item.get("zh_title") or "").strip()}) else abstract_zh),
             "article_type": item.get("article_type") or item.get("type") or "类型待确认",
             "abstract_available": bool(item.get("abstract_zh") or item.get("abstract_en")),
             "doi": doi,
