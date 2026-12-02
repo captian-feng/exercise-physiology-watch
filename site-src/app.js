@@ -80,7 +80,6 @@
       pageNo += 1;
       await new Promise(r => setTimeout(r, 40));
     }
-    render();
   }
   if ("requestIdleCallback" in window) requestIdleCallback(() => loadDeferredPages());
   else setTimeout(loadDeferredPages, 250);
