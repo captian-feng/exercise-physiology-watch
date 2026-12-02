@@ -646,6 +646,7 @@ def translations(db, records):
     # added later and only reached newly decoded titles otherwise.
     cached = {title: polish(title, zh)
               for title, zh in db.execute("SELECT title, zh FROM translations")}
+    approved_titles = {item["title"] for item in records if str(item.get("title_zh") or "").strip()}
     # A cached title that ended in a decoding loop or stopped half-way is
     # dropped here so the next run translates it again instead of serving
     # broken text forever.
