@@ -57,3 +57,5 @@ cache-first loader
 
 
 fix stable progressive display and full core count 2026-12-02
+
+syntax fix for progressive count 2026-12-02
