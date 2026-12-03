@@ -71,3 +71,5 @@ manual daily update trigger 2026-12-03T2026-12-03T05:21:58.849Z
 import external table 2026-12-03
 
 sort initial payload by site collection date 2026-12-03
+
+import curated table into main archive 2026-12-03
