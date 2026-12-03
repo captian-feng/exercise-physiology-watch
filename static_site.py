@@ -85,6 +85,8 @@ def write_site(db, journals):
             "seen": seen,
         })
 
+    # Keep the fast first-paint payload in newest site-ingestion order.
+    records.sort(key=lambda item: (item.get("seen") or "", item.get("published") or "", item.get("en") or ""), reverse=True)
     updated = datetime.now(timezone.utc).date().isoformat()
     present_journals = {item.get("journal") or item.get("venue") or "期刊待核实" for item, _, _ in candidates}
     all_records = records
