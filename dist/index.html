@@ -347,20 +347,54 @@ input:focus, select:focus { border-color:#117d74; }
     return [...seen.values()];
   }
   async function loadDeferredPages() {
-    let pageNo = 1; let db = await cacheOpen();
+    // Prefetch deferred pages in small parallel batches. The visible list is
+    // never re-rendered here; this only warms the local cache for later
+    // searches/filter changes.
+    const batchSize = 6;
+    let db = await cacheOpen();
+    let pageNo = 1;
     while (true) {
-      const url = "data/pages/page-" + String(pageNo).padStart(3, "0") + ".json";
-      let payload = null;
-      if (db) { try { payload = await new Promise(resolve => { const tx=db.transaction("pages","readonly"); const q=tx.objectStore("pages").get(pageNo); q.onsuccess=() => resolve(q.result ? {records:q.result} : null); q.onerror=() => resolve(null); }); } catch (_) {} }
-      if (!payload) { try { const res = await fetch(url); if (!res.ok) break; payload = await res.json(); } catch (_) { break; } }
-      if (!payload.records || !payload.records.length) break;
-      const fresh = payload.records.map(normalizeRecord);
-      records = dedupeRecords(records.concat(fresh));
-      if (db) { try { const tx=db.transaction("pages","readwrite"); tx.objectStore("pages").put(fresh,pageNo); } catch (_) {} }
-      pageNo += 1;
-      await new Promise(r => setTimeout(r, 40));
+      const numbers = Array.from({ length: batchSize }, (_, index) => pageNo + index);
+      const payloads = await Promise.all(numbers.map(async number => {
+        const url = "data/pages/page-" + String(number).padStart(3, "0") + ".json";
+        let payload = null;
+        if (db) {
+          try {
+            payload = await new Promise(resolve => {
+              const tx = db.transaction("pages", "readonly");
+              const q = tx.objectStore("pages").get(number);
+              q.onsuccess = () => resolve(q.result ? { records: q.result } : null);
+              q.onerror = () => resolve(null);
+            });
+          } catch (_) {}
+        }
+        if (!payload) {
+          try {
+            const res = await fetch(url);
+            if (!res.ok) return null;
+            payload = await res.json();
+          } catch (_) { return null; }
+        }
+        return { number, payload };
+      }));
+      const valid = payloads.filter(item => item && item.payload?.records?.length);
+      if (!valid.length) break;
+      for (const item of valid) {
+        const fresh = item.payload.records.map(normalizeRecord);
+        records = dedupeRecords(records.concat(fresh));
+        if (db) {
+          try {
+            const tx = db.transaction("pages", "readwrite");
+            tx.objectStore("pages").put(fresh, item.number);
+          } catch (_) {}
+        }
+      }
+      if (valid.length < batchSize) break;
+      pageNo += batchSize;
+      await new Promise(resolve => setTimeout(resolve, 0));
     }
   }
+
   if ("requestIdleCallback" in window) requestIdleCallback(() => loadDeferredPages());
   else setTimeout(loadDeferredPages, 250);
 
