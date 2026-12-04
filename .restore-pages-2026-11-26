@@ -77,3 +77,5 @@ import curated table into main archive 2026-12-03
 manual maintenance update 2026-12-04
 
 remove duplicate related papers 2026-12-04
+
+invalidate stale duplicate cache 2026-12-04
