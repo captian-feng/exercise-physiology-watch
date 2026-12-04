@@ -62,7 +62,7 @@
   const loadedPages = new Set();
   function cacheOpen() { return new Promise(resolve => {
     if (!window.indexedDB) return resolve(null);
-    const req = indexedDB.open("exercise-physiology-watch", 1);
+    const req = indexedDB.open("exercise-physiology-watch-" + (data.updated || "current"), 1);
     req.onupgradeneeded = () => req.result.createObjectStore("pages");
     req.onsuccess = () => resolve(req.result); req.onerror = () => resolve(null);
   }); }
