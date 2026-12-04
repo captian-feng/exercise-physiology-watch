@@ -85,6 +85,20 @@ def write_site(db, journals):
             "seen": seen,
         })
 
+    # Final display-level deduplication: source feeds can contain the same paper twice.
+    # Prefer DOI, then PMID, then a normalized English title; merge missing fields.
+    unique = {}
+    for item in records:
+        title_key = "".join(ch for ch in (item.get("en") or "").casefold() if ch.isalnum())
+        key = ("doi", item["doi"].strip().casefold()) if item.get("doi") else (("pmid", str(item.get("pmid")).strip()) if item.get("pmid") else ("title", title_key))
+        if key not in unique:
+            unique[key] = item
+            continue
+        existing = unique[key]
+        for field, value in item.items():
+            if value and not existing.get(field):
+                existing[field] = value
+    records = list(unique.values())
     # Keep the fast first-paint payload in newest site-ingestion order.
     records.sort(key=lambda item: (item.get("seen") or "", item.get("published") or "", item.get("en") or ""), reverse=True)
     updated = datetime.now(timezone.utc).date().isoformat()
