@@ -509,11 +509,15 @@ def main():
             jobs.append((source, label, fn, args, journal, limit))
         journal_ids = dict(journals)
         issue_start = (now.date() - timedelta(days=55)).isoformat()
+        # Daily runs use incremental Crossref plus publisher/RSS feeds. The
+        # print-issue sweep is retained for the first run and weekly (Sunday)
+        # because it duplicates most daily requests and slows updates.
+        run_issue_sweep = (not db.execute("SELECT 1 FROM checkpoints LIMIT 1").fetchone()) or now.weekday() == 6
         for name, issns in journals:
             enqueue("Crossref", name, crossref, (issns,), True)
             for source in PUBLISHER_PAGES.get(name, []):
                 enqueue("官网 " + source["label"], name, publisher_articles, (source,), True, dated=False)
-            if not any(source["label"] == "当前卷期" for source in PUBLISHER_PAGES.get(name, [])):
+            if run_issue_sweep and not any(source["label"] == "当前卷期" for source in PUBLISHER_PAGES.get(name, [])):
                 # Published-print is the issue date. The article may have appeared online much earlier.
                 enqueue("Crossref 正式卷期补查", name, crossref, (issns, issue_start, True, True), True, dated=False)
             for index, url in enumerate(FEEDS.get(name, []), start=1):
@@ -550,7 +554,9 @@ def main():
             jobs.extend(plan for plan in plans if plan[:2] not in done)
         history = []
         completed = []
-        with ThreadPoolExecutor(max_workers=3) as pool:
+        # Independent network sources can progress concurrently. Host-level
+        # rate limits still protect Crossref and PubMed.
+        with ThreadPoolExecutor(max_workers=min(8, max(1, len(jobs)))) as pool:
             futures = [pool.submit(pull, fn, args, limit) for _, _, fn, args, _, limit in jobs]
             for (source, label, _, _, journal, _), future in zip(jobs, futures):
                 items, error = future.result()
