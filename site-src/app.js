@@ -67,6 +67,14 @@
     req.onsuccess = () => resolve(req.result); req.onerror = () => resolve(null);
   }); }
   function normalizeRecord(record) { return { ...record, publishedBounds: bounds(record.published), searchable: normal([record.zh, record.en, record.doi].join(" ")) }; }
+  function dedupeRecords(items) {
+    const seen = new Map();
+    for (const item of items) {
+      const key = item.doi ? "doi:" + item.doi.trim().toLowerCase() : "title:" + normal(item.en || "").replace(/\\W+/gu, "");
+      if (!seen.has(key)) seen.set(key, item);
+    }
+    return [...seen.values()];
+  }
   async function loadDeferredPages() {
     let pageNo = 1; let db = await cacheOpen();
     while (true) {
@@ -76,7 +84,7 @@
       if (!payload) { try { const res = await fetch(url); if (!res.ok) break; payload = await res.json(); } catch (_) { break; } }
       if (!payload.records || !payload.records.length) break;
       const fresh = payload.records.map(normalizeRecord);
-      records = records.concat(fresh);
+      records = dedupeRecords(records.concat(fresh));
       if (db) { try { const tx=db.transaction("pages","readwrite"); tx.objectStore("pages").put(fresh,pageNo); } catch (_) {} }
       pageNo += 1;
       await new Promise(r => setTimeout(r, 40));
