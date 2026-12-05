@@ -18,11 +18,11 @@ def translate():
         raise SystemExit("Neither supported DeepSeek secret was available to this run.")
     with sqlite3.connect("catalog.sqlite") as db:
         for rid, doi, raw in db.execute("""SELECT id,doi,data FROM articles
-                 WHERE doi IS NOT NULL AND doi != '' ORDER BY first_seen DESC,id DESC LIMIT 1200"""):
+                 WHERE doi IS NOT NULL AND doi != '' ORDER BY first_seen DESC,id DESC """):
             item = json.loads(raw)
             en = abstract_of(item)
-            if (relevance_tier(item) != "core" or valid(item) or not item.get("title")
-                    or item.get("abstract_zh") or not 220 <= len(en) <= 1800):
+            if (not item.get("title") or not 220 <= len(en) <= 5500
+                    or relevance_tier(item) != "core"):
                 continue
             try:
                 record = deepseek([{"id": "1", "title": clean(item["title"]), "abstract": en}], key)["1"]
