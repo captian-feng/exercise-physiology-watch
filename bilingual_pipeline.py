@@ -270,15 +270,56 @@ def apply(db, start, api_key, translate=deepseek, fetch_pubmed=pubmed_batch,
     return counts
 
 
+def import_approved(db):
+    """Route the repository's explicit DOI approvals through the same publication gate."""
+    for path in sorted(Path("approved-records").glob("*.json")):
+        for approved in json.loads(path.read_text(encoding="utf-8")).get("records", []):
+            item = dict(approved.get("article") or {})
+            doi = clean(item.get("doi") or approved.get("doi")).casefold()
+            title = clean(item.get("title") or approved.get("title"))
+            if not doi or not title or not item:
+                continue
+            item.update({"doi": doi, "title": title, "url": "https://doi.org/" + doi})
+            item["type"] = approved.get("article_type") or item.get("type") or ""
+            if approved.get("topic"):
+                item["topics"] = [approved["topic"]]
+            for source, target in [("zh_title", "title_zh"), ("zh_abstract", "abstract_zh"),
+                                   ("abstract_en", "abstract_en")]:
+                if clean(approved.get(source)):
+                    item[target] = clean(approved[source])
+            if item.get("abstract_zh"):
+                item["translation_source"] = "user-approved"
+            pmid = str(approved.get("pmid") or item.get("pmid") or "")
+            fp = "approved:" + doi
+            row = row_dict(doi, pmid, fp, item, datetime.now(timezone(timedelta(hours=8))).date().isoformat())
+            match = existing(db, row)
+            if match:
+                published = json.loads(match[1])
+                if not abstract_of(item) and abstract_of(published):
+                    item["abstract_en"] = abstract_of(published)
+                if valid(item):
+                    if not published.get("title_zh") or not published.get("abstract_zh"):
+                        item["title_zh"] = published.get("title_zh") or item["title_zh"]
+                        item["bilingual_verified"] = True
+                        publish(db, row)
+                continue
+            if relevance_tier(item):
+                db.execute("INSERT INTO articles(doi,pmid,fingerprint,data,first_seen) VALUES (?,?,?,?,?)",
+                           (doi, pmid, fp, json.dumps(item, ensure_ascii=False), row["first_seen"]))
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("action", choices=["start", "finalize"])
+    parser.add_argument("--approved", action="store_true")
     args = parser.parse_args()
     with sqlite3.connect("catalog.sqlite") as db:
         if args.action == "start":
             start = db.execute("SELECT coalesce(max(id),0) FROM articles").fetchone()[0]
             MARKER.write_text(str(start), encoding="utf-8")
         else:
+            if args.approved:
+                import_approved(db)
             apply(db, int(MARKER.read_text(encoding="utf-8")),
                   os.environ.get("DEEPSEEK_API_KEY", "").strip())
 

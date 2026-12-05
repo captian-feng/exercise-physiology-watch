@@ -1,9 +1,6 @@
-name: 刷新已有论文中文摘要
+name: 刷新已审核论文的双语资料
 
 on:
-  push:
-    paths:
-      - "approved-records/**"
   workflow_dispatch:
 
 permissions:
@@ -12,67 +9,9 @@ permissions:
   id-token: write
 
 jobs:
-  refresh:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-      - name: Update summary fields only
-        run: |
-          python - <<'PY'
-          import gzip, json, shutil, sqlite3
-          from pathlib import Path
-          with gzip.open("catalog.sqlite.gz","rb") as src, open("catalog.sqlite","wb") as dst:
-              shutil.copyfileobj(src,dst)
-          items=[]
-          for path in Path("approved-records").glob("*.json"):
-              try:
-                  data=json.loads(path.read_text(encoding="utf-8"))
-              except Exception:
-                  continue
-              items.extend(data.get("records",[]))
-          updates={x["doi"].lower():x for x in items if x.get("doi") and x.get("zh_abstract")}
-          db=sqlite3.connect("catalog.sqlite")
-          for doi,x in updates.items():
-              row=db.execute("select id,data from articles where lower(doi)=?",(doi,)).fetchone()
-              if row:
-                  record=json.loads(row[1])
-                  record["abstract_zh"]=x["zh_abstract"]
-                  db.execute("update articles set data=? where id=?",(json.dumps(record,ensure_ascii=False),row[0]))
-          db.commit(); db.close()
-          page=Path("dist/index.html").read_text(encoding="utf-8")
-          tag='<script id="dataset" type="application/json">'
-          a=page.index(tag)+len(tag); b=page.index("</script>",a)
-          data=json.loads(page[a:b]); changed=0
-          for row in data.get("records",[]):
-              x=updates.get(str(row.get("d","")).lower())
-              if x:
-                  row["summary"]=x["zh_abstract"]; row["summary_source"]="publisher/PubMed"; changed+=1
-          Path("dist/index.html").write_text(page[:a]+json.dumps(data,ensure_ascii=False,separators=(",",":"))+page[b:],encoding="utf-8")
-          with open("catalog.sqlite","rb") as src, gzip.open("catalog.sqlite.gz","wb",compresslevel=9) as dst:
-              shutil.copyfileobj(src,dst)
-          print("summary records:",len(updates),"page rows changed:",changed)
-          PY
-      - name: Persist and publish
-        run: |
-          git config user.name github-actions[bot]
-          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add catalog.sqlite.gz dist/index.html
-          git diff --cached --quiet || git commit -m "Refresh Chinese abstract summaries"
-          git push
-      - uses: actions/upload-pages-artifact@v4
-        with:
-          path: dist
-  deploy:
-    needs: refresh
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-    permissions:
-      pages: write
-      id-token: write
-    steps:
-      - uses: actions/deploy-pages@v4
-
+  publish:
+    uses: ./.github/workflows/daily-watch.yml
+    with:
+      retry_only: true
+      include_approved: true
+    secrets: inherit

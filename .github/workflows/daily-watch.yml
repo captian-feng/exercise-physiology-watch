@@ -13,6 +13,10 @@ on:
         required: false
         type: boolean
         default: false
+      include_approved:
+        required: false
+        type: boolean
+        default: false
     secrets:
       DEEPSEEK_API_KEY:
         required: false
@@ -56,8 +60,11 @@ jobs:
       - name: Validate, translate and promote accepted papers
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          INCLUDE_APPROVED: ${{ inputs.include_approved }}
         run: |
-          python -u -X utf8 bilingual_pipeline.py finalize
+          ARGS=()
+          if [ "$INCLUDE_APPROVED" = "true" ]; then ARGS+=(--approved); fi
+          python -u -X utf8 bilingual_pipeline.py finalize "${ARGS[@]}"
           REPORT_DATE=$(python -c 'import sqlite3; print(sqlite3.connect("catalog.sqlite").execute("SELECT max(day) FROM runs").fetchone()[0] or "")')
           if [ -n "$REPORT_DATE" ]; then python -u -X utf8 watch.py --render-only "$REPORT_DATE"; fi
           gzip -n -c catalog.sqlite > catalog.sqlite.gz.new
