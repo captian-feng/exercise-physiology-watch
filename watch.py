@@ -458,6 +458,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--days", type=int, help="Override the lookback window for recovery")
     parser.add_argument("--render-only", metavar="YYYY-MM-DD", help="Rebuild a saved report without fetching papers")
+    parser.add_argument("--collect-only", action="store_true", help="Collect without rendering before the publishing gate")
     options = parser.parse_args()
     now = datetime.now(TZ)
     day = datetime.strptime(options.render_only, "%Y-%m-%d").date().isoformat() if options.render_only else now.date().isoformat()
@@ -595,8 +596,9 @@ def main():
         db.execute("INSERT OR IGNORE INTO runs VALUES (?, ?)", (day, baseline))
         db.execute("INSERT OR REPLACE INTO report_history VALUES (?, ?)",
                    (day, json.dumps(history, ensure_ascii=False)))
-    with database as db:
-        render_catalog(db, day, journal_order, baseline, history)
+    if not options.collect_only:
+        with database as db:
+            render_catalog(db, day, journal_order, baseline, history)
     return int(all(error for _, _, _, error in history))
 
 

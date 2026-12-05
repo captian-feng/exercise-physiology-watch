@@ -66,7 +66,7 @@ def write_site(db, journals):
         published = item.get("date") or ""
         # Very short “abstracts” are usually title echoes or truncated metadata.
         abstract_zh = str(item.get("abstract_zh") or "").strip()
-        if len(abstract_zh) < 80:
+        if len(abstract_zh) < 80 and not item.get("bilingual_verified"):
             abstract_zh = ""
         records.append({
             "journal": item.get("journal") or item.get("venue") or "期刊待核实",
@@ -75,7 +75,7 @@ def write_site(db, journals):
             "topic": topic_for(item),
             "clinical": is_clinical_study(item),
             "en": title,
-            "zh": translated.get(title) or str(item.get("title_zh") or item.get("zh_title") or "").strip(),
+            "zh": str(item.get("title_zh") or item.get("zh_title") or "").strip() or translated.get(title, ""),
             "abstract_zh": ("" if (abstract_zh in {translated.get(title, "").strip(), title.strip(), str(item.get("title_zh") or "").strip(), str(item.get("zh_title") or "").strip()}) else abstract_zh),
             "article_type": item.get("article_type") or item.get("type") or "类型待确认",
             "abstract_available": bool(item.get("abstract_zh") or item.get("abstract_en")),

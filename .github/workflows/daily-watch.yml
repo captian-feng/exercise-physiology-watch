@@ -7,6 +7,15 @@ on:
       - ".github/workflows/daily-watch.yml"
   schedule:
     - cron: "0 2 * * *"
+  workflow_call:
+    inputs:
+      retry_only:
+        required: false
+        type: boolean
+        default: false
+    secrets:
+      DEEPSEEK_API_KEY:
+        required: false
   workflow_dispatch:
     inputs:
       days:
@@ -37,18 +46,27 @@ jobs:
       - name: Restore current catalog
         run: |
           gzip -dkf catalog.sqlite.gz
+          python bilingual_pipeline.py start
       - name: Collect current 32 priority journals
+        if: inputs.retry_only != true
         env:
           LOOKBACK_DAYS: ${{ inputs.days || '4' }}
         run: |
-          python -u -X utf8 watch.py --days "$LOOKBACK_DAYS"
+          python -u -X utf8 watch.py --collect-only --days "$LOOKBACK_DAYS"
+      - name: Validate, translate and promote accepted papers
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: |
+          python -u -X utf8 bilingual_pipeline.py finalize
+          REPORT_DATE=$(python -c 'import sqlite3; print(sqlite3.connect("catalog.sqlite").execute("SELECT max(day) FROM runs").fetchone()[0] or "")')
+          if [ -n "$REPORT_DATE" ]; then python -u -X utf8 watch.py --render-only "$REPORT_DATE"; fi
           gzip -n -c catalog.sqlite > catalog.sqlite.gz.new
           mv catalog.sqlite.gz.new catalog.sqlite.gz
       - name: Commit daily additions and report
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog.sqlite.gz reports
+          git add catalog.sqlite.gz pending-bilingual.json.gz reports
           git diff --cached --quiet || git commit -m "Daily priority-journal literature update"
           git push
   publish:

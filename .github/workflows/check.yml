@@ -25,7 +25,17 @@ jobs:
       - name: Validate the terminology glossary
         run: python scripts/check_glossary.py
       - name: Check article classification and publication dates
-        run: python -m unittest -v test_article_types test_publication_dates test_screening test_scope_verify
+        run: python -m unittest -v test_article_types test_publication_dates test_screening test_scope_verify test_bilingual_pipeline
+      - name: Check whether the translation credential is configured
+        if: github.event_name == 'push' && github.ref == 'refs/heads/fix/unified-deepseek-publishing'
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: |
+          if [ -n "${DEEPSEEK_API_KEY:-}" ]; then
+            echo "DeepSeek credential is present (not tested against provider)."
+          else
+            echo "::warning::Repository secret DEEPSEEK_API_KEY is not configured."
+          fi
       - name: Check the website script
         run: node --check site-src/app.js
       - name: Validate the catalog and build a complete Pages package without publishing
