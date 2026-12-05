@@ -20,6 +20,8 @@ on:
     secrets:
       DEEPSEEK_API_KEY:
         required: false
+      DEEPSEEK:
+        required: false
   workflow_dispatch:
     inputs:
       days:
@@ -59,7 +61,7 @@ jobs:
           python -u -X utf8 watch.py --collect-only --days "$LOOKBACK_DAYS"
       - name: Validate, translate and promote accepted papers
         env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.DEEPSEEK }}
           INCLUDE_APPROVED: ${{ inputs.include_approved }}
         run: |
           ARGS=()
