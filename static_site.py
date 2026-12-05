@@ -1,5 +1,6 @@
 """Export the screened archive as a self-contained offline static site."""
 
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -44,6 +45,52 @@ PRIORITY_JOURNALS = (
     "Physical Therapy in Sport",
 )
 VALID_DATE = re.compile(r"[0-9]{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12][0-9]|3[01]))?)?")
+
+
+def canonical_json(value):
+    return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+
+
+def content_id(value):
+    return hashlib.sha256(canonical_json(value).encode("utf-8")).hexdigest()
+
+
+RECENT_COUNT = 300
+BUCKET_COUNT = 64
+
+
+def bucket_for(record):
+    if record.get("doi"):
+        key = "doi:" + record["doi"].strip().casefold()
+    else:
+        key = "title:" + "".join(c for c in record["en"].casefold() if c.isalnum())
+    hashed = hashlib.sha256(key.encode("utf-8")).digest()
+    return f"{hashed[0] % BUCKET_COUNT:02x}", key
+
+
+def write_search_index(records, updated, root):
+    buckets = {}
+    pages = root / "data" / "pages"
+    pages.mkdir(parents=True, exist_ok=True)
+    for record in records:
+        bucket, key = bucket_for(record)
+        buckets.setdefault(bucket, []).append((key, record))
+    chunks = []
+    for bucket, members in sorted(buckets.items()):
+        rows = [record for _, record in sorted(members, key=lambda pair: pair[0])]
+        digest = content_id([1, rows])
+        path = pages / f"{bucket}-{digest}.json"
+        chunks.append({"bucket": bucket, "digest": digest, "count": len(rows)})
+        if not path.exists():
+            path.write_text(canonical_json({"digest": digest, "records": rows}), encoding="utf-8")
+    keep = {f"{chunk['bucket']}-{chunk['digest']}.json" for chunk in chunks}
+    for old in pages.glob("*.json"):
+        if old.name not in keep:
+            old.unlink()
+    manifest = {"schema": 1, "version": updated, "total": len(records), "recent": RECENT_COUNT,
+                "revision": content_id([1, chunks]), "chunks": chunks}
+    (root / "data" / "version.json").write_text(canonical_json(manifest), encoding="utf-8")
+    return manifest
 
 
 def write_site(db, journals):
@@ -103,34 +150,17 @@ def write_site(db, journals):
     records.sort(key=lambda item: (item.get("seen") or "", item.get("published") or "", item.get("en") or ""), reverse=True)
     updated = datetime.now(timezone.utc).date().isoformat()
     present_journals = {item.get("journal") or item.get("venue") or "期刊待核实" for item, _, _ in candidates}
-    all_records = records
+    manifest = write_search_index(records, updated, ROOT / "site")
     data = {
-        "records": records,
-        "core_total": sum(1 for item in all_records if item.get("tier") == "core"),
-        "total_records": len(all_records),
+        "records": records[:RECENT_COUNT],
+        "search_index": manifest,
+        "core_total": sum(1 for item in records if item.get("tier") == "core"),
+        "total_records": len(records),
         "journals": [name for name in PRIORITY_JOURNALS if name in present_journals],
         "topics": [*PATTERNS, PUBLICATION_NOTICE, OTHER],
         "updated": updated,
     }
-    # Export a small recent-first payload for fast first paint, plus deferred pages.
-    all_records = data["records"]
-    recent_count = 300
-    data["records"] = all_records[:recent_count]
-    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    deferred = ROOT / "site" / "data" / "pages"
-    deferred.mkdir(parents=True, exist_ok=True)
-    page_size = 500
-    for old_page in deferred.glob("page-*.json"):
-        old_page.unlink()
-    for offset in range(recent_count, len(all_records), page_size):
-        page = all_records[offset:offset + page_size]
-        (deferred / f"page-{offset // page_size + 1:03d}.json").write_text(
-            json.dumps({"records": page}, ensure_ascii=False, separators=(",", ":")),
-            encoding="utf-8")
-    (ROOT / "site" / "data" / "version.json").write_text(
-        json.dumps({"version": updated, "total": len(all_records), "recent": recent_count,
-                    "page_size": page_size}, ensure_ascii=False),
-        encoding="utf-8")
+    payload = canonical_json(data).replace("<", "\\u003c")
     sources = ROOT / "site-src"
     page = (sources / "index.html").read_text(encoding="utf-8-sig")
     content = {

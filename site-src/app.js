@@ -52,80 +52,128 @@
     return [value, value];
   }
 
-  let records = data.records.map(record => ({
-    ...record,
-    publishedBounds: bounds(record.published),
-    searchable: normal([record.zh, record.en, record.doi].join(" ")),
-  }));
+  function normalizeRecord(record) {
+    return {
+      ...record,
+      publishedBounds: bounds(record.published),
+      searchable: normal([record.zh, record.en, record.doi].join(" ")),
+    };
+  }
+  let records = data.records.map(normalizeRecord);
 
-  // Progressive loading: keep the first paint small, then append cached pages.
-  const loadedPages = new Set();
+  // First paint uses the homepage snapshot. A fresh manifest selects the tiles
+  // by content so a new deployment does not invalidate unchanged tiles.
+  const inlineManifest = data.search_index;
+  let indexState = "loading";
+
   function cacheOpen() { return new Promise(resolve => {
     if (!window.indexedDB) return resolve(null);
-    const req = indexedDB.open("exercise-physiology-watch-" + (data.updated || "current"), 1);
-    req.onupgradeneeded = () => req.result.createObjectStore("pages");
-    req.onsuccess = () => resolve(req.result); req.onerror = () => resolve(null);
-  }); }
-  function normalizeRecord(record) { return { ...record, publishedBounds: bounds(record.published), searchable: normal([record.zh, record.en, record.doi].join(" ")) }; }
-  function dedupeRecords(items) {
-    const seen = new Map();
-    for (const item of items) {
-      const key = item.doi ? "doi:" + item.doi.trim().toLowerCase() : "title:" + normal(item.en || "").replace(/\\W+/gu, "");
-      if (!seen.has(key)) seen.set(key, item);
-    }
-    return [...seen.values()];
-  }
-  async function loadDeferredPages() {
-    // Prefetch deferred pages in small parallel batches. The visible list is
-    // never re-rendered here; this only warms the local cache for later
-    // searches/filter changes.
-    const batchSize = 6;
-    let db = await cacheOpen();
-    let pageNo = 1;
-    while (true) {
-      const numbers = Array.from({ length: batchSize }, (_, index) => pageNo + index);
-      const payloads = await Promise.all(numbers.map(async number => {
-        const url = "data/pages/page-" + String(number).padStart(3, "0") + ".json";
-        let payload = null;
-        if (db) {
-          try {
-            payload = await new Promise(resolve => {
-              const tx = db.transaction("pages", "readonly");
-              const q = tx.objectStore("pages").get(number);
-              q.onsuccess = () => resolve(q.result ? { records: q.result } : null);
-              q.onerror = () => resolve(null);
-            });
-          } catch (_) {}
-        }
-        if (!payload) {
-          try {
-            const res = await fetch(url);
-            if (!res.ok) return null;
-            payload = await res.json();
-          } catch (_) { return null; }
-        }
-        return { number, payload };
-      }));
-      const valid = payloads.filter(item => item && item.payload?.records?.length);
-      if (!valid.length) break;
-      for (const item of valid) {
-        const fresh = item.payload.records.map(normalizeRecord);
-        records = dedupeRecords(records.concat(fresh));
-        if (db) {
-          try {
-            const tx = db.transaction("pages", "readwrite");
-            tx.objectStore("pages").put(fresh, item.number);
-          } catch (_) {}
-        }
-      }
-      if (valid.length < batchSize) break;
-      pageNo += batchSize;
-      await new Promise(resolve => setTimeout(resolve, 0));
-    }
+    const req = indexedDB.open("exercise-physiology-watch-tiles-v1", 1);
+    req.onupgradeneeded = () => req.result.createObjectStore("tiles");
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = req.onblocked = () => resolve(null);
+  }).catch(() => null); }
+
+  function validManifest(value) {
+    return value?.schema === 1 && /^[a-f0-9]{64}$/.test(value.revision)
+      && /^\d{4}-\d{2}-\d{2}$/.test(value.version)
+      && Number.isSafeInteger(value.total) && value.total >= 0
+      && Array.isArray(value.chunks) && value.chunks.length <= 64
+      && new Set(value.chunks.map(chunk => chunk?.bucket)).size === value.chunks.length
+      && value.chunks.every(chunk => /^[0-3][a-f0-9]$/.test(chunk?.bucket)
+        && /^[a-f0-9]{64}$/.test(chunk.digest)
+        && Number.isSafeInteger(chunk.count) && chunk.count > 0)
+      && value.chunks.reduce((count, chunk) => count + chunk.count, 0) === value.total;
   }
 
-  if ("requestIdleCallback" in window) requestIdleCallback(() => loadDeferredPages());
-  else setTimeout(loadDeferredPages, 250);
+  async function readManifest() {
+    try {
+      // Do not let a cached copy of index.html or a CDN date cache pin the index.
+      const response = await fetch("data/version.json?v=" + Date.now(), {
+        cache: "no-store", signal: AbortSignal.timeout(6000)
+      });
+      if (response.ok) {
+        const value = await response.json();
+        if (validManifest(value)) return value;
+      }
+    } catch (_) {}
+    return inlineManifest;
+  }
+
+  function validTile(payload, chunk) {
+    return payload?.digest === chunk.digest && Array.isArray(payload.records)
+      && payload.records.length === chunk.count;
+  }
+
+  async function loadTile(db, chunk) {
+    if (db) {
+      try {
+        const cached = await new Promise(resolve => {
+          const tx = db.transaction("tiles", "readonly");
+          const req = tx.objectStore("tiles").get(chunk.bucket);
+          req.onsuccess = () => resolve(req.result);
+          req.onerror = tx.onabort = () => resolve(null);
+        });
+        if (validTile(cached, chunk)) return cached.records;
+      } catch (_) {}
+    }
+    const url = "data/pages/" + chunk.bucket + "-" + chunk.digest + ".json";
+    for (const cache of ["default", "reload"]) {
+      try {
+        const response = await fetch(url, { cache, signal: AbortSignal.timeout(8000) });
+        if (!response.ok) continue;
+        const payload = await response.json();
+        if (!validTile(payload, chunk)) continue;
+        if (db) {
+          try {
+            db.transaction("tiles", "readwrite").objectStore("tiles").put(payload, chunk.bucket);
+          } catch (_) {}
+        }
+        return payload.records;
+      } catch (_) {}
+    }
+    return null;
+  }
+
+  async function loadSearchIndex() {
+    const [manifest, db] = await Promise.all([readManifest(), cacheOpen()]);
+    const chunks = [...manifest.chunks];
+    const physicalWorkers = Math.min(8, chunks.length);
+    let next = 0;
+    const fresh = [];
+    await Promise.all(Array.from({ length: physicalWorkers }, async () => {
+      while (next < chunks.length) {
+        const chunk = chunks[next++];
+        const rows = await loadTile(db, chunk);
+        if (rows) fresh.push(...rows);
+      }
+    }));
+    db?.close();
+    indexState = fresh.length === manifest.total ? "ready" : "incomplete";
+    if (fresh.length || !manifest.total) records = fresh.map(normalizeRecord);
+    if (indexState === "ready") {
+      get("total-articles").textContent = records.filter(record => record.tier === "core").length.toLocaleString("zh-CN");
+      get("updated").textContent = "最近检索 " + manifest.version;
+      extendFilters();
+    }
+    // A DOI entered before loading completed resolves without another keystroke.
+    render();
+  }
+
+  function extendFilters() {
+    const unseenJournals = [...new Set(records.map(record => record.journal))]
+      .filter(value => !allJournals.includes(value));
+    const unseenTopics = [...new Set(records.map(record => record.topic))]
+      .filter(value => !allTopics.includes(value));
+    addOptions(journal, unseenJournals.sort(compareJournal));
+    addOptions(topic, unseenTopics.sort(compareTopic));
+    for (const value of unseenTopics) addExclusion(value, value);
+    allJournals.push(...unseenJournals);
+    allTopics.push(...unseenTopics);
+  }
+
+  if ("requestIdleCallback" in window) requestIdleCallback(loadSearchIndex, { timeout: 500 });
+  else setTimeout(loadSearchIndex, 250);
 
   function node(tag, className, text) {
     const element = document.createElement(tag);
@@ -342,7 +390,9 @@
 
     const maxPage = Math.max(1, Math.ceil(matches.length / pageSize));
     page = Math.min(page, maxPage);
-    get("result-count").textContent = matches.length.toLocaleString("zh-CN") + " 篇";
+    const countText = matches.length.toLocaleString("zh-CN") + " 篇";
+    get("result-count").textContent = indexState === "loading" ? "正在加载完整索引…"
+      : countText + (indexState === "incomplete" ? "（部分索引未加载）" : "");
     get("pagination").hidden = matches.length <= pageSize;
     get("prev").disabled = page === 1;
     get("next").disabled = page === maxPage;
@@ -351,6 +401,13 @@
       renderRows(matches.slice((page - 1) * pageSize, page * pageSize));
     } else {
       const empty = node("div", "empty");
+      if (indexState !== "ready") {
+        const loading = indexState === "loading";
+        empty.append(node("strong", "", loading ? "正在搜索完整文献库…" : "部分文献暂时无法搜索"));
+        empty.append(node("p", "", loading ? "加载后会自动更新结果。" : "请刷新网页后重试。"));
+        articles.replaceChildren(empty);
+        return;
+      }
       empty.append(node("strong", "", "没有符合条件的论文"));
       empty.append(node("p", "", topic.value && exclusions.has(topic.value)
         ? "「只看专题」中选中的专题已被排除，可取消对应排除项。"
