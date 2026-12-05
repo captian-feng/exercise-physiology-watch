@@ -121,8 +121,9 @@ def row_dict(doi, pmid, fingerprint, item, seen):
 
 
 def apply(db, start, api_key, translate=deepseek, fetch_pubmed=pubmed_batch,
-          fetch_crossref=crossref, clock=time.time, pause=time.sleep, limit=240, repair=40):
+          fetch_crossref=crossref, clock=time.time, pause=time.sleep, limit=240, repair=40, translation_limit=None):
     counts, existing_repairs = Counter(), {}
+    pilot_dois = []
     queue = load_queue()
     today = int(clock())
     # Transfer only newly added rows that would otherwise appear on the website.
@@ -197,7 +198,8 @@ def apply(db, start, api_key, translate=deepseek, fetch_pubmed=pubmed_batch,
     for key, row in candidates.items():
         item = row["item"]
         if valid(item):
-            release(key, row)
+            if translation_limit is None:
+                release(key, row)
             continue
         en = abstract_of(item) or clean(fetched.get(row["pmid"]))
         if not en and row["doi"]:
@@ -225,6 +227,9 @@ def apply(db, start, api_key, translate=deepseek, fetch_pubmed=pubmed_batch,
         if api_key:
             todo.append((key, row))
 
+    if translation_limit is not None:
+        counts["deferred_by_pilot_limit"] = max(0, len(todo) - translation_limit)
+        todo = todo[:translation_limit]
     started = time.monotonic()
     for i in range(0, len(todo), 5):
         if time.monotonic() - started > 1200:
@@ -233,6 +238,7 @@ def apply(db, start, api_key, translate=deepseek, fetch_pubmed=pubmed_batch,
         batch = todo[i:i+5]
         req = [{"id": str(j + 1), "title": clean(row["item"]["title"]),
                 "abstract": abstract_of(row["item"])} for j, (_, row) in enumerate(batch)]
+        counts["sent_to_deepseek"] += len(req)
         try:
             response = translate(req, api_key)
         except HTTPError as exc:
@@ -264,9 +270,13 @@ def apply(db, start, api_key, translate=deepseek, fetch_pubmed=pubmed_batch,
             translated["bilingual_verified"] = True
             row["item"] = translated
             release(key, row)
+            if translation_limit is not None and row["doi"]:
+                pilot_dois.append(row["doi"])
     counts["pending"] = len(queue)
     save_queue(queue)
     print("Bilingual pipeline:", json.dumps(dict(counts), ensure_ascii=False, sort_keys=True))
+    if translation_limit is not None:
+        print("Pilot verified DOIs:", json.dumps(pilot_dois, ensure_ascii=False))
     return counts
 
 
@@ -320,8 +330,12 @@ def main():
         else:
             if args.approved:
                 import_approved(db)
+            pilot = os.environ.get("BILINGUAL_PILOT_LIMIT", "").strip()
+            translation_limit = int(pilot) if pilot else None
+            if translation_limit is not None and not 1 <= translation_limit <= 10:
+                raise SystemExit("Pilot translation limit must be between 1 and 10")
             apply(db, int(MARKER.read_text(encoding="utf-8")),
-                  os.environ.get("DEEPSEEK_API_KEY", "").strip())
+                  os.environ.get("DEEPSEEK_API_KEY", "").strip(), translation_limit=translation_limit)
 
 
 if __name__ == "__main__":

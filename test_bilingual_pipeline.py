@@ -29,10 +29,10 @@ class PipelineTest(unittest.TestCase):
                          json.dumps(dict(title=f"Article {ident}", tier=tier, abstract_en=en, **fields)),
                          "2026-12-05"))
 
-    def run_batch(self, start, key, translate, crossref=lambda _: "", seconds=1800000000):
+    def run_batch(self, start, key, translate, crossref=lambda _: "", seconds=1800000000, translation_limit=None):
         return pipeline.apply(self.db, start, key, translate=translate, fetch_pubmed=lambda _: {},
                               fetch_crossref=crossref, clock=lambda: seconds,
-                              pause=lambda _: None, repair=0)
+                              pause=lambda _: None, repair=0, translation_limit=translation_limit)
 
     def test_only_vetted_sent_and_only_complete_inserted(self):
         self.add(1, "core", "During exercise fatigue increased. " * 18, title_zh="保留人工核定标题")
@@ -72,6 +72,20 @@ class PipelineTest(unittest.TestCase):
             seconds=1800000000 + 86401)
         self.assertEqual(result["published_new"], 1)
         self.assertFalse(pipeline.load_queue())
+
+    def test_rollout_cap_counts_every_paper_sent_across_batches(self):
+        for rid in range(1, 14):
+            self.add(rid, "core", "During exercise fatigue increased. " * 18)
+        batches = []
+        def translator(items, key):
+            batches.append(len(items))
+            return {item["id"]: {"title_zh": "运动时的疲劳变化", "abstract_zh":
+                "研究考察运动期间疲劳变化，结果显示运动期间疲劳增加。" * 6} for item in items}
+        result = self.run_batch(0, "fake-key", translator, translation_limit=10)
+        self.assertEqual(batches, [5, 5])
+        self.assertEqual(result["sent_to_deepseek"], 10)
+        self.assertEqual(result["published_new"], 10)
+        self.assertEqual(result["pending"], 3)
 
 
 if __name__ == "__main__":

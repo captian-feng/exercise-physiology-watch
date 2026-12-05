@@ -63,6 +63,8 @@ jobs:
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.DEEPSEEK }}
           INCLUDE_APPROVED: ${{ inputs.include_approved }}
+          # Production rollout is a bounded ten-paper pilot; scheduled runs use the normal budget.
+          BILINGUAL_PILOT_LIMIT: ${{ github.event_name == 'push' && '10' || '' }}
         run: |
           ARGS=()
           if [ "$INCLUDE_APPROVED" = "true" ]; then ARGS+=(--approved); fi

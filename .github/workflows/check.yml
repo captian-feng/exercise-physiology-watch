@@ -36,11 +36,6 @@ jobs:
           with sqlite3.connect("catalog.sqlite") as db:
               assert db.execute("PRAGMA quick_check").fetchone() == ("ok",), "catalog check failed"
           PY
-      - name: Translate one already-vetted paper into a local preview
-        if: github.event_name == 'push' && github.ref == 'refs/heads/fix/unified-deepseek-publishing'
-        env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.DEEPSEEK }}
-        run: python -u smoke_bilingual_preview.py translate
       - name: Build and check the local preview
         run: |
           python -u build_pages.py
