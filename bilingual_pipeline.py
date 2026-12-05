@@ -121,7 +121,8 @@ def row_dict(doi, pmid, fingerprint, item, seen):
 
 
 def apply(db, start, api_key, translate=deepseek, fetch_pubmed=pubmed_batch,
-          fetch_crossref=crossref, clock=time.time, pause=time.sleep, limit=240, repair=40, translation_limit=None):
+          fetch_crossref=crossref, clock=time.time, pause=time.sleep, limit=240, repair=40, translation_limit=None,
+          allowed_keys=None):
     counts, existing_repairs = Counter(), {}
     pilot_dois = []
     queue = load_queue()
@@ -161,7 +162,8 @@ def apply(db, start, api_key, translate=deepseek, fetch_pubmed=pubmed_batch,
             if len(existing_repairs) == repair:
                 break
 
-    ready = [(k, r) for k, r in queue.items() if r.get("retry", 0) <= today]
+    ready = [(k, r) for k, r in queue.items() if r.get("retry", 0) <= today
+             and (allowed_keys is None or k in allowed_keys)]
     ready.sort(key=lambda pair: (pair[1]["first_seen"], pair[0]))
     candidates = dict(ready[:limit])
     if api_key:
@@ -270,19 +272,22 @@ def apply(db, start, api_key, translate=deepseek, fetch_pubmed=pubmed_batch,
             translated["bilingual_verified"] = True
             row["item"] = translated
             release(key, row)
-            if translation_limit is not None and row["doi"]:
+            if (translation_limit is not None or allowed_keys is not None) and row["doi"]:
                 pilot_dois.append(row["doi"])
     counts["pending"] = len(queue)
     save_queue(queue)
     print("Bilingual pipeline:", json.dumps(dict(counts), ensure_ascii=False, sort_keys=True))
     if translation_limit is not None:
         print("Pilot verified DOIs:", json.dumps(pilot_dois, ensure_ascii=False))
+    if allowed_keys is not None:
+        print("Approved batch verified DOIs:", json.dumps(pilot_dois, ensure_ascii=False))
     return counts
 
 
-def import_approved(db):
+def import_approved(db, paths=None):
     """Route the repository's explicit DOI approvals through the same publication gate."""
-    for path in sorted(Path("approved-records").glob("*.json")):
+    keys = set()
+    for path in sorted(Path("approved-records").glob("*.json") if paths is None else paths):
         for approved in json.loads(path.read_text(encoding="utf-8")).get("records", []):
             item = dict(approved.get("article") or {})
             doi = clean(item.get("doi") or approved.get("doi")).casefold()
@@ -291,6 +296,8 @@ def import_approved(db):
                 continue
             item.update({"doi": doi, "title": title, "url": "https://doi.org/" + doi})
             item["type"] = approved.get("article_type") or item.get("type") or ""
+            if approved.get("catalog_section") == "related":
+                item["approved_catalog_section"] = "related"
             if approved.get("topic"):
                 item["topics"] = [approved["topic"]]
             for source, target in [("zh_title", "title_zh"), ("zh_abstract", "abstract_zh"),
@@ -302,6 +309,7 @@ def import_approved(db):
             pmid = str(approved.get("pmid") or item.get("pmid") or "")
             fp = "approved:" + doi
             row = row_dict(doi, pmid, fp, item, datetime.now(timezone(timedelta(hours=8))).date().isoformat())
+            keys.add(identifier(doi, pmid, fp))
             match = existing(db, row)
             if match:
                 published = json.loads(match[1])
@@ -317,25 +325,36 @@ def import_approved(db):
                 db.execute("INSERT INTO articles(doi,pmid,fingerprint,data,first_seen) VALUES (?,?,?,?,?)",
                            (doi, pmid, fp, json.dumps(item, ensure_ascii=False), row["first_seen"]))
 
+    return keys
+
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("action", choices=["start", "finalize"])
     parser.add_argument("--approved", action="store_true")
+    parser.add_argument("--approved-file", action="append", type=Path)
     args = parser.parse_args()
     with sqlite3.connect("catalog.sqlite") as db:
         if args.action == "start":
             start = db.execute("SELECT coalesce(max(id),0) FROM articles").fetchone()[0]
             MARKER.write_text(str(start), encoding="utf-8")
         else:
-            if args.approved:
+            allowed = None
+            if args.approved_file:
+                for path in args.approved_file:
+                    if path.parent != Path("approved-records") or path.suffix != ".json" or not path.is_file():
+                        parser.error("An approved file must be a JSON file in approved-records/")
+                allowed = import_approved(db, args.approved_file)
+            elif args.approved:
                 import_approved(db)
             pilot = os.environ.get("BILINGUAL_PILOT_LIMIT", "").strip()
             translation_limit = int(pilot) if pilot else None
             if translation_limit is not None and not 1 <= translation_limit <= 10:
                 raise SystemExit("Pilot translation limit must be between 1 and 10")
             apply(db, int(MARKER.read_text(encoding="utf-8")),
-                  os.environ.get("DEEPSEEK_API_KEY", "").strip(), translation_limit=translation_limit)
+                  os.environ.get("DEEPSEEK_API_KEY", "").strip(), translation_limit=translation_limit,
+                  repair=40 if allowed is None else 0, limit=240 if allowed is None else len(allowed),
+                  allowed_keys=allowed)
 
 
 if __name__ == "__main__":

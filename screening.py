@@ -488,7 +488,7 @@ def exclusion_reason(item):
 def relevance_tier(item):
     reason = exclusion_reason(item)
     if reason is None:
-        return "core"
+        return "related" if item.get("approved_catalog_section") == "related" else "core"
     if reason in (UNCERTAIN_RELEVANCE, RECOVERED_CONTEXT) and not is_clinical_study(item):
         return "related"
     return None

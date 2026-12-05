@@ -1,0 +1,144 @@
+{
+  "batch": "ten-day-gap-2026-12-05",
+  "records": [
+    {
+      "doi": "10.3389/fspor.2026.1978077",
+      "title": "Acute effects of work-matched concentric vs. eccentric resistance exercise on gastrocnemius medialis muscle architecture and tissue organization in basketball players",
+      "pmid": "",
+      "article_type": "Journal Article",
+      "article": {
+        "doi": "10.3389/fspor.2026.1978077",
+        "title": "Acute effects of work-matched concentric vs. eccentric resistance exercise on gastrocnemius medialis muscle architecture and tissue organization in basketball players",
+        "author": "Lesinski",
+        "date": "2026-12-03",
+        "venue": "Frontiers in Sports and Active Living",
+        "type": "Journal Article",
+        "online_date": "2026-12-03",
+        "url": "https://doi.org/10.3389/fspor.2026.1978077"
+      },
+      "catalog_section": "core",
+      "verified_source": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1978077/abstract"
+    },
+    {
+      "doi": "10.3389/fspor.2026.2012575",
+      "title": "Inside beach sprint rowing: fatigue, performance and technique",
+      "pmid": "",
+      "article_type": "Journal Article",
+      "article": {
+        "doi": "10.3389/fspor.2026.2012575",
+        "title": "Inside beach sprint rowing: fatigue, performance and technique",
+        "author": "Cardoso",
+        "date": "2026-12-02",
+        "venue": "Frontiers in Sports and Active Living",
+        "type": "Journal Article",
+        "online_date": "2026-12-02",
+        "url": "https://doi.org/10.3389/fspor.2026.2012575"
+      },
+      "catalog_section": "core",
+      "verified_source": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.2012575/abstract"
+    },
+    {
+      "doi": "10.3389/fspor.2026.2000539",
+      "title": "Trunk and upper limb electromyographic responses to symmetrical and asymmetrical machine chest press in healthy young men",
+      "pmid": "",
+      "article_type": "Journal Article",
+      "article": {
+        "doi": "10.3389/fspor.2026.2000539",
+        "title": "Trunk and upper limb electromyographic responses to symmetrical and asymmetrical machine chest press in healthy young men",
+        "author": "Nakata",
+        "date": "2026-12-02",
+        "venue": "Frontiers in Sports and Active Living",
+        "type": "Journal Article",
+        "online_date": "2026-12-02",
+        "url": "https://doi.org/10.3389/fspor.2026.2000539"
+      },
+      "catalog_section": "core",
+      "verified_source": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.2000539/abstract"
+    },
+    {
+      "doi": "10.3389/fspor.2026.2018715",
+      "title": "External-load indicators associated with set outcomes in competitive junior male tennis players: an exploratory screening with between- and within-player variance decomposition",
+      "pmid": "",
+      "article_type": "Journal Article",
+      "article": {
+        "doi": "10.3389/fspor.2026.2018715",
+        "title": "External-load indicators associated with set outcomes in competitive junior male tennis players: an exploratory screening with between- and within-player variance decomposition",
+        "author": "Wang",
+        "date": "2026-11-30",
+        "venue": "Frontiers in Sports and Active Living",
+        "type": "Journal Article",
+        "online_date": "2026-11-30",
+        "url": "https://doi.org/10.3389/fspor.2026.2018715"
+      },
+      "catalog_section": "core",
+      "verified_source": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.2018715/abstract"
+    },
+    {
+      "doi": "10.1088/2057-1976/aec3ab",
+      "title": "Comparisons of seismocardiographic sensor positions for VO2max estimations.",
+      "pmid": "43050711",
+      "article_type": "Journal Article",
+      "article": {
+        "doi": "10.1088/2057-1976/aec3ab",
+        "title": "Comparisons of seismocardiographic sensor positions for VO2max estimations.",
+        "pmid": "43050711",
+        "author": "Svensen",
+        "date": "2026-11-27",
+        "venue": "Biomedical physics & engineering express",
+        "mesh": [
+          "Humans",
+          "Male",
+          "Oxygen Consumption",
+          "Algorithms",
+          "Adult",
+          "Signal Processing, Computer-Assisted",
+          "Cardiorespiratory Fitness",
+          "Accelerometry",
+          "Young Adult"
+        ],
+        "type": "Journal Article",
+        "online_date": "2026-11-27",
+        "url": "https://doi.org/10.1088/2057-1976/aec3ab"
+      },
+      "catalog_section": "core",
+      "verified_source": "https://pubmed.ncbi.nlm.nih.gov/43050711/"
+    },
+    {
+      "doi": "10.1088/1741-2552/aec78a",
+      "title": "DFC-3DCT: a novel 3DCNN-Transformer model guided by dynamic functional connectivity for functional near-infrared spectroscopy isometric grip force classification.",
+      "pmid": "43103004",
+      "article_type": "Journal Article",
+      "article": {
+        "doi": "10.1088/1741-2552/aec78a",
+        "title": "DFC-3DCT: a novel 3DCNN-Transformer model guided by dynamic functional connectivity for functional near-infrared spectroscopy isometric grip force classification.",
+        "pmid": "43103004",
+        "author": "Kuang",
+        "date": "2026-11-27",
+        "venue": "Journal of neural engineering",
+        "type": "Journal Article",
+        "online_date": "2026-11-27",
+        "url": "https://doi.org/10.1088/1741-2552/aec78a"
+      },
+      "catalog_section": "related",
+      "verified_source": "https://pubmed.ncbi.nlm.nih.gov/43103004/"
+    },
+    {
+      "doi": "10.3389/fspor.2026.1945911",
+      "title": "A role-specific decision tree framework for interpreting wearable monitoring data in professional soccer",
+      "pmid": "",
+      "article_type": "Journal Article",
+      "article": {
+        "doi": "10.3389/fspor.2026.1945911",
+        "title": "A role-specific decision tree framework for interpreting wearable monitoring data in professional soccer",
+        "author": "Parsa",
+        "date": "2026-12-04",
+        "venue": "Frontiers in Sports and Active Living",
+        "type": "Journal Article",
+        "online_date": "2026-12-04",
+        "url": "https://doi.org/10.3389/fspor.2026.1945911"
+      },
+      "catalog_section": "related",
+      "verified_source": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1945911/abstract"
+    }
+  ]
+}

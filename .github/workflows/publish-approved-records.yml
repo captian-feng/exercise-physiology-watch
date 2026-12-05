@@ -6,16 +6,97 @@ on:
     paths:
       - "approved-records/*.json"
   workflow_dispatch:
+    inputs:
+      batch:
+        description: "Exact JSON path under approved-records/"
+        required: true
 
 permissions:
   contents: write
   pages: write
   id-token: write
 
+concurrency:
+  group: literature-catalog-writer
+  cancel-in-progress: false
+
 jobs:
+  approve-and-translate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Identify the approval files changed by this push
+        shell: bash
+        env:
+          BEFORE: ${{ github.event.before }}
+          APPROVAL_SHA: ${{ github.sha }}
+          EVENT_NAME: ${{ github.event_name }}
+          DISPATCH_BATCH: ${{ inputs.batch }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            printf '%s\n' "$DISPATCH_BATCH" > .approval-files
+          else
+            git fetch --no-tags --depth=1 origin "$BEFORE" "$APPROVAL_SHA"
+            git diff --name-only --diff-filter=AM "$BEFORE" "$APPROVAL_SHA" -- 'approved-records/*.json' > .approval-files
+          fi
+          test -s .approval-files
+          while IFS= read -r path; do
+            if ! [[ "$path" =~ ^approved-records/[A-Za-z0-9._-]+\.json$ ]] || [ ! -f "$path" ]; then
+              printf 'Invalid approval file: %s\n' "$path" >&2
+              exit 1
+            fi
+            printf 'Approved file: %s\n' "$path"
+          done < .approval-files
+      - name: Translate this approved batch only
+        shell: bash
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.DEEPSEEK }}
+        run: |
+          set -euo pipefail
+          test -n "$DEEPSEEK_API_KEY"
+          gzip -dkf catalog.sqlite.gz
+          python -u bilingual_pipeline.py start
+          ARGS=()
+          while IFS= read -r path; do ARGS+=(--approved-file "$path"); done < .approval-files
+          python -u -X utf8 bilingual_pipeline.py finalize "${ARGS[@]}"
+      - name: Verify selected records and the full archive
+        run: |
+          python - <<'PY'
+          import json, sqlite3
+          from pathlib import Path
+          from bilingual_pipeline import valid
+          from screening import relevance_tier
+          paths = Path(".approval-files").read_text().splitlines()
+          with sqlite3.connect("catalog.sqlite") as db:
+              for path in paths:
+                  for row in json.loads(Path(path).read_text())["records"]:
+                      doi = row.get("doi") or row["article"]["doi"]
+                      entries = [json.loads(x[0]) for x in db.execute(
+                          "SELECT data FROM articles WHERE lower(doi)=lower(?)",(doi,))]
+                      print(json.dumps({"doi": doi, "bilingual": any(valid(item) for item in entries),
+                                        "section": next((relevance_tier(item) for item in entries if valid(item)),None)},
+                                       ensure_ascii=False))
+          PY
+          gzip -n -c catalog.sqlite > catalog.sqlite.gz.new
+          mv catalog.sqlite.gz.new catalog.sqlite.gz
+          python -u build_pages.py
+      - name: Persist the approved batch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.sqlite.gz pending-bilingual.json.gz
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish translated selected literature"
+            git push origin HEAD:main
+          fi
   publish:
-    uses: ./.github/workflows/daily-watch.yml
-    with:
-      retry_only: true
-      include_approved: true
-    secrets: inherit
+    needs: approve-and-translate
+    uses: ./.github/workflows/deploy-pages.yml
