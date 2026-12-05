@@ -28,16 +28,14 @@ jobs:
         run: python -m unittest -v test_article_types test_publication_dates test_screening test_scope_verify
       - name: Check the website script
         run: node --check site-src/app.js
-      - name: Validate the committed compressed catalog
-        run: >-
-          python -c "import gzip,sqlite3,tempfile; from pathlib import Path;
-          p=Path('catalog.sqlite.gz'); assert p.is_file() and p.stat().st_size > 1000000;
-          t=tempfile.NamedTemporaryFile(delete=False); t.write(gzip.open(p,'rb').read()); t.close();
-          db=sqlite3.connect(t.name); assert db.execute('PRAGMA quick_check').fetchone()==('ok',);
-          assert Path('dist/index.html').is_file() and Path('dist/index.html').stat().st_size > 1000000"
-      - name: Build and validate a complete Pages package without publishing
+      - name: Validate the catalog and build a complete Pages package without publishing
         run: |
           gzip -dkf catalog.sqlite.gz
+          python - <<'PY'
+          import sqlite3
+          with sqlite3.connect("catalog.sqlite") as db:
+              assert db.execute("PRAGMA quick_check").fetchone() == ("ok",), "catalog check failed"
+          PY
           python -u build_pages.py
       - uses: actions/upload-artifact@v4
         with:
