@@ -25,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Install publisher-fetch dependencies
+        run: grep -E "^(beautifulsoup4|requests)==" requirements.txt | python -m pip install -r /dev/stdin
       - name: Restore current catalog
         run: |
           gzip -dkf catalog.sqlite.gz
@@ -32,7 +34,7 @@ jobs:
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: |
-          python -X utf8 watch.py --log --days ${{ inputs.days || '4' }}
+          python -u -X utf8 watch.py --days ${{ inputs.days || '4' }}
           mkdir -p dist
           cp site/index.html dist/index.html
           gzip -c catalog.sqlite > catalog.sqlite.gz.new
