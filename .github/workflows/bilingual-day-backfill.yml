@@ -42,7 +42,11 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY || secrets.DEEPSEEK }}
         run: |
           gzip -dkf catalog.sqlite.gz
-          python -u -X utf8 backfill_publication_day.py --date "$BACKFILL_DAY"
+          ARGS=()
+          if [ "${{ github.event_name }}" = push ] && [ "$BACKFILL_DAY" = 2026-12-05 ]; then
+            ARGS+=(--retry-list dec05-recovery-dois.json)
+          fi
+          python -u -X utf8 backfill_publication_day.py --date "$BACKFILL_DAY" "${ARGS[@]}"
       - name: Save exact counts and outstanding source records
         uses: actions/upload-artifact@v4
         with:

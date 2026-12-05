@@ -131,7 +131,8 @@ def translate_group(group, api_key, send):
 
 
 def run(db, day, api_key, *, send=deepseek, fetch_pubmed=pubmed_batch,
-        fetch_crossref=crossref, fetch_europe=europe_pmc, workers=4, apply_changes=True):
+        fetch_crossref=crossref, fetch_europe=europe_pmc, workers=4, apply_changes=True,
+        targets=None, refetch=frozenset(), resolve=resolve_source, batch_size=BATCH):
     queue = load_queue()
     entries = {}
     for doi, pmid, fingerprint, raw, seen in db.execute("""
@@ -159,7 +160,11 @@ def run(db, day, api_key, *, send=deepseek, fetch_pubmed=pubmed_batch,
 
     ready = {key: audit_row(row, role, "already_complete") for key, (row, role) in entries.items()
              if role == "live" and is_complete(row["item"])}
-    needs = [(key, row, role) for key, (row, role) in entries.items() if key not in ready]
+    needs = [(key, row, role) for key, (row, role) in entries.items()
+             if key not in ready and (targets is None or row["doi"].casefold() in targets)]
+    ready.update({key: audit_row(row, role, "not_requested")
+                  for key, (row, role) in entries.items()
+                  if targets is not None and key not in ready and row["doi"].casefold() not in targets})
     print("Day scope:", json.dumps({"date": day, "total": len(entries), "already_complete": len(ready),
                                    "needs_translation": len(needs)}, ensure_ascii=False), flush=True)
     if not apply_changes:
@@ -168,7 +173,7 @@ def run(db, day, api_key, *, send=deepseek, fetch_pubmed=pubmed_batch,
     if not api_key and needs:
         raise RuntimeError("Missing DeepSeek API secret")
 
-    pmids = list(dict.fromkeys(row["pmid"] for _, row, _ in needs if row["pmid"] and not abstract_of(row["item"])))
+    pmids = list(dict.fromkeys(row["pmid"] for _, row, _ in needs if row["pmid"] and (not abstract_of(row["item"]) or row["doi"].casefold() in refetch)))
     med = {}
     pubmed_failed = set()
     for start in range(0, len(pmids), 80):
@@ -179,7 +184,12 @@ def run(db, day, api_key, *, send=deepseek, fetch_pubmed=pubmed_batch,
             pubmed_failed.update(batch)
     release_day = max(day, datetime.now(timezone(timedelta(hours=8))).date().isoformat())
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        findings = pool.map(lambda entry: resolve_source(entry[1], med, fetch_crossref, fetch_europe), needs)
+        def lookup(entry):
+            row = entry[1]
+            if row["doi"].casefold() in refetch and clean(med.get(row["pmid"])):
+                return clean(med[row["pmid"]]), "PubMed"
+            return resolve(row, med, fetch_crossref, fetch_europe)
+        findings = pool.map(lookup, needs)
         jobs = []
         for (key, row, role), (en, reason) in zip(needs, findings):
             if not en:
@@ -194,7 +204,7 @@ def run(db, day, api_key, *, send=deepseek, fetch_pubmed=pubmed_batch,
             "unresolved": dict(Counter(result["status"] for result in ready.values()
                                        if result["status"] != "already_complete"))}), flush=True)
 
-        chunks = [jobs[i:i+BATCH] for i in range(0, len(jobs), BATCH)]
+        chunks = [jobs[i:i+batch_size] for i in range(0, len(jobs), batch_size)]
         for offset in range(0, len(chunks), workers):
             fatal = None
             for results in pool.map(lambda group: translate_group(group, api_key, send), chunks[offset:offset+workers]):
@@ -225,10 +235,31 @@ def main():
     parser.add_argument("--date", required=True, type=lambda value: date.fromisoformat(value).isoformat())
     parser.add_argument("--audit", type=Path, default=Path("bilingual-day-audit.json"))
     parser.add_argument("--inventory-only", action="store_true")
+    parser.add_argument("--retry-list", type=Path)
     args = parser.parse_args()
+    options = {}
+    if args.retry_list:
+        from publication_source_recovery import publisher_abstract
+        repair = json.loads(args.retry_list.read_text(encoding="utf-8"))
+        if repair["date"] != args.date:
+            parser.error("Retry date does not match the selected publication date")
+
+        def extended_source(row, med, crossref, europe):
+            abstract, reason = resolve_source(row, med, crossref, europe)
+            if abstract or not row["doi"]:
+                return abstract, reason
+            try:
+                recovered = publisher_abstract(row["doi"])
+            except ERRORS:
+                return "", "publisher_source_unavailable"
+            return (recovered, "Publisher") if recovered else ("", reason)
+
+        options.update(targets={value.casefold() for value in repair["dois"]},
+                       refetch={value.casefold() for value in repair["refetch"]},
+                       resolve=extended_source, batch_size=1)
     with sqlite3.connect("catalog.sqlite") as db:
         items = run(db, args.date, os.getenv("DEEPSEEK_API_KEY", "").strip(),
-                    apply_changes=not args.inventory_only)
+                    apply_changes=not args.inventory_only, **options)
     counts = Counter(row["status"] for row in items.values())
     complete = {"already_complete", "published_new", "repaired_live"}
     summary = {"date": args.date, "total": len(items), "complete": sum(counts[c] for c in complete),
