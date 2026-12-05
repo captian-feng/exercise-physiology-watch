@@ -247,8 +247,8 @@ def pull(fn, args, limit=None):
         # The cap is passed by keyword: pubmed() takes "until" before "limit",
         # so a positional argument would land in the wrong slot.
         return list(fn(*args, limit=limit)), ""
-    except (OSError, ValueError, KeyError, ElementTree.ParseError) as error:
-        return [], str(error)
+    except (OSError, ValueError, KeyError, ImportError, TypeError, ElementTree.ParseError) as error:
+        return [], f"{type(error).__name__}: {error}"
 
 
 # DOI prefixes that identify a preprint or a study registration rather than the

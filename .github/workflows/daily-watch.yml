@@ -1,6 +1,10 @@
 name: Daily journal watch
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/daily-watch.yml"
   schedule:
     - cron: "0 2 * * *"
   workflow_dispatch:
@@ -12,9 +16,11 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
-  group: daily-journal-watch
+  group: literature-catalog-writer
   cancel-in-progress: false
 
 jobs:
@@ -26,23 +32,25 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install publisher-fetch dependencies
-        run: grep -E "^(beautifulsoup4|requests)==" requirements.txt | python -m pip install -r /dev/stdin
+        shell: bash
+        run: grep -E '^(beautifulsoup4|requests)==' requirements.txt | python -m pip install -r /dev/stdin
       - name: Restore current catalog
         run: |
           gzip -dkf catalog.sqlite.gz
       - name: Collect current 32 priority journals
         env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          LOOKBACK_DAYS: ${{ inputs.days || '4' }}
         run: |
-          python -u -X utf8 watch.py --days ${{ inputs.days || '4' }}
-          mkdir -p dist
-          cp site/index.html dist/index.html
-          gzip -c catalog.sqlite > catalog.sqlite.gz.new
+          python -u -X utf8 watch.py --days "$LOOKBACK_DAYS"
+          gzip -n -c catalog.sqlite > catalog.sqlite.gz.new
           mv catalog.sqlite.gz.new catalog.sqlite.gz
       - name: Commit daily additions and report
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog.sqlite.gz site reports dist
+          git add catalog.sqlite.gz reports
           git diff --cached --quiet || git commit -m "Daily priority-journal literature update"
           git push
+  publish:
+    needs: watch
+    uses: ./.github/workflows/deploy-pages.yml

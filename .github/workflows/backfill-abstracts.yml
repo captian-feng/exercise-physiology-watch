@@ -1,9 +1,6 @@
 name: 分批检索并翻译缺失摘要
 
 on:
-  push:
-    paths:
-      - "scripts/backfill_abstracts.py"
   schedule:
     - cron: "37 2 * * *"
       timezone: Asia/Shanghai
@@ -15,57 +12,42 @@ permissions:
   id-token: write
 
 concurrency:
-  group: abstract-backfill
+  group: literature-catalog-writer
   cancel-in-progress: false
 
 jobs:
   backfill:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.persist.outputs.changed }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
-        with: {python-version: "3.12"}
+        with:
+          python-version: "3.12"
       - name: Restore archive
-        run: python -c "import gzip,shutil; shutil.copyfileobj(gzip.open('catalog.sqlite.gz','rb'),open('catalog.sqlite','wb'))"
+        run: gzip -dkf catalog.sqlite.gz
       - name: Fetch and translate one batch
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           ABSTRACT_BATCH_SIZE: "500"
-        run: python -X utf8 scripts/backfill_abstracts.py
-      - name: Rebuild compact page dataset
+        run: python -u -X utf8 scripts/backfill_abstracts.py
+      - name: Persist archive
+        id: persist
         run: |
-          python - <<'PY'
-          import gzip, json, sqlite3, shutil
-          from pathlib import Path
-          db=sqlite3.connect('catalog.sqlite')
-          page=Path('dist/index.html').read_text(encoding='utf-8')
-          tag='<script id="dataset" type="application/json">'; a=page.index(tag)+len(tag); b=page.index('</script>',a)
-          data=json.loads(page[a:b]); bydoi={}
-          for doi,raw in db.execute('select doi,data from articles where doi is not null'):
-              x=json.loads(raw); bydoi[doi.lower()]=x
-          changed=0
-          for row in data['records']:
-              x=bydoi.get(str(row.get('d','')).lower())
-              if x and x.get('abstract_zh'):
-                  row['summary']=x['abstract_zh']; row['summary_source']=x.get('abstract_source','PubMed/Crossref + DeepSeek'); changed+=1
-          Path('dist/index.html').write_text(page[:a]+json.dumps(data,ensure_ascii=False,separators=(',',':'))+page[b:],encoding='utf-8')
-          db.close(); print('page summaries updated',changed)
-          PY
-      - name: Persist archive and deploy
-        run: |
-          python -c "import gzip,shutil; shutil.copyfileobj(open('catalog.sqlite','rb'),gzip.open('catalog.sqlite.gz','wb',compresslevel=9))"
-          git config user.name github-actions[bot]
+          gzip -n -c catalog.sqlite > catalog.sqlite.gz.new
+          mv catalog.sqlite.gz.new catalog.sqlite.gz
+          git config user.name "github-actions[bot]"
           git config user.email 41898282+users.noreply.github.com
-          git add catalog.sqlite.gz dist/index.html
-          git diff --cached --quiet || git commit -m "Backfill missing abstracts in bounded batch"
-          git push
-      - uses: actions/upload-pages-artifact@v4
-        with: {path: dist}
-  deploy:
+          git add catalog.sqlite.gz
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Backfill missing literature abstracts"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+  publish:
     needs: backfill
-    runs-on: ubuntu-latest
-    environment: {name: github-pages}
-    permissions: {pages: write, id-token: write}
-    steps:
-      - uses: actions/deploy-pages@v4
-
+    if: needs.backfill.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy-pages.yml
