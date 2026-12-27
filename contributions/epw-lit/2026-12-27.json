@@ -22,7 +22,7 @@
     "first_seen": "2026-12-21",
     "published_online": "2026-12-18",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；据题名 Six-Season ... Cohort Study 判为原创研究；职业橄榄球运动员训练与比赛损伤监测。2026-12-22 07:00 自 backlog.json 结转（前次提交 PR #106 尚未合并、仍未入主库），按 workset 规则继续列入 2026-12-22 候选。2026-12-23 20:00 仍列于 backlog（主库 947396f 尚未收录），结转至本日候选。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -50,7 +50,7 @@
     "first_seen": "2026-12-21",
     "published_online": "2026-12-19",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；随机双盲安慰剂对照试验（27 名女性团队项目运动员）；刊物不在当前 journals.txt 追踪清单，经主题检索纳入（刊外）。2026-12-22 07:00 自 backlog.json 结转（前次提交 PR #106 尚未合并、仍未入主库），按 workset 规则继续列入 2026-12-22 候选。2026-12-23 20:00 仍列于 backlog（主库 947396f 尚未收录），结转至本日候选。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -78,7 +78,7 @@
     "first_seen": "2026-12-21",
     "published_online": "2026-12-19",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；题名标明 scoping review，判为系统综述与证据整合；刊物为刊外主题检索命中。2026-12-22 07:00 自 backlog.json 结转（前次提交 PR #106 尚未合并、仍未入主库），按 workset 规则继续列入 2026-12-22 候选。2026-12-23 20:00 仍列于 backlog（主库 947396f 尚未收录），结转至本日候选。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -106,7 +106,7 @@
     "first_seen": "2026-12-21",
     "published_online": "2026-12-20",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；人体恒定功率骑行试验；刊物为刊外主题检索命中。2026-12-22 07:00 自 backlog.json 结转（前次提交 PR #106 尚未合并、仍未入主库），按 workset 规则继续列入 2026-12-22 候选。2026-12-23 20:00 仍列于 backlog（主库 947396f 尚未收录），结转至本日候选。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -134,7 +134,7 @@
     "first_seen": "2026-12-21",
     "published_online": "2026-12-20",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "missing",
     "notes": "PubMed 已索引为 PMID 43218928（2026-12-20 epub；Journal Article），但仍无 abstract；Wiley 页面 403、OpenAlex/Semantic Scholar 未收录；未取得英文摘要，摘要留空并标 translation_status=missing；文章类型仍待确认；请主 AI 复核是否收录及类型。尝试来源: PubMed、Crossref、Europe PMC、Wiley、OpenAlex、Semantic Scholar。2026-12-22 07:00 自 backlog.json 结转（前次提交 PR #106 尚未合并、仍未入主库），按 workset 规则继续列入 2026-12-22 候选。2026-12-23 20:00 仍列于 backlog（主库 947396f 尚未收录），结转至本日候选。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -162,7 +162,7 @@
     "first_seen": "2026-12-21",
     "published_online": "2026-12-21",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；刊物不在当前 journals.txt 追踪清单，经主题检索纳入（刊外）；随机平衡交叉设计，40 名男性大学生足球运动员；在线日期据 Crossref/PubMed 为 2026-12-21。2026-12-22 07:00 自 backlog.json 结转（前次提交 PR #106 尚未合并、仍未入主库），按 workset 规则继续列入 2026-12-22 候选。2026-12-23 20:00 仍列于 backlog（主库 947396f 尚未收录），结转至本日候选。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -190,7 +190,7 @@
     "first_seen": "2026-12-22",
     "published_online": "2026-12-21",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；刊物不在当前 journals.txt 追踪清单，经主题检索纳入（刊外）；30 名击剑运动员 sEMG 重复测量；在线日期 2026-12-21。2026-12-23 20:00 仍列于 backlog（主库 947396f 尚未收录），结转至本日候选。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -218,7 +218,7 @@
     "first_seen": "2026-12-22",
     "published_online": "2026-12-21",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；刊物不在当前 journals.txt 追踪清单，经主题检索纳入（刊外）；女性运动员胫骨骨应力性损伤血清蛋白质组学 + 机器学习，小样本（30 人），按 needs-review 留档；在线日期 2026-12-21。2026-12-23 20:00 仍列于 backlog（主库 947396f 尚未收录），结转至本日候选。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -244,7 +244,7 @@
     "first_seen": "2026-12-22",
     "published_online": "2026-12-21",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "missing",
     "notes": "未能获取摘要：Crossref 无 abstract；ScienceDirect 页面 403；PubMed 未索引；OpenAlex/Semantic Scholar 未收录；Europe PMC 0 命中。标题与 Crossref 记录一致；Crossref created 2026-12-21、published 仅标 2026-12；published_online 暂取 2026-12-21（created）；按 source-missing 留档，请主 AI 复核摘要与文章类型。2026-12-23 20:00 仍列于 backlog（主库 947396f 尚未收录），结转至本日候选。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -272,7 +272,7 @@
     "first_seen": "2026-12-23",
     "published_online": "2026-12-21",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；18 名竞技女性仰泳运动员（9 名单侧上肢截肢，9 名非残疾）三维动作分析；PubMed 回看窗口（edat 12/21-23）新检出。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -300,7 +300,7 @@
     "first_seen": "2026-12-23",
     "published_online": "2026-12-22",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；245 名大学美式橄榄球运动员双测力台 CMJ；PubMed 回看窗口（edat 12/21-23）新检出。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -328,7 +328,7 @@
     "first_seen": "2026-12-23",
     "published_online": "2026-12-22",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；914 名学龄前儿童 + 854 名学龄儿童 ActiGraph 数据多变量模式分析；主题/回看检索纳入。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -356,7 +356,7 @@
     "first_seen": "2026-12-23",
     "published_online": "2026-12-23",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；刊物不在当前 journals.txt 追踪清单，经主题检索纳入（刊外）；64 名 12-14 岁男性运动员横断面 MRI/弹性成像；在线日期 2026-12-23。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -384,7 +384,7 @@
     "first_seen": "2026-12-23",
     "published_online": "2026-12-23",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；刊物不在当前 journals.txt 追踪清单，经主题检索纳入（刊外）；2293 名瑞士青少年/精英运动员横断面问卷；在线日期 2026-12-23。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -412,7 +412,7 @@
     "first_seen": "2026-12-23",
     "published_online": "2026-12-22",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；刊物不在当前 journals.txt 追踪清单，经主题检索纳入（刊外）；36 名健康年轻成人随机试点实验的二次分析；在线日期 2026-12-22。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -440,38 +440,10 @@
     "first_seen": "2026-12-23",
     "published_online": "2026-12-22",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；刊物不在当前 journals.txt 追踪清单，经主题检索纳入（刊外）；美国陆军基础战斗训练男性前瞻性观察研究；在线日期 2026-12-22。2026-12-26 20:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
-  },
-  {
-    "status": "new",
-    "pmid": "43241276",
-    "doi": "10.1080/15502783.2026.2756711",
-    "title_en": "Ashwagandha supplementation and exercise performance: a three-level meta-analysis.",
-    "title_zh": "南非醉茄补充剂与运动表现：一项三层meta分析。",
-    "abstract_en": "BACKGROUND: The effects of Withania somnifera (ashwagandha) supplementation on exercise performance remain uncertain because of heterogeneity across trials and differences in performance outcomes. This systematic review and three-level meta-analysis evaluated its ergogenic effects and explored potential moderators. METHODS: Six electronic databases were searched from inception to October 1, 2026, for randomized controlled trials investigating ashwagandha supplementation and exercise performance in healthy adults. Seventeen studies involving 860 participants contributed 99 effect sizes. A three-level random-effects model with restricted maximum likelihood estimation was used to calculate pooled Hedges' g and 95% confidence intervals (CIs). Subgroup analyzes and linear and cubic polynomial meta-regressions were conducted to explore potential moderators. Evidence certainty was assessed using GRADE. RESULTS: Ashwagandha supplementation significantly improved overall exercise performance (Hedges' g = 0.58, 95% CI [0.37, 0.79], p < 0.001). However, substantial heterogeneity was observed, and the 95% prediction interval (-0.37 to 1.53) crossed zero. Significant improvements were observed in aerobic endurance (g = 0.65, 95% CI [0.37, 0.92]) and strength (g = 0.67, 95% CI [0.23, 1.11]), whereas effects on muscular endurance and power were not statistically significant. Neither supplementation dosage nor intervention duration was a significant moderator. The overall certainty of evidence was rated as low. CONCLUSIONS: Ashwagandha supplementation may improve exercise performance, particularly aerobic endurance and strength. However, heterogeneity, uncertainty across study settings, and low-certainty evidence limit confidence in the consistency of these benefits. Further high-quality randomized trials are warranted to establish optimal supplementation strategies and identify populations most likely to benefit.",
-    "abstract_zh": "背景：由于试验间异质性及运动表现结局差异，Withania somnifera（南非醉茄）补充剂对运动表现的影响仍不确定。本系统综述与三层meta分析评估其增能作用并探讨潜在调节因素。方法：检索6个电子数据库（自建库至2026年10月1日），纳入研究南非醉茄补充剂与健康成人运动表现的随机对照试验。17项研究、860名参与者贡献了99个效应量。采用限制性最大似然估计的三层随机效应模型计算合并Hedges' g及95%置信区间（CIs）。进行亚组分析和线性、三次多项式meta回归以探讨潜在调节因素。采用GRADE评估证据确定性。结果：南非醉茄补充剂显著改善总体运动表现（Hedges' g = 0.58，95% CI [0.37, 0.79]，p < 0.001）。然而观察到显著异质性，95%预测区间（-0.37至1.53）跨越零。有氧耐力（g = 0.65，95% CI [0.37, 0.92]）和力量（g = 0.67，95% CI [0.23, 1.11]）显著改善，而对肌肉耐力和功率的效应无统计学显著性。补充剂量和干预时长均非显著调节因素。总体证据确定性评为低。结论：南非醉茄补充剂可能改善运动表现，尤其是有氧耐力和力量。然而，异质性、研究环境的不确定性和低确定性证据限制了这些获益一致性的可信度。需要进一步高质量随机试验以确定最佳补充策略和可能获益人群。",
-    "journal_en": "Journal of the International Society of Sports Nutrition",
-    "journal_zh": "国际运动营养学会杂志",
-    "article_type": "系统综述与证据整合",
-    "topic": "营养、补剂与能量可用性",
-    "official_url": "https://doi.org/10.1080/15502783.2026.2756711",
-    "backup_url": "https://pubmed.ncbi.nlm.nih.gov/43241276/",
-    "source": [
-      "PubMed",
-      "Crossref",
-      "https://pubmed.ncbi.nlm.nih.gov/43241276/",
-      "https://doi.org/10.1080/15502783.2026.2756711"
-    ],
-    "first_seen": "2026-12-26",
-    "published_online": "2026-12-24",
-    "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
-    "translation_source": "agent-candidate",
-    "translation_status": "candidate",
-    "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；17 项 RCT（860 名健康成人）、99 个效应量，三层 meta 分析；在线日期 2026-12-24；刊外主题检索命中。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
   },
   {
     "status": "new",
@@ -496,38 +468,10 @@
     "first_seen": "2026-12-26",
     "published_online": "2026-12-25",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；9 项视频分析研究、961 例踝关节扭伤（5 项运动）；在线日期 2026-12-25；刊外主题检索命中。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
-  },
-  {
-    "status": "needs-review",
-    "pmid": "43242337",
-    "doi": "10.1111/jsr.70543",
-    "title_en": "Effects of Different Exercise Intervention Modalities on Subjective and Objective Sleep Outcome Indicators in Individuals With Sleep Disorders: A Systematic Review and Network Meta-Analysis.",
-    "title_zh": "不同运动干预方式对睡眠障碍个体主观和客观睡眠结局指标的影响：一项系统综述与网络meta分析。",
-    "abstract_en": "Sleep disorders affect approximately 48% of the global population and pose long-term health risks. Exercise is a safe and cost-effective non-pharmacological intervention, but existing studies mainly focused on single exercise modalities or subjective sleep quality, and direct comparisons of different exercise interventions across both subjective and objective sleep outcomes remain limited; the comparative efficacy of different exercises remains uncertain. Therefore, this study evaluated exercise effects on key sleep parameters and compared different exercises using network meta-analysis. Five databases were searched up to February 20, 2026, and 84 RCTs with 8548 participants were included. Exercise improved sleep efficiency and most objective sleep indicators except total sleep time. Combined aerobic exercise, walking/running, and mind-body exercise benefited objective sleep parameters, while resistance exercise better improved subjective sleep parameters. Hypoxic and relaxation exercises had limited effects. The comparative effectiveness of different exercise types provides evidence-based support for developing individualized exercise strategies to optimize sleep disorders. Trial Registration: PROSPERO, CRD420261328790.",
-    "abstract_zh": "睡眠障碍影响全球约48%的人口，并带来长期健康风险。运动是一种安全且具成本效益的非药物干预，但现有研究主要关注单一运动方式或主观睡眠质量，不同运动干预在主观和客观睡眠结局上的直接比较仍然有限；不同运动的相对疗效仍不确定。因此，本研究评估运动对关键睡眠参数的影响，并使用网络meta分析比较不同运动。检索5个数据库截至2026年2月20日，共纳入84项随机对照试验、8548名参与者。运动改善了睡眠效率以及除总睡眠时间外的大多数客观睡眠指标。有氧运动联合、步行/跑步和身心运动有益于客观睡眠参数，而抗阻运动更好地改善主观睡眠参数。低氧运动和放松运动的效果有限。不同运动类型的相对有效性为制定个体化运动策略以优化睡眠障碍提供了循证支持。试验注册：PROSPERO，CRD420261328790。",
-    "journal_en": "Journal of Sleep Research",
-    "journal_zh": "睡眠研究杂志",
-    "article_type": "系统综述与证据整合",
-    "topic": "疲劳、恢复与竞技表现",
-    "official_url": "https://doi.org/10.1111/jsr.70543",
-    "backup_url": "https://pubmed.ncbi.nlm.nih.gov/43242337/",
-    "source": [
-      "PubMed",
-      "Crossref",
-      "https://pubmed.ncbi.nlm.nih.gov/43242337/",
-      "https://doi.org/10.1111/jsr.70543"
-    ],
-    "first_seen": "2026-12-26",
-    "published_online": "2026-12-26",
-    "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
-    "translation_source": "agent-candidate",
-    "translation_status": "candidate",
-    "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；84 项 RCT、8548 名睡眠障碍个体；系统综述与网络 meta 分析；在线日期 2026-12-26；因人群为 sleep disorders 按 needs-review 留档；刊外主题检索命中。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
   },
   {
     "status": "new",
@@ -550,7 +494,7 @@
     "first_seen": "2026-12-26",
     "published_online": "2026-12-24",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: Crossref（出版商摘要）；PubMed 尚未索引（无 PMID）；标题与 Crossref 记录一致；在线日期 2026-12-24；24 名健康男性 60 天低氧卧床 + 抗阻振动/人工重力；Crossref 窗口补扫发现。2026-12-27 07:00 仍列于 backlog（主库 cd177fd 尚未收录），结转至本日候选。"
@@ -578,7 +522,7 @@
     "first_seen": "2026-12-26",
     "published_online": "2026-12-25",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T14:06:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "07:00 时点经 Crossref 窗口发现时为 source-missing（Crossref 无 abstract、PubMed 未索引）；14:00 复核发现 PubMed 已索引（PMID 43242817）并获 efetch 原文摘要，升级为 new；标题/摘要来源 PubMed（Crossref 标题仅 Isometric/isometric 大小写不同）；在线日期 2026-12-25。"
@@ -606,10 +550,10 @@
     "first_seen": "2026-12-21",
     "published_online": "2026-12-19",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
-    "notes": "摘要来源: PubMed（efetch）；摘要自述为 narrative review，判为系统综述与证据整合；刊物为刊外主题检索命中。主库 cd177fd 的记录（id 76523，first_seen 2026-12-21）仍缺 title_zh、abstract_en、abstract_zh、journal；本条按 metadata_fix 再次补交缺失字段。"
+    "notes": "摘要来源: PubMed（efetch）；摘要自述为 narrative review，判为系统综述与证据整合；刊物为刊外主题检索命中。主库 21fb44f（含 12-27 日报）的记录（id 76523，first_seen 2026-12-21）仍缺 title_zh、abstract_en、abstract_zh、journal；本条按 metadata_fix 再次补交缺失字段。"
   },
   {
     "status": "metadata_fix",
@@ -634,41 +578,13 @@
     "first_seen": "2026-12-22",
     "published_online": "2026-12-21",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
-    "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；题名标明 systematic review（10 项研究）；刊物为刊外主题检索命中（PLOS ONE）；在线日期 2026-12-21。主库 947396f 已收录（id 76662，first_seen 2026-12-22）但缺 title_zh、abstract_en、abstract_zh；本条按 metadata_fix 补交上述缺失字段。2026-12-26 主库 cd177fd 中仍缺 title_zh/abstract_en/abstract_zh，按 metadata_fix 再次补交。2026-12-27 主库 cd177fd 中仍缺 title_zh/abstract_en/abstract_zh，按 metadata_fix 再次补交。"
+    "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；题名标明 systematic review（10 项研究）；刊物为刊外主题检索命中（PLOS ONE）；在线日期 2026-12-21。主库 21fb44f（含 12-27 日报）已收录（id 76662，first_seen 2026-12-22）但缺 title_zh、abstract_en、abstract_zh；本条按 metadata_fix 补交上述缺失字段（2026-12-26/27 多轮复核仍未补齐）。"
   },
   {
-    "status": "new",
-    "pmid": "43242580",
-    "doi": "10.1093/milmed/usag559",
-    "title_en": "Effects of Physical Training Programs on Performance in Female Military Personnel: A Systematic Review.",
-    "title_zh": "体能训练项目对女性军人表现的影响：一项系统综述。",
-    "abstract_en": "INTRODUCTION: The integration of women into combat roles in the Armed Forces presents specific challenges related to the high physical demands of these activities, which often include carrying heavy loads, prolonged physical effort, and the execution of physically demanding tasks. Average physiological differences between men and women may influence performance in these tasks, highlighting the need for evidence-based physical training strategies. Our purpose was to investigate the effects of physical training programs on women's performance in military-related physical and occupational tasks. METHODS: This systematic review followed PRISMA guidelines and was registered in the Open Science Framework (https://osf.io/43qgm/). Randomized controlled trials involving women exposed to 2 or more physical training interventions were included. Outcomes comprised performance in military physical tests. Searches were conducted in MEDLINE, SPORTDiscus, CINAHL, and Embase without language or time restrictions. Study selection and data extraction were performed independently by 2 reviewers. Data were extracted on study characteristics, participant characteristics, military setting, intervention and control conditions, training modality and prescription, and assessed physical fitness and military occupational performance outcomes. RESULTS: A total of 3,328 records were identified through database searches. Seven studies met the eligibility criteria after the screening and full-text assessment process. Training programs combining strength and aerobic components were consistently associated with improvements in physical fitness and military occupational performance. Higher-intensity resistance training produced greater improvements in maximal strength, whereas interval training was associated with improvements in aerobic and load-carriage performance. For example, high-intensity circuit resistance training produced greater gains in upper-body strength than lower-intensity training, while traditional resistance training improved load-carriage and maximal strength outcomes in some comparisons. Programs emphasizing upper-body training did not demonstrate clear superiority over whole-body training for occupational performance. Most studies raised some concerns regarding risk of bias, particularly related to randomization procedures and selective reporting, and no study was classified as having a low overall risk of bias. CONCLUSIONS: The available evidence suggests that physical training programs combining resistance and aerobic training may improve physical fitness and military occupational performance in women. Higher-intensity resistance training appears particularly relevant for developing maximal strength, whereas interval training may be an efficient strategy for improving aerobic and load-carriage performance. However, the small number of studies, methodological heterogeneity, limited sample sizes, and risk of bias preclude definitive recommendations regarding optimal training prescription. Higher-quality randomized controlled trials are needed to establish the effectiveness and optimal structure of physical training programs for female military personnel.",
-    "abstract_zh": "引言：女性加入军队作战岗位带来了与这些活动高身体需求相关的特殊挑战，这些活动常包括负重、长时间体力消耗以及执行体力要求高的任务。男女之间的平均生理差异可能影响这些任务的表现，凸显了循证体能训练策略的必要性。本研究旨在考察体能训练项目对女性在军事相关体能和职业任务中表现的影响。方法：本系统综述遵循PRISMA指南，并在开放科学框架（https://osf.io/43qgm/）注册。纳入涉及女性接受2种或以上体能训练干预的随机对照试验。结局包括军事体能测试中的表现。检索MEDLINE、SPORTDiscus、CINAHL和Embase，不限语言或时间。研究选择和资料提取由2名评价者独立完成。提取研究特征、参与者特征、军事环境、干预和对照条件、训练方式和处方，以及评估的体适能和军事职业表现结局。结果：数据库检索共识别3328条记录。经筛选和全文评估，7项研究符合纳入标准。结合力量和需氧成分的训练项目一致地与体适能和军事职业表现改善相关。较高强度抗阻训练对最大力量产生更大改善，而间歇训练与有氧和负重行军表现改善相关。例如，高强度循环抗阻训练比低强度训练在上肢力量上产生更大增益，而传统抗阻训练在某些比较中改善了负重和最大力量结局。强调上肢训练的项目在职业表现方面未显示优于全身训练。大多数研究存在一些偏倚风险担忧，特别是随机化程序和选择性报告，没有研究被归类为总体低偏倚风险。结论：现有证据提示，结合抗阻和有氧训练的体能训练项目可能改善女性的体适能和军事职业表现。较高强度抗阻训练似乎对发展最大力量尤为重要，而间歇训练可能是改善有氧和负重表现的有效策略。然而，研究数量少、方法学异质性、样本量有限和偏倚风险阻碍了关于最佳训练处方的明确建议。需要更高质量的随机对照试验来确定女性军事人员体能训练项目的有效性和最佳结构。",
-    "journal_en": "Military Medicine",
-    "journal_zh": "军事医学",
-    "article_type": "系统综述与证据整合",
-    "topic": "特殊人群与生命周期",
-    "official_url": "https://doi.org/10.1093/milmed/usag559",
-    "backup_url": "https://pubmed.ncbi.nlm.nih.gov/43242580/",
-    "source": [
-      "PubMed",
-      "Crossref",
-      "https://pubmed.ncbi.nlm.nih.gov/43242580/",
-      "https://doi.org/10.1093/milmed/usag559"
-    ],
-    "first_seen": "2026-12-27",
-    "published_online": "2026-12-26",
-    "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
-    "translation_source": "agent-candidate",
-    "translation_status": "candidate",
-    "notes": "摘要来源: PubMed（efetch）；标题与 Crossref 记录一致；7 项 RCT、3338 条记录筛选（女性军事人员体能训练项目系统综述）；在线日期 2026-12-26；Military Medicine 不在当前 journals.txt 追踪清单，按刊外主题检索纳入。"
-  },
-  {
-    "status": "needs-review",
+    "status": "metadata_fix",
     "pmid": "43243342",
     "doi": "10.1016/j.jsams.2026.12.006",
     "title_en": "Heat Management Stress and Brain Health",
@@ -690,10 +606,10 @@
     "first_seen": "2026-12-27",
     "published_online": "2026-12-26",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T14:06:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "missing",
-    "notes": "07:00 时点经 Crossref 窗口发现时为 source-missing；14:00 复核发现 PubMed 已索引（PMID 43243342，Publication Type: Editorial），无摘要；按 needs-review 留档（社论/评论通常不收录，请主 AI 裁定）；Crossref created 2026-12-26、PubMed pubdate 2027 Jan（epub 空），published_online 暂取 2026-12-26（created）。"
+    "notes": "07:00 时点经 Crossref 窗口发现时为 source-missing；14:00 PubMed 索引（PMID 43243342，Publication Type: Editorial）后按 needs-review 留档；20:00 复核：主库 21fb44f 已收录（id 77848，first_seen 2026-12-27），但 title_zh 为空（无摘要，Editorial），按 metadata_fix 保留并补 title_zh；Crossref created 2026-12-26、PubMed pubdate 2027 Jan（epub 空），published_online 暂取 2026-12-26（created）。"
   },
   {
     "status": "source-missing",
@@ -716,7 +632,7 @@
     "first_seen": "2026-12-27",
     "published_online": "2026-12-26",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "missing",
     "notes": "未能获取摘要：Crossref 无 abstract；PubMed 未索引；ScienceDirect 页面此前实测 403。标题与 Crossref 记录一致且题名标明 systematic review and meta-analysis；Crossref created 2026-12-26、published 2026-12（无 online 日期）；published_online 暂取 2026-12-26（created）；按 source-missing 留档，请主 AI 复核摘要。"
@@ -742,7 +658,7 @@
     "first_seen": "2026-12-27",
     "published_online": "2026-12-26",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T07:03:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "missing",
     "notes": "未能获取摘要：Crossref 无 abstract；PubMed 未索引；ScienceDirect 页面此前实测 403。标题与 Crossref 记录一致；Crossref created 2026-12-26、published 2026-12（无 online 日期）；published_online 暂取 2026-12-26（created）；按 source-missing 留档，请主 AI 复核摘要与文章类型。"
@@ -770,7 +686,7 @@
     "first_seen": "2026-12-27",
     "published_online": "2026-12-26",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T14:06:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题来源 PubMed（Crossref 记录仅 V′ 与 V' 字形及句末句点差异）；778 次递增跑台测试（486 名意大利职业俱乐部男性球员，15–38 岁）；在线日期 2026-12-26；Archivos de Bronconeumologia 不在 journals.txt 追踪清单，按刊外主题检索纳入。"
@@ -798,7 +714,7 @@
     "first_seen": "2026-12-27",
     "published_online": "2026-12-26",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T14:06:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题来源 PubMed（Crossref 记录仅缺句末句点）；122 名精英运动员，24 h 12 导联 Holter + CMR；在线日期 2026-12-26；International Journal of Cardiology 不在 journals.txt 追踪清单，按刊外主题检索纳入。"
@@ -826,7 +742,7 @@
     "first_seen": "2026-12-27",
     "published_online": "2026-12-26",
     "processed_by": "epw-lit",
-    "processed_at": "2026-12-27T14:06:41+08:00",
+    "processed_at": "2026-12-27T20:06:01+08:00",
     "translation_source": "agent-candidate",
     "translation_status": "candidate",
     "notes": "摘要来源: PubMed（efetch）；标题来源 PubMed（Crossref 记录仅缺句末句点）；68 名老年人（非肌少症/肌少症前期/肌少症）膝伸肌动态收缩；在线日期 2026-12-26；因人群为 sarcopenia 按 needs-review 留档；Experimental Gerontology 不在 journals.txt 追踪清单，按刊外主题检索纳入。"
