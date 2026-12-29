@@ -1,0 +1,54 @@
+name: External candidate audit
+on:
+  push:
+    branches: [main, maintenance/candidate-audit-v1]
+    paths:
+      - ".ai/candidate-ledger.json"
+      - ".github/workflows/candidate-audit.yml"
+      - "scripts/candidate_ledger.py"
+      - "scripts/test_candidate_ledger.py"
+      - "contributions/**/*.json"
+  schedule:
+    - cron: "35 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: candidate-audit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Verify matching and replay
+        run: python -m unittest discover -s scripts -p test_candidate_ledger.py -v
+      - name: Reconcile public history with a read-only catalog copy
+        run: |
+          python scripts/candidate_ledger.py --workspace "$RUNNER_TEMP/audit"
+          python - <<'PY'
+          import json, os, pathlib
+          data = json.loads((pathlib.Path(os.environ["RUNNER_TEMP"])/"audit/report.json").read_text())
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+              print("## External candidates", os.environ["GITHUB_SHA"], file=f)
+              for key, count in sorted(data["counts"].items()):
+                  print(f"- {key} — {count}", file=f)
+          for row in data["candidates"]:
+              print("audit", row["id"], row["action"], ",".join(row["fields"]))
+          PY
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-candidate-audit
+          path: ${{ runner.temp }}/audit/report.json
+          retention-days: 14
+          if-no-files-found: error
