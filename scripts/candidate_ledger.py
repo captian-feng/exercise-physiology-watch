@@ -145,7 +145,8 @@ def references(root, limited=False):
         row["kind"] = kind
         if kind == "catalog":
             row["missing"] = [k for k, v in (
-                ("title_zh", r.get("title_zh")), ("journal_en", r.get("journal") or r.get("journal_en")),
+                ("title_zh", r.get("title_zh") or r.get("zh_title")),
+                ("journal_en", r.get("journal") or r.get("venue") or r.get("journal_en")),
                 ("abstract_en", r.get("abstract_en") or r.get("abstract")),
                 ("abstract_zh", r.get("abstract_zh"))) if not clean(v)]
         refs[kind, key] = row
@@ -233,12 +234,15 @@ def run(root, workspace, inputs, limited=False, receipts=()):
     for p in sorted((root / "contributions").rglob("*.json")):
         ingest(cards, records(p), p.relative_to(root).as_posix(), historical=True)
     for p in inputs:
-        batches[p.name] = ingest(cards, records(p), p.name + "@" + digest(p.read_text(encoding="utf-8"))[:10])
+        label = p.name + "@" + digest(p.read_text(encoding="utf-8"))[:10]
+        batches[label] = ingest(cards, records(p), label)
     # A receipt acknowledges delivery only. It never authorizes publication.
+    if receipts and inputs:
+        raise ValueError("Acknowledge saved results separately from ingestion")
     for receipt in receipts:
         cid, version = receipt.rsplit("@", 1)
         card = cards[cid]
-        if limited or card["revision"] != int(version):
+        if limited or card["revision"] != int(version) or not state.exists():
             raise ValueError("Only acknowledge the current verified revision")
         card["baseline"] = int(version)
         card["receipt"] = receipt
@@ -246,7 +250,8 @@ def run(root, workspace, inputs, limited=False, receipts=()):
     for cid, c in sorted(cards.items()):
         action, missing = classify(c, idx, refs, limited)
         row = dict(id=cid, doi=c["doi"], pmid=c["pmid"], revision=c["revision"],
-                   action=action, fields=missing, sources=c["sources"])
+                   action=action, fields=missing, sources=c["sources"],
+                   first_seen=c.get("first_seen"), last_change=c["last_change"])
         results.append(row)
         if not limited and c["revision"] > c.get("baseline", 0) and action not in {
                 "covered", "excluded", "approved", "queued", "catalog_gap"}:
@@ -270,6 +275,8 @@ def main():
     if tmp.is_relative_to(ROOT) or any(p.resolve() in {tmp/"ledger.json", tmp/"report.json"} for p in args.inputs):
         ap.error("Use a separate workspace outside the checkout and separate input files")
     tmp.mkdir(parents=True, exist_ok=True)
+    if any((tmp / name).is_symlink() for name in ("ledger.json", "report.json")):
+        ap.error("Use regular workspace files")
     report = run(ROOT, tmp, args.inputs, args.limited, args.ack)
     print(json.dumps({k: report[k] for k in ("counts", "references", "batches", "limited")}, sort_keys=True))
 

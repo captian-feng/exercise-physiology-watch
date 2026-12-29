@@ -37,6 +37,15 @@ class LedgerTest(unittest.TestCase):
         self.assertTrue(card["conflict"])
         self.assertEqual(len(card["values"]["abstract_zh"]), 2)
 
+    def test_legacy_and_limits(self):
+        cl.ingest(self.cards, [self.article], "batch")
+        card = next(iter(self.cards.values()))
+        self.assertEqual(cl.classify(card, {}, {}, True)[0], "unverified")
+        ref = ("catalog", 1)
+        index = {("pmid", "345"): {ref}}
+        refs = {ref: {**cl.identity(self.article), "missing": ["abstract_zh"]}}
+        self.assertEqual(cl.classify(card, index, refs), ("repair_suggestion", ["abstract_zh"]))
+
     def test_history(self):
         data = cl.read_json(cl.ROOT / ".ai/candidate-ledger.json")
         self.assertEqual(data["snapshot"]["110"]["events"], {"first":6, "changed":1, "repeat":20})
@@ -57,7 +66,8 @@ class LedgerTest(unittest.TestCase):
             (root/"pending-bilingual.json.gz").write_bytes(gzip.compress(b"{}"))
             db = sqlite3.connect(":memory:")
             db.execute("CREATE TABLE articles (id INTEGER,doi,pmid,data)")
-            db.execute("INSERT INTO articles VALUES (1,?,?,?)", ("10.3000/a","12",json.dumps(self.article)))
+            legacy = dict(self.article, zh_title="训练", venue="J", title_zh="", journal_en="")
+            db.execute("INSERT INTO articles VALUES (1,?,?,?)", ("10.3000/a","12",json.dumps(legacy)))
             original = gzip.compress(db.serialize())
             db.close()
             catalog = root/"catalog.sqlite.gz"
@@ -70,7 +80,7 @@ class LedgerTest(unittest.TestCase):
             self.assertEqual(report["counts"], {"candidate":1,"covered":1,"approved":1,"excluded":1})
             self.assertEqual(len(report["pending"]), 1)
             cid = report["pending"][0]["id"]
-            self.assertFalse(cl.run(root, work, [batch], receipts=[cid+"@1"])["pending"])
+            self.assertFalse(cl.run(root, work, [], receipts=[cid+"@1"])["pending"])
             self.assertFalse(cl.run(root, work, [batch])["pending"])
             self.assertEqual(catalog.read_bytes(), original)
             with self.assertRaises(ValueError):
