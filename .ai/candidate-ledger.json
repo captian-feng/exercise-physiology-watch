@@ -1,0 +1,6479 @@
+{
+ "cards": {
+  "C-0064afea5bc24c49d294": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1152/japplphysiol.90451.2026",
+   "first_seen": "2026-11-27",
+   "historical": true,
+   "last_change": "PR105:1",
+   "pmid": "43097397",
+   "revision": 1,
+   "sources": [
+    "PR105:1"
+   ],
+   "title": "effects of intranasal cocaine on thermoregulatory responses during exercise in hot environments",
+   "values": {
+    "abstract_en": [
+     "90398c976cd7e5392c84a193f879a9d9"
+    ],
+    "abstract_zh": [
+     "e51d0c9a36d93548d2fa49d45107ef47"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "9fd2b0beb0dfd6f040542505d9c36315"
+    ],
+    "title_zh": [
+     "9102ada90a35582e08a717db0839c4eb"
+    ],
+    "topic": [
+     "4abfa123df9ae460d3d70c62c44ef6f0"
+    ]
+   }
+  },
+  "C-017e2b82fb2aa8f65d70": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1177/09544119261516502",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:19",
+   "pmid": "43229697",
+   "revision": 1,
+   "sources": [
+    "PR108:19"
+   ],
+   "title": "validation of inertial measurement units for measuring lower limb kinematics in tennis specific strokes a comparison with optical motion capture",
+   "values": {
+    "abstract_en": [
+     "9bfaca5a641fbea9faeb57f5ea642ec4"
+    ],
+    "abstract_zh": [
+     "a32e67a61539935558cae23cfd3d58d2"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "c5c4177d776ad0211565cd4ae7430110"
+    ],
+    "title_zh": [
+     "05cf8d5dd0b81df6978f0dc77b32603b"
+    ],
+    "topic": [
+     "9194cb80349c2e39cca8548896d1d247"
+    ]
+   }
+  },
+  "C-029a78487469ca41e505": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s12955-026-02670-1",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:63",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:63"
+   ],
+   "title": "prospective associations between lifestyle patterns and health related quality of life in adults with type 2 diabetes and obesity",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "1b3d78c7157bfd2089de978beef6507a"
+    ],
+    "title_zh": [
+     "d43aca0fcbb2a7ee68b8ecee22580c8e"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-03f7d2791dab8b3abc5f": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fphys.2026.1996900",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:80",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:80"
+   ],
+   "title": "readiness decay and re warm up across competition intervals a mechanism based time course framework",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "6bae3d63cb5adb47cc33799ccb68ad4c"
+    ],
+    "title_zh": [
+     "55f1e2200c7021bed461667b29c777de"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-056866ef98f849922fcd": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.5114/jhk/211855",
+   "historical": true,
+   "last_change": "PR103:16",
+   "pmid": "43080813",
+   "revision": 1,
+   "sources": [
+    "PR103:16",
+    "contributions/workbuddy/2026-11-26.json:16"
+   ],
+   "title": "upper limb neuromuscular characteristics during a press handstand on parallel bars in young 10 12 years old and adult male artistic gymnasts",
+   "values": {
+    "abstract_en": [
+     "e6a1ae6ea2389b4dc24e36a03890308e"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a68508fc2f6ada177fd1da686e937fe1"
+    ],
+    "title_zh": [
+     "4638bb3f88e0a60df55773b254aa7f96"
+    ],
+    "topic": [
+     "be2513eeada9f56a7a12467ea3dc5c21"
+    ]
+   }
+  },
+  "C-05b15269c93602b02ad0": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/healthcare14234096",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:19",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:19"
+   ],
+   "title": "socioeconomic inequalities in biological aging the mediating roles of diet and leisure time physical activity in a prospective cohort",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "4ee7b7fe98124928bc522754d8c71151"
+    ],
+    "title_zh": [
+     "45c9754f2c971282d4076831c0b59f7d"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-07fcf47a3feb5341debd": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fspor.2026.2009972",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:73",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:73"
+   ],
+   "title": "effects of a four week fitness education intervention on health related physical fitness and physical self concept in secondary school students a controlled quasi experimental study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "27d4d49165c62b0ce29119620100de83"
+    ],
+    "title_zh": [
+     "9dca8f9b363583bb62583c400645bf60"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-093c1ef0db32688c558a": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.neuroscience.2026.09.037",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:68",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:68"
+   ],
+   "title": "exercise driven neuromuscular junction plasticity integrating motor neuron adaptation synaptic remodeling and glial support",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "ff267f1b33d5a666a8bd0f03ca50260d"
+    ],
+    "title_zh": [
+     "df8241e18a0637516816b7ee967838af"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-0a13044b678b8e4378aa": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1123/ijspp.2026-0458",
+   "historical": true,
+   "last_change": "PR103:41",
+   "pmid": "43067342",
+   "revision": 1,
+   "sources": [
+    "PR103:41",
+    "contributions/workbuddy/2026-11-26.json:41"
+   ],
+   "title": "ten years of training in a male world class 800 1500 m swimmer",
+   "values": {
+    "abstract_en": [
+     "de931ed04924100db8c538a443369a85"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "8d1b66463b0d69237be8555aefb6aac8"
+    ],
+    "title_zh": [
+     "ee81ea536a9183ee61006cf8340a18e2"
+    ],
+    "topic": [
+     "997dbfd03e976de5b2ea13597f55c2f1"
+    ]
+   }
+  },
+  "C-0a56b20c9a3090749b54": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1371/journal.pone.0364433",
+   "first_seen": "2026-12-22",
+   "historical": true,
+   "last_change": "PR107:16",
+   "pmid": "43222383",
+   "revision": 1,
+   "sources": [
+    "PR107:16"
+   ],
+   "title": "group based corrective movement training is associated with improved sit and reach performance in school aged children",
+   "values": {
+    "abstract_en": [
+     "3bccea8cb73aee7f291e2f2d7d74a0ca"
+    ],
+    "abstract_zh": [
+     "64ea4acf41e9fa620d8d856b46aa2b77"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "b6db818e56acfe872d118fbf0e070af9"
+    ],
+    "title_zh": [
+     "249fb2902cc64fe79f6159b53fdb63c6"
+    ],
+    "topic": [
+     "997dbfd03e976de5b2ea13597f55c2f1"
+    ]
+   }
+  },
+  "C-0d74950c342db181c06f": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.23736/s0022-4707.26.18360-1",
+   "historical": true,
+   "last_change": "PR103:31",
+   "pmid": "43076134",
+   "revision": 1,
+   "sources": [
+    "PR103:31",
+    "contributions/workbuddy/2026-11-26.json:31"
+   ],
+   "title": "quadriceps morphology and stiffness in football players associations with strength and shooting velocity",
+   "values": {
+    "abstract_en": [
+     "6e09568e214ec3e8c594a7a2b02d88fe"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "d4be701be226468d948cf8ff4ceb0797"
+    ],
+    "title_zh": [
+     "bb5963effa69d17f13f36af5d88d2c03"
+    ],
+    "topic": [
+     "fdbcfaff7bc8d64d6a0246c0cdc56c5c"
+    ]
+   }
+  },
+  "C-0ec73185fb2e69506d8e": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.jsams.2026.12.006",
+   "first_seen": "2026-12-27",
+   "historical": true,
+   "last_change": "PR110:22",
+   "pmid": "43243342",
+   "repair": true,
+   "revision": 1,
+   "sources": [
+    "PR110:22"
+   ],
+   "title": "heat management stress and brain health",
+   "values": {
+    "article_type": [
+     "8dfeb16918c7ee90477b94ca92374ed5"
+    ],
+    "journal_en": [
+     "cf74a49470f4221fe2559ccb5e4205e0"
+    ],
+    "title_zh": [
+     "0d21a1d646f4d594c55743446b73ec65"
+    ],
+    "topic": [
+     "4abfa123df9ae460d3d70c62c44ef6f0"
+    ]
+   }
+  },
+  "C-107c878f26b47c9624b7": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/14763141.2026.2763620",
+   "historical": true,
+   "last_change": "PR103:36",
+   "pmid": "43070032",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR103:36",
+    "contributions/workbuddy/2026-11-26.json:36"
+   ],
+   "title": "emg timing signatures of platform and pinpoint tennis serve stances an interpretable analysis using temporal convolutional networks and integrated gradients",
+   "values": {
+    "abstract_en": [
+     "4c69cff91cd0af51de536fd8c8a44565"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "34479261df9cbcbe21b8a46628e6d051"
+    ],
+    "title_zh": [
+     "829bc375237160079e0eeb14385a30dd"
+    ],
+    "topic": [
+     "1e73896d409c1c78c4202f9e7f53697e"
+    ]
+   }
+  },
+  "C-109186fab87d92a5c184": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.ptsp.2026.102032",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:14",
+   "pmid": "43227901",
+   "revision": 1,
+   "sources": [
+    "PR108:14"
+   ],
+   "title": "a multimodal breathwork intervention improves specific aspects of dynamic postural control in collegiate soccer players with a history of lateral ankle sprain a randomized controlled study",
+   "values": {
+    "abstract_en": [
+     "abd99447011a28489bc6bddcae472c11"
+    ],
+    "abstract_zh": [
+     "b54553215e5e9a34569106755b64c6cc"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "ce0b1e0cb7efcf34f2f0750719e70589"
+    ],
+    "title_zh": [
+     "2ddfc8372b6fb4b1ea3401e734b30182"
+    ],
+    "topic": [
+     "6c3e9ac2c37768a4cf424cf70830ffec"
+    ]
+   }
+  },
+  "C-10cb58133fceb8ad20b8": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s13102-026-02287-3",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:59",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:59"
+   ],
+   "title": "visuospatial sequence reproduction and basketball decision making across experience levels a cross sectional study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "f448ca63789bb64abb69c6eadf74bc6e"
+    ],
+    "title_zh": [
+     "0541923f60b04513b8a98a0f1bd1cc7e"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-115da9f4af9d740f4af1": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1097/jsm.0000000000001549",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:14",
+   "pmid": "43218819",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR106:14"
+   ],
+   "title": "prevalence of laboratory abnormalities in professional baseball players and their association with soft tissue injury",
+   "values": {
+    "abstract_en": [
+     "51f8a5bf36f965fff74ed2c55f72ca9b"
+    ],
+    "abstract_zh": [
+     "812230820d3640e37b9149131b9663ec"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "7bf5ca47111d3086abeee09e73ea4a23"
+    ],
+    "title_zh": [
+     "cc6d69ab76d1dbbb8488ed20e3f4a94e"
+    ],
+    "topic": [
+     "6c3e9ac2c37768a4cf424cf70830ffec"
+    ]
+   }
+  },
+  "C-12ec84276be721539b5a": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/15502783.2026.2761155",
+   "historical": true,
+   "last_change": "PR103:1",
+   "pmid": "43094318",
+   "revision": 1,
+   "sources": [
+    "PR103:1",
+    "contributions/workbuddy/2026-11-26.json:1"
+   ],
+   "title": "exploratory observations of sleep during contest preparation in a natural bodybuilder a case study",
+   "values": {
+    "abstract_en": [
+     "f53a89ebcdacbc6e048712e9d1d338c5"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "db7f922b65afebec47884dc9a07873ce"
+    ],
+    "title_zh": [
+     "93637a52966aab56c5f1536a9b0dffab"
+    ],
+    "topic": [
+     "c111a70a5cf20b0eecf3d20e568bdbfc"
+    ]
+   }
+  },
+  "C-12ef545303c326ada5c8": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s13102-026-02298-0",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:56",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:56"
+   ],
+   "title": "recovery of preoperative absolute muscle strength in the quadriceps or hamstrings at time of return to sport did not affect rate of a second anterior cruciate ligament injury a registry study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "f448ca63789bb64abb69c6eadf74bc6e"
+    ],
+    "title_zh": [
+     "ac9ae96a50aa19d5341526e1ccf314f4"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-16b8c8203813ba209429": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.37190/abb/231628",
+   "first_seen": "2026-11-27",
+   "historical": true,
+   "last_change": "PR105:3",
+   "pmid": "43096676",
+   "revision": 1,
+   "sources": [
+    "PR105:3"
+   ],
+   "title": "functional asymmetry in elite female volleyball players crossover step blocking landing strategies quantified by symmetry angles",
+   "values": {
+    "abstract_en": [
+     "7869d838ab25c26edfba73b7e0210a0e"
+    ],
+    "abstract_zh": [
+     "6415ca25c740f1f4aa2609baa8048b0c"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "11ba5c8be772962334bd66dda8e65efb"
+    ],
+    "title_zh": [
+     "81ba5550f83d129feccb0214e6521645"
+    ],
+    "topic": [
+     "be2513eeada9f56a7a12467ea3dc5c21"
+    ]
+   }
+  },
+  "C-16c47eacee09dea375f6": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1519/jsc.0000000000005744",
+   "historical": true,
+   "last_change": "PR103:34",
+   "pmid": "43070796",
+   "revision": 1,
+   "sources": [
+    "PR103:34",
+    "contributions/workbuddy/2026-11-26.json:34"
+   ],
+   "title": "citrulline malate ingestion enhances muscular performance during a selected hypertrophy hack squat training protocol",
+   "values": {
+    "abstract_en": [
+     "9c9c95419921f69c2036c93bb7ee3d0b"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "8a62e497e826b87728eb616f2645c490"
+    ],
+    "title_zh": [
+     "764d78e2cd2b5ec60bec0782b286b1ee"
+    ],
+    "topic": [
+     "be2513eeada9f56a7a12467ea3dc5c21"
+    ]
+   }
+  },
+  "C-1773d95c76646c2250a6": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/healthcare14234115",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:61",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:61"
+   ],
+   "title": "physical activity and body image related concerns in spanish young adults a cross sectional study with equivalence testing",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "4ee7b7fe98124928bc522754d8c71151"
+    ],
+    "title_zh": [
+     "1c15641d90a1301113b33826a3354b24"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-189f2b9728dda5242e53": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.arbres.2026.11.019",
+   "first_seen": "2026-12-27",
+   "historical": true,
+   "last_change": "PR110:25",
+   "pmid": "43243454",
+   "revision": 1,
+   "sources": [
+    "PR110:25"
+   ],
+   "title": "beyond v o2max ventilatory response and peak treadmill speed in elite male soccer players",
+   "values": {
+    "abstract_en": [
+     "373ca81b618be5bab45fadd371fcfc54"
+    ],
+    "abstract_zh": [
+     "b62885a5b67ad13c48b098dcd85bdf6c"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "3711de6d9114d53d7b1db7f589f4d51a"
+    ],
+    "title_zh": [
+     "657b299cbcaf7c65282f2ad737f568fd"
+    ],
+    "topic": [
+     "8fc332be8e373d1ac973adfcbb00f275"
+    ]
+   }
+  },
+  "C-1a3bb582dd0f53e07dfd": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1111/jsr.70543",
+   "first_seen": "2026-12-26",
+   "historical": true,
+   "last_change": "PR109:21",
+   "pmid": "43242337",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR109:21"
+   ],
+   "title": "effects of different exercise intervention modalities on subjective and objective sleep outcome indicators in individuals with sleep disorders a systematic review and network meta analysis",
+   "values": {
+    "abstract_en": [
+     "41a474e3da0aa654c30127e626ad9694"
+    ],
+    "abstract_zh": [
+     "49889de6d8c208844710d1cbdb5aab36"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "c0e890f5d2e812a201f5a16b6f612120"
+    ],
+    "title_zh": [
+     "b2b63955b7627fc6cb926139af9b01f9"
+    ],
+    "topic": [
+     "bd07cc3774a07cd485588d7b8cd5f68a"
+    ]
+   }
+  },
+  "C-1af3eff47992cd92ef44": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1249/mss.0000000000004231",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:4",
+   "pmid": "43217799",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR106:4"
+   ],
+   "title": "inter exercise cold air inhalation mitigates elevations in core temperature during intermittent exercise in the heat an innovative cooling strategy",
+   "values": {
+    "abstract_en": [
+     "51d0368fc748b812a84b1cf0579b864b"
+    ],
+    "abstract_zh": [
+     "d9b457de6ba05ea0f9b166ce376473ea"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "c06d7b7aea8ff12a0c46c39001197572"
+    ],
+    "title_zh": [
+     "229d966fbb2cbae152f0d0a1c392f61d"
+    ],
+    "topic": [
+     "4abfa123df9ae460d3d70c62c44ef6f0"
+    ]
+   }
+  },
+  "C-1bc35122b22991ad1e07": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fphys.2026.1976822",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28.json:9",
+   "pmid": "43065636",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28.json:9"
+   ],
+   "title": "acute effects of inspiratory muscle warm up added to usual or sport specific warm up in trained and competitive athletes a systematic review and meta analysis",
+   "values": {
+    "abstract_en": [
+     "fc55813191ebf5539b3791037b441a2f"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "1f77f2b0c8325108324de6c2c9574c3f"
+    ],
+    "title_zh": [
+     "96da40c8b2f9380219a619c9bcf8220d"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-1cb4bbfa739997b48d6f": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s12877-026-08758-z",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:35",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:35"
+   ],
+   "title": "what exercise works best for cognitive function in older adults a systematic review and bayesian network meta analysis",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "802f7456350fa6f3badee93a3af56038"
+    ],
+    "title_zh": [
+     "0f529bfa2af0249ed9616238d24afc29"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-238c2ff30dcbbef4b387": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fphys.2026.2042373",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:83",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:83"
+   ],
+   "title": "ppar related signaling across exercise modalities in metabolic dysfunction associated steatotic liver disease a critical narrative review",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "6bae3d63cb5adb47cc33799ccb68ad4c"
+    ],
+    "title_zh": [
+     "a0fd5d6eee8cfda845eed80ace185dff"
+    ],
+    "topic": [
+     "bb461b5122705dc6c015adee51a2efc7"
+    ]
+   }
+  },
+  "C-2405c95fee9a661df899": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fspor.2026.1994463",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:84",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:84"
+   ],
+   "title": "associations between dryland and in water biomechanical variables and performance in junior competitive surfers",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "27d4d49165c62b0ce29119620100de83"
+    ],
+    "title_zh": [
+     "3c904c038ed27a2623a502c341c39bff"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-267359cac944d56a5ff7": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fphys.2026.1986668",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:2",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:2"
+   ],
+   "title": "systemic and local oxygen characteristics during blood flow restricted cycling relative to the gas exchange threshold",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "6bae3d63cb5adb47cc33799ccb68ad4c"
+    ],
+    "title_zh": [
+     "243250ae827204d613d617567238c53a"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-2966106e6175e03508ed": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fphys.2026.1957328",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28.json:8",
+   "pmid": "43074837",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28.json:8"
+   ],
+   "title": "ketone monoester supplementation during a live high train low training camp does not yield an additional adaptive response",
+   "values": {
+    "abstract_en": [
+     "26492387b96158bfe502a00edd04aef0"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "1f77f2b0c8325108324de6c2c9574c3f"
+    ],
+    "title_zh": [
+     "7e0b7cc47f8ca3b48b69b5d785cc0c5b"
+    ],
+    "topic": [
+     "cd6bb677608c23668795756100335f28"
+    ]
+   }
+  },
+  "C-299a99817dc8a975bdad": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s12889-026-30378-w",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:25",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:25"
+   ],
+   "title": "fitness and its occupational correlates a single center cross sectional study of clinical healthcare professionals",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "030c71dec448c918203f8d94bd19ec96"
+    ],
+    "title_zh": [
+     "a08460e099dc912eded2ad56762424c1"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-2af59c8b1eadee258fa6": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s40798-026-01157-z",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:50",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:50"
+   ],
+   "title": "validity and reliability of portable vo2max measurement systems a systematic review with grade",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "7e4ca20d7c81b58fa1e4af4a9f64dd3e"
+    ],
+    "title_zh": [
+     "1a1c239a714c3670e831c77754d07c17"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-2ce1245b0272c7dc47fb": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/24733938.2026.2782509",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:19",
+   "pmid": "43219811",
+   "revision": 1,
+   "sources": [
+    "PR106:19",
+    "PR107:9",
+    "PR108:7",
+    "PR109:6",
+    "PR110:6"
+   ],
+   "title": "acute effects of stroboscopic vision on drop jump performance and lower limb biomechanics in male collegiate soccer players",
+   "values": {
+    "abstract_en": [
+     "2b1a68785416d66fd19e6494c1c8aaad"
+    ],
+    "abstract_zh": [
+     "9f531e483aa23c9f877ad563e000b5b3"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "b33a9081502510885361422e954cba6e"
+    ],
+    "title_zh": [
+     "e93ba66591f458b76622a0a662416498"
+    ],
+    "topic": [
+     "146ce786b3ee29e91c0b2778ded57ed0"
+    ]
+   }
+  },
+  "C-2f524776e71f7e494019": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/jcm15239355",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:57",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:57"
+   ],
+   "title": "effects of scapular stabilization exercise combined with kinesiology taping on sensorimotor and functional outcomes in patients with chronic stroke a randomized controlled trial",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "e934454b180c9997feb1187860aa610d"
+    ],
+    "title_zh": [
+     "b5f2bec27cf363a062b00c0bc7e597a5"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-2f73f355f129619ce2f7": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1002/pri.70386",
+   "first_seen": "2026-12-22",
+   "historical": true,
+   "last_change": "PR107:14",
+   "pmid": "43220106",
+   "revision": 1,
+   "sources": [
+    "PR107:14",
+    "PR108:8",
+    "PR109:7",
+    "PR110:7"
+   ],
+   "title": "quadriceps muscle activation during dynamic neuromuscular stabilization and single leg decline squat exercises a surface electromyography study in fencers",
+   "values": {
+    "abstract_en": [
+     "9521b75aef5ba50d5bcee88c718d3f6b"
+    ],
+    "abstract_zh": [
+     "b57436e850311182d2acaf7215ec95c8"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "3709af35571a63a19bc7610b5e9284bd"
+    ],
+    "title_zh": [
+     "17acefbadddb6249a2ad77e1704534e0"
+    ],
+    "topic": [
+     "be2513eeada9f56a7a12467ea3dc5c21"
+    ]
+   }
+  },
+  "C-2f7ff71e45f04b51b983": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.jsams.2026.11.016",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:17",
+   "pmid": "43212189",
+   "revision": 1,
+   "sources": [
+    "PR106:17",
+    "PR107:7"
+   ],
+   "title": "pre participation screening for sudden cardiac death risk in child and adolescent athletes effectiveness and clinical outcomes",
+   "values": {
+    "abstract_en": [
+     "3f5f483dbee8a9755ad999eaf57b8bb3"
+    ],
+    "abstract_zh": [
+     "44f6b4c5862f7cc3e9a01c7e8f4c6a58"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "cf74a49470f4221fe2559ccb5e4205e0"
+    ],
+    "title_zh": [
+     "c7d3c056ee3c84dd573217f0ac7855fc"
+    ],
+    "topic": [
+     "8fc332be8e373d1ac973adfcbb00f275"
+    ]
+   }
+  },
+  "C-30f0c54535324c63f581": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1139/apnm-2026-0090",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28.json:4",
+   "pmid": "43077681",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28.json:4"
+   ],
+   "title": "bone health in female athletes using hormonal contraceptives",
+   "values": {
+    "abstract_en": [
+     "93d0ec626751c64f4d88e5e231d7923a"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "52830136fad9a1d9bb035d522b59e056"
+    ],
+    "title_zh": [
+     "5234c97685bf6cdde391b9e4facb1c19"
+    ],
+    "topic": [
+     "997dbfd03e976de5b2ea13597f55c2f1"
+    ]
+   }
+  },
+  "C-312e5ad5f06071e27b2b": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fspor.2026.1961263",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:85",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:85"
+   ],
+   "title": "performance and well being factors for non contact lower limb injury risk prediction in male elite football players development and internal validation of a machine learning model",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "27d4d49165c62b0ce29119620100de83"
+    ],
+    "title_zh": [
+     "5c0693e525ef9f7c909fb02c4ad59d19"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-33fdf148c4c605a1aee6": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1152/function.90033.2026",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:23",
+   "pmid": "43227066",
+   "revision": 1,
+   "sources": [
+    "PR108:23"
+   ],
+   "title": "priming the human muscle blood flow restriction accelerates exercise recovery from inflammation",
+   "values": {
+    "abstract_en": [
+     "dee0dec8b4af8727430951f0466445fd"
+    ],
+    "abstract_zh": [
+     "02fa32bf1ea6e47cdbff10a442cd65ce"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "c803710302d5769d8fcd51958c516ff2"
+    ],
+    "title_zh": [
+     "501d795ff7f4e97fcf81134ed3823bba"
+    ],
+    "topic": [
+     "59c2a76f5ea90e8cd52c957e71c7adfe"
+    ]
+   }
+  },
+  "C-352d3257665c04df715a": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1177/15578682261508369",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28.json:5",
+   "pmid": "43069651",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28.json:5"
+   ],
+   "title": "effects of intermittent hypoxia in sprint interval training on performance and physiological responses a systematic review",
+   "values": {
+    "abstract_en": [
+     "7f3789791ea624255c69b52a7f77fcc8"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "fa4c09ac400f6790dbbeab8c3fd82d3e"
+    ],
+    "title_zh": [
+     "2fc1dd25c1f8c624cd3eb8335540cc2c"
+    ],
+    "topic": [
+     "cd6bb677608c23668795756100335f28"
+    ]
+   }
+  },
+  "C-358f1cdc9081b3e7bbb9": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/15502783.2026.2756711",
+   "first_seen": "2026-12-26",
+   "historical": true,
+   "last_change": "PR109:19",
+   "pmid": "43241276",
+   "revision": 1,
+   "sources": [
+    "PR109:19"
+   ],
+   "title": "ashwagandha supplementation and exercise performance a three level meta analysis",
+   "values": {
+    "abstract_en": [
+     "b92dfa6fcd53d72b6e37cc302fd8437b"
+    ],
+    "abstract_zh": [
+     "fe22c5e4fe9bfbc4db05c7166301ba9f"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "db7f922b65afebec47884dc9a07873ce"
+    ],
+    "title_zh": [
+     "b17ff919d6729b9cb26b5b77921b7f44"
+    ],
+    "topic": [
+     "eb6b29c1899375aa55782e064994c0a5"
+    ]
+   }
+  },
+  "C-38b25029d3f6991d278b": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.14814/phy2.71223",
+   "historical": true,
+   "last_change": "PR103:24",
+   "pmid": "43079995",
+   "revision": 1,
+   "sources": [
+    "PR103:24",
+    "contributions/workbuddy/2026-11-26.json:24"
+   ],
+   "title": "loss and partial recovery of peak oxygen uptake in adults after 60 and 90 days of head down tilt bed rest a secondary analysis of nasa spaceflight analog data",
+   "values": {
+    "abstract_en": [
+     "ec47584fc6ef9d3d385f607dd7281417"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "52c7ea7797619824983481c760c482f0"
+    ],
+    "title_zh": [
+     "884d9d205562079dc0941503adfda79a"
+    ],
+    "topic": [
+     "4abfa123df9ae460d3d70c62c44ef6f0"
+    ]
+   }
+  },
+  "C-38ba0d4a656dd3593f17": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/medicina62122332",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:36",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:36"
+   ],
+   "title": "accelerometer measured physical activity and handgrip strength in korean older adults a cross sectional study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "84b15cae1380ec293fa80ad32c2714ab"
+    ],
+    "title_zh": [
+     "e8c41739e4a3f5a7ab2cb3ea4a5d5d52"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-393a83a25f0699ed6007": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1519/jsc.0000000000005742",
+   "historical": true,
+   "last_change": "PR103:6",
+   "pmid": "43083838",
+   "revision": 1,
+   "sources": [
+    "PR103:6",
+    "contributions/workbuddy/2026-11-26.json:6"
+   ],
+   "title": "drop under kinematics in the snatch a systematic review",
+   "values": {
+    "abstract_en": [
+     "1da091b9e8877921a7500e71d86ffda2"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "8a62e497e826b87728eb616f2645c490"
+    ],
+    "title_zh": [
+     "c9cd3515c9ad3844a84ee75336c156e2"
+    ],
+    "topic": [
+     "146ce786b3ee29e91c0b2778ded57ed0"
+    ]
+   }
+  },
+  "C-39effc88660593d00489": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fspor.2026.2020084",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:29",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:29"
+   ],
+   "title": "effects of an 8 week derby shoulder instability rehabilitation programme compared with wait and see in amateur volleyball players with atraumatic shoulder instability a pilot randomized controlled trial",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "27d4d49165c62b0ce29119620100de83"
+    ],
+    "title_zh": [
+     "185b5f82ac52b1f2d0643667907ff937"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-3b3caa41b63176cca588": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fnut.2026.1981517",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:16",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:16"
+   ],
+   "title": "anthocyanins as a model for the physiological performance disconnect in sports nutrition",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "de9afdffcc1f91cd169698590d3acf49"
+    ],
+    "title_zh": [
+     "bba564b39a4325a3b0568aca9742cbe9"
+    ],
+    "topic": [
+     "bb461b5122705dc6c015adee51a2efc7"
+    ]
+   }
+  },
+  "C-3bc5d77472fae180a066": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s13102-026-02275-7",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:30",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:30"
+   ],
+   "title": "prevalence of shoulder pain and associated factors in handball players a cross sectional study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "f448ca63789bb64abb69c6eadf74bc6e"
+    ],
+    "title_zh": [
+     "75e6598214d4ac9ed5d23a97f1412255"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-3c091ad896f95435e9f8": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.5114/jhk/210310",
+   "historical": true,
+   "last_change": "PR103:14",
+   "pmid": "43081108",
+   "revision": 1,
+   "sources": [
+    "PR103:14",
+    "contributions/workbuddy/2026-11-26.json:14"
+   ],
+   "title": "shuttle run intermittent training prescribed from the futsal intermittent endurance test acute physiological responses from three different protocols in female and male futsal players",
+   "values": {
+    "abstract_en": [
+     "b8200820fa080702c5a6b70b96827608"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a68508fc2f6ada177fd1da686e937fe1"
+    ],
+    "title_zh": [
+     "7aefb3a2d3801a237862e8e37a22ae71"
+    ],
+    "topic": [
+     "c111a70a5cf20b0eecf3d20e568bdbfc"
+    ]
+   }
+  },
+  "C-3c675c7538683c22f5df": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fspor.2026.2036347",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:86",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:86"
+   ],
+   "title": "cardiovascular health as a potential mediator between physical activity and executive functions in prepubertal children an exploratory cross sectional study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "27d4d49165c62b0ce29119620100de83"
+    ],
+    "title_zh": [
+     "9ac33a1850b197247fbc36af4d14870c"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-3df0a3e17533fd0a3816": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1249/mss.0000000000004244",
+   "first_seen": "2026-12-22",
+   "historical": true,
+   "last_change": "PR107:11",
+   "pmid": "43222346",
+   "revision": 1,
+   "sources": [
+    "PR107:11"
+   ],
+   "title": "head impact frequency and magnitude are associated with corticospinal inhibition after combat sports sparring",
+   "values": {
+    "abstract_en": [
+     "ecd92566bdabb0feefa74c6a9724eeb7"
+    ],
+    "abstract_zh": [
+     "9a9d6a609f5c827e55e27fa63d9ecb95"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "c06d7b7aea8ff12a0c46c39001197572"
+    ],
+    "title_zh": [
+     "75aed95c19b8d5845d60e09d9c5338fb"
+    ],
+    "topic": [
+     "be2513eeada9f56a7a12467ea3dc5c21"
+    ]
+   }
+  },
+  "C-3f863dad2a05454cc088": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s12902-026-02748-3",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:42",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:42"
+   ],
+   "title": "validity of body composition assessment devices compared to dual energy x ray absorptiometry in healthy adults",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "3e200cc3d097f1d1e6af8a6a690fa7bb"
+    ],
+    "title_zh": [
+     "aaa1ed08192d22948166e15851c85b69"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-410e7817e90bfa67b4b3": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s12889-026-30052-1",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:46",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:46"
+   ],
+   "title": "what makes people physically active in their neighbourhood identifying underlying mechanisms",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "030c71dec448c918203f8d94bd19ec96"
+    ],
+    "title_zh": [
+     "b8e4a31b48030dde916938a56dcf1763"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-41fa6881c52f892ad23b": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1007/s40279-026-02609-y",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:1",
+   "pmid": "43212386",
+   "revision": 1,
+   "sources": [
+    "PR106:1",
+    "PR107:1",
+    "PR108:1",
+    "PR109:1",
+    "PR110:1"
+   ],
+   "title": "injury epidemiology across the irish rugby football union a six season multi site cohort study in men s professional rugby",
+   "values": {
+    "abstract_en": [
+     "6f96f7973ff90faa02fb083dff905892"
+    ],
+    "abstract_zh": [
+     "43be0befcb755279c5fbb96c0e0eca9c"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "e4886c57405bc9e040f867ed9dfbadeb"
+    ],
+    "title_zh": [
+     "d46261cbcb81fb14a204a2c22027387b"
+    ],
+    "topic": [
+     "6c3e9ac2c37768a4cf424cf70830ffec"
+    ]
+   }
+  },
+  "C-44191dd94099a1cdefd3": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s12889-026-30366-0",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:62",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:62"
+   ],
+   "title": "physical activity among adolescent girls and women in urban south asia a scoping review of multilevel facilitators barriers and implications for policy practice and research",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "030c71dec448c918203f8d94bd19ec96"
+    ],
+    "title_zh": [
+     "f2989cdffaa9358239a4f74f53742c6d"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-443157126cb3edc7c589": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1113/ep094073",
+   "historical": true,
+   "last_change": "PR103:30",
+   "pmid": "43077714",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR103:30",
+    "contributions/workbuddy/2026-11-26.json:30"
+   ],
+   "title": "cardiopulmonary exercise testing quotients expanding the concept beyond peak v o 2 q",
+   "values": {
+    "abstract_en": [
+     "92bb0f8d798d6d2f5d084b8f05211cf5"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "56111e90faaa93e00d211fc4f3867006"
+    ],
+    "title_zh": [
+     "13a611f8f78893925666195e46efc84b"
+    ],
+    "topic": [
+     "c111a70a5cf20b0eecf3d20e568bdbfc"
+    ]
+   }
+  },
+  "C-48f6dd3668b5530e9947": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s13102-026-02297-1",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:6",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:6"
+   ],
+   "title": "effects of carbohydrate ingestion during workload matched resistance exercise a randomised placebo controlled crossover pilot trial",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "f448ca63789bb64abb69c6eadf74bc6e"
+    ],
+    "title_zh": [
+     "eb046beaf509e78f2b10f641ef181229"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-4a04b7ddb66147619c3f": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1111/sms.70418",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:18",
+   "pmid": "43219826",
+   "revision": 1,
+   "sources": [
+    "PR106:18",
+    "PR107:8"
+   ],
+   "title": "readytoplay the effect of implementing risk management on the incidence and burden of health problems in the norwegian women s premier league a two season intervention study",
+   "values": {
+    "abstract_en": [
+     "07280b81fe741534cf3bdd493cfa2083"
+    ],
+    "abstract_zh": [
+     "ba0178f9e673bf7dc75d717b9e10910c"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "c1b2700ffbc4dba2f30ec957295c8498"
+    ],
+    "title_zh": [
+     "c138c21a0eb21522e4953b9bd4ca6d23"
+    ],
+    "topic": [
+     "6c3e9ac2c37768a4cf424cf70830ffec"
+    ]
+   }
+  },
+  "C-4a1609b50df09df16d31": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fphys.2026.2032019",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:29",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "PR108:29"
+   ],
+   "title": "circulating inflammatory neurotrophic and angiogenic markers following acute and repeated normobaric hypoxia in healthy older adults",
+   "values": {
+    "abstract_en": [
+     "87e78344f474484863e198e8f4d4a388"
+    ],
+    "abstract_zh": [
+     "1de575227f8bf8eff8a5e4ba9c66de5a"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "27345712eed352673fea1cb1a40c1472"
+    ],
+    "title_zh": [
+     "7afd82d7e2aa32569010785b74564f01"
+    ],
+    "topic": [
+     "4abfa123df9ae460d3d70c62c44ef6f0"
+    ]
+   }
+  },
+  "C-4a19cd87b3512334d2ab": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1136/bmjsem-2025-002824",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:28",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "PR108:28"
+   ],
+   "title": "injuries and illnesses of young male ice hockey players at national team selection camp in 2015 2020",
+   "values": {
+    "abstract_en": [
+     "a18c6fbffe94f6941bd385df8877a1ef"
+    ],
+    "abstract_zh": [
+     "65de1700c259b4cde0f05f605f8fbf4f"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "461c98b4db71067584a2e645bdb0c8dc"
+    ],
+    "title_zh": [
+     "c8e7ab44a11a4c2fc23a58ba54b1ccaa"
+    ],
+    "topic": [
+     "6c3e9ac2c37768a4cf424cf70830ffec"
+    ]
+   }
+  },
+  "C-4a5e04bd7973c5e3147e": {
+   "baseline": 2,
+   "conflict": true,
+   "doi": "10.1186/s40798-026-01156-0",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:4",
+   "pmid": "43097318",
+   "revision": 2,
+   "sources": [
+    "PR104:1",
+    "contributions/codex-2026-11-28-total.json:4"
+   ],
+   "title": "repeated sprint training in hypoxia a systematic review and meta analysis with exploratory dose response modeling",
+   "values": {
+    "abstract_en": [
+     "5f0162d051fde84a15618dbb22aa1a76"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "25fcc5ec5c500f7952dad0cbe61a23b9",
+     "7e4ca20d7c81b58fa1e4af4a9f64dd3e"
+    ],
+    "title_zh": [
+     "8839c885a6fd708f9791f468dbb16eba",
+     "e3f3248f85f0e22949ce7f5ff7de673a"
+    ],
+    "topic": [
+     "9d2f98f2b2d195603276335cba9e1d26",
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-4ab17bc74aeca832f170": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fspor.2026.1954632",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:78",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:78"
+   ],
+   "title": "biomechanical responses to rolling resistance and treadmill speed during double poling",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "27d4d49165c62b0ce29119620100de83"
+    ],
+    "title_zh": [
+     "a1cd3dbbcef7fccec95704f299b64fca"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-4c3f918ce42d00b58f74": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s12916-026-05453-z",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:60",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:60"
+   ],
+   "title": "disrupted 24 hour lifestyle patterns predict higher immunometabolic risk burden in young adults a prospective cohort study using digital phenotyping",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "db58d1059ed08905bdafff711a76ff79"
+    ],
+    "title_zh": [
+     "2e00397d373dd4105adabdc51cd93faf"
+    ],
+    "topic": [
+     "bb461b5122705dc6c015adee51a2efc7"
+    ]
+   }
+  },
+  "C-4cbbd20ce08c7b848890": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.5114/jhk/216046",
+   "historical": true,
+   "last_change": "PR103:17",
+   "pmid": "43080804",
+   "revision": 1,
+   "sources": [
+    "PR103:17",
+    "contributions/workbuddy/2026-11-26.json:17"
+   ],
+   "title": "comparative patterns of youth sports specialization training characteristics and injuries in team vs individual sports",
+   "values": {
+    "abstract_en": [
+     "506503e048306c61bf2502e115ebde39"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a68508fc2f6ada177fd1da686e937fe1"
+    ],
+    "title_zh": [
+     "5eb4d26583fc8d2dd7156c4016875be2"
+    ],
+    "topic": [
+     "6c3e9ac2c37768a4cf424cf70830ffec"
+    ]
+   }
+  },
+  "C-4ff62197beb9c4925a83": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/covid6120214",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:58",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:58"
+   ],
+   "title": "effectiveness and safety of physical exercise in patients with long covid with exercise intolerance risk of symptomatic worsening post exertional malaise versus functional benefits a systematic review",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "65600b756a4dd02f3d91213fb16f312e"
+    ],
+    "title_zh": [
+     "2f71c2d9f89614ee9f43934de1d81291"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-50241626b92f4a1c4026": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1249/mss.0000000000004232",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:6",
+   "pmid": "43217809",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR106:6"
+   ],
+   "title": "maximal strength adaptation requires repeated practice with high loads not low load resistance training or a single maximal test",
+   "values": {
+    "abstract_en": [
+     "424598bf2857508c137d65c54b778a81"
+    ],
+    "abstract_zh": [
+     "888eca1040e2856e37579cb107bc0f28"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "c06d7b7aea8ff12a0c46c39001197572"
+    ],
+    "title_zh": [
+     "a2341d0c7abf6cb48d21a91565752f28"
+    ],
+    "topic": [
+     "be2513eeada9f56a7a12467ea3dc5c21"
+    ]
+   }
+  },
+  "C-50efc997b22c29e47959": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s40798-026-01168-w",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:49",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:49"
+   ],
+   "title": "accentuated eccentric loading versus constant load jump training a systematic review and meta analysis",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "7e4ca20d7c81b58fa1e4af4a9f64dd3e"
+    ],
+    "title_zh": [
+     "886d01ea4a862cbd91f54ffc033fc041"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-5198e9087d7178c15f09": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s40359-026-06025-9",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:43",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:43"
+   ],
+   "title": "within person longitudinal associations between self efficacy and sport avoidance tendency in adolescent athletes sequential indirect effects via depressive mood and training and competition satisfaction",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "9301a5ae7e62d581ff29d8ff3304b447"
+    ],
+    "title_zh": [
+     "fb1677523eea9841e56e40f810adea51"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-51e9adbfc17e9afa436e": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1177/2161783x261517633",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:20",
+   "pmid": "43229452",
+   "revision": 1,
+   "sources": [
+    "PR108:20",
+    "PR109:15",
+    "PR110:15"
+   ],
+   "title": "mixed human and exergame feedback is associated with greater exercise induced hypoalgesia during a functional dynamometric task",
+   "values": {
+    "abstract_en": [
+     "a1694e5ad8fd83376f2053d3a85fd259"
+    ],
+    "abstract_zh": [
+     "1d6dfe4f6e463f059a4e9b69b58a008c"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "c60998bc4a3b204ed58a07342ca30d90"
+    ],
+    "title_zh": [
+     "8a725bac4bfb987955c8e0d86b19700a"
+    ],
+    "topic": [
+     "bd07cc3774a07cd485588d7b8cd5f68a"
+    ]
+   }
+  },
+  "C-528151e0bffe2615e1fa": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fspor.2026.2049534",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:76",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:76"
+   ],
+   "title": "load control in comparisons of hypoxic and normoxic exercise training a systematic review and meta analysis",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "27d4d49165c62b0ce29119620100de83"
+    ],
+    "title_zh": [
+     "addbb2c9b22a9892f927ed3da0707ca4"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-52d83b385d4c834e1afd": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/15502783.2026.2766686",
+   "historical": true,
+   "last_change": "PR103:2",
+   "pmid": "43094220",
+   "revision": 1,
+   "sources": [
+    "PR103:2",
+    "contributions/workbuddy/2026-11-26.json:2"
+   ],
+   "title": "effects of a commercially available sugar free energy drink on hitting exit velocity in experienced baseball and softball players a randomized crossover trial",
+   "values": {
+    "abstract_en": [
+     "b6379257acb781e2d2c1489003c971c5"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "db7f922b65afebec47884dc9a07873ce"
+    ],
+    "title_zh": [
+     "deeef1a166d672e94c0bcb34c2534805"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-53703b9d7adcbf68bc91": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.5114/jhk/214206",
+   "historical": true,
+   "last_change": "PR103:11",
+   "pmid": "43081118",
+   "revision": 1,
+   "sources": [
+    "PR103:11",
+    "contributions/workbuddy/2026-11-26.json:11"
+   ],
+   "title": "the effects of plyometric conditioning on acute sprint performance a comparative study of single versus multiple sets of tuck jumps",
+   "values": {
+    "abstract_en": [
+     "db2bc554f1571499ed27e798596e7f47"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a68508fc2f6ada177fd1da686e937fe1"
+    ],
+    "title_zh": [
+     "26c548875e5ba58e1551cf8def3ea6f7"
+    ],
+    "topic": [
+     "146ce786b3ee29e91c0b2778ded57ed0"
+    ]
+   }
+  },
+  "C-54ad167d0ec359a67a24": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1123/ijspp.2026-0270",
+   "historical": true,
+   "last_change": "PR103:39",
+   "pmid": "43067347",
+   "revision": 1,
+   "sources": [
+    "PR103:39",
+    "contributions/workbuddy/2026-11-26.json:39"
+   ],
+   "title": "associations of countermovement jump performance and body composition with baseball specific base running outcomes in semiprofessional position players",
+   "values": {
+    "abstract_en": [
+     "6cd6277201e2c579d702ebebf06bcda8"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "8d1b66463b0d69237be8555aefb6aac8"
+    ],
+    "title_zh": [
+     "e7c72688a66bea066e2866b9eb8d53ba"
+    ],
+    "topic": [
+     "eb6b29c1899375aa55782e064994c0a5"
+    ]
+   }
+  },
+  "C-54d9e52c23d1adb15f57": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.23736/s0022-4707.26.18261-9",
+   "historical": true,
+   "last_change": "PR103:32",
+   "pmid": "43076133",
+   "revision": 1,
+   "sources": [
+    "PR103:32",
+    "contributions/workbuddy/2026-11-26.json:32"
+   ],
+   "title": "effects of a short term exercise program on functional capacity and perceived exertion in middle aged adults a pilot study",
+   "values": {
+    "abstract_en": [
+     "a836aba0bc747b8cb1bcf648b5e820b0"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "d4be701be226468d948cf8ff4ceb0797"
+    ],
+    "title_zh": [
+     "2087b360d5a0de7140fbcad5990daa26"
+    ],
+    "topic": [
+     "9d2f98f2b2d195603276335cba9e1d26"
+    ]
+   }
+  },
+  "C-55a62389e6e1e225f378": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fphys.2026.2006591",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:77",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:77"
+   ],
+   "title": "lower limb neuromuscular asymmetry and athletic performance in soccer and futsal players a systematic review and multilevel meta analysis",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "6bae3d63cb5adb47cc33799ccb68ad4c"
+    ],
+    "title_zh": [
+     "a302cef57599f177dcc4542cad0e0eba"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-55bb954ef7e8742a033a": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s40359-026-05993-2",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:45",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:45"
+   ],
+   "title": "an investigation of physical activity motivation and behavioural outcomes across sport participation profiles in adolescents",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "9301a5ae7e62d581ff29d8ff3304b447"
+    ],
+    "title_zh": [
+     "44cae62b540b6a8e89345a6432797ea4"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-56c3de6cb3fb301addbb": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/02640414.2026.2768689",
+   "historical": true,
+   "last_change": "PR103:26",
+   "pmid": "43079224",
+   "revision": 1,
+   "sources": [
+    "PR103:26",
+    "contributions/workbuddy/2026-11-26.json:26"
+   ],
+   "title": "effects of different exercise and ischemic preconditioning strategies on muscle damage after low load blood flow restriction exercise a randomized controlled trial",
+   "values": {
+    "abstract_en": [
+     "619034383462ec3c24703039875624ad"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "2c60ffde1d86370851b9c4a4b6d70e0f"
+    ],
+    "title_zh": [
+     "a943ad35e5104e738fb3729d15d631cd"
+    ],
+    "topic": [
+     "9d2f98f2b2d195603276335cba9e1d26"
+    ]
+   }
+  },
+  "C-56d349505b7ac9a1ae3b": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/02640414.2026.2782223",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:3",
+   "pmid": "43217667",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR106:3"
+   ],
+   "title": "muscle damage following electrically stimulated concentric and eccentric contractions and their influence on future voluntary muscle damage",
+   "values": {
+    "abstract_en": [
+     "5265c795f56785c378dad99d15e2747d"
+    ],
+    "abstract_zh": [
+     "2935652e00870f1614963e9b13d0ae26"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "274a985cdb1add488250227bbe5fba8d"
+    ],
+    "title_zh": [
+     "b0e28ea77047731c4b2acdf307e4315e"
+    ],
+    "topic": [
+     "be2513eeada9f56a7a12467ea3dc5c21"
+    ]
+   }
+  },
+  "C-56eccf3246e4a1d23e04": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1371/journal.pone.0364688",
+   "first_seen": "2026-12-22",
+   "historical": true,
+   "last_change": "PR107:18",
+   "pmid": "43222334",
+   "repair": true,
+   "revision": 1,
+   "sources": [
+    "PR107:18",
+    "PR108:12",
+    "PR109:18",
+    "PR110:21"
+   ],
+   "title": "mitochondrial plasticity and oxygen kinetics in blood flow restriction training implications for musculoskeletal rehabilitation a systematic review",
+   "values": {
+    "abstract_en": [
+     "97ee1bd6182b834fb4744255cbb05ce7"
+    ],
+    "abstract_zh": [
+     "958aa6bfc3e0114d8a5e3aa0028f1555"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "b6db818e56acfe872d118fbf0e070af9"
+    ],
+    "title_zh": [
+     "17a299b168cac9813e694cdc0188ab69"
+    ],
+    "topic": [
+     "128a5a42a483f4b04caf590d08ee9ec5"
+    ]
+   }
+  },
+  "C-56f978cbeedb2511da97": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/07853890.2026.2767324",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28.json:2",
+   "pmid": "43080131",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28.json:2"
+   ],
+   "title": "feasibility of dynamic blood lactate estimation using sweat biomarkers during exercise under normoxic and hypoxic conditions a randomized order crossover study",
+   "values": {
+    "abstract_en": [
+     "84794ce284c3bf651165d1b7d264cb77"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "ccae58834e41a4e72060c4bd1da596d4"
+    ],
+    "title_zh": [
+     "15fa66c7f2c062cb6c6f1a247fefd8a0"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-573c5482fb9a48af2493": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fspor.2026.2030268",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:11",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:11"
+   ],
+   "title": "muscle oxygenation in competitive swimming a roadmap for validating key performance indicators",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "27d4d49165c62b0ce29119620100de83"
+    ],
+    "title_zh": [
+     "ba2b7c18c75f1fcd46a82378099e6b63"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-57a92a31b4cf23ab2106": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fphys.2026.2007759",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:1",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:1"
+   ],
+   "title": "effects of chronic exercise training on circulating meteorin like protein in humans a systematic review and meta analysis",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "6bae3d63cb5adb47cc33799ccb68ad4c"
+    ],
+    "title_zh": [
+     "fa98660a18a941d171da658939ebef43"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-57abe7c9ef6b93c949af": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1177/19417381261511455",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:17",
+   "pmid": "43230503",
+   "revision": 1,
+   "sources": [
+    "PR108:17",
+    "PR109:13",
+    "PR110:13"
+   ],
+   "title": "trunk muscle stiffness and contractile function in adolescent athletes with lumbar spondylolysis a cross sectional study",
+   "values": {
+    "abstract_en": [
+     "978f9026d49eeffbdfb59d3bf6ed9b0a"
+    ],
+    "abstract_zh": [
+     "5f0adee5f8b8933e922b0b1e04fe3671"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "b880a52fc309240d4f7a7b594bddc511"
+    ],
+    "title_zh": [
+     "766486d4eaa51256cf3df6306f07e5f0"
+    ],
+    "topic": [
+     "6c3e9ac2c37768a4cf424cf70830ffec"
+    ]
+   }
+  },
+  "C-59a2194aa589041cdb62": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.5114/jhk/210500",
+   "historical": true,
+   "last_change": "PR103:12",
+   "pmid": "43081117",
+   "revision": 1,
+   "sources": [
+    "PR103:12",
+    "contributions/workbuddy/2026-11-26.json:12"
+   ],
+   "title": "effects of urinary sex hormones during the menstrual cycle on anterior cruciate ligament laxity in female adolescent soccer players",
+   "values": {
+    "abstract_en": [
+     "37f8905da8ea9e971cb8f9db6236dba7"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a68508fc2f6ada177fd1da686e937fe1"
+    ],
+    "title_zh": [
+     "0c35955aac0a04ef4b4345002c0e624e"
+    ],
+    "topic": [
+     "6c3e9ac2c37768a4cf424cf70830ffec"
+    ]
+   }
+  },
+  "C-5b4b4c1c059e7be274fd": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.jesf.2026.200562",
+   "first_seen": "2026-12-22",
+   "historical": true,
+   "last_change": "PR107:21",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "PR107:21",
+    "PR108:10",
+    "PR109:9",
+    "PR110:9"
+   ],
+   "title": "agreement between self reported and fitness tracker recorded running distance and pace",
+   "values": {
+    "journal_en": [
+     "b18d845bba3ab3b54b7e094e466a2d13"
+    ],
+    "title_zh": [
+     "7953434548dd1cb4e0c0fd9d7eab5df1"
+    ],
+    "topic": [
+     "9194cb80349c2e39cca8548896d1d247"
+    ]
+   }
+  },
+  "C-5b867b3ff3528055f29f": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.5114/jhk/209433",
+   "historical": true,
+   "last_change": "PR103:19",
+   "pmid": "43080797",
+   "revision": 1,
+   "sources": [
+    "PR103:19",
+    "contributions/workbuddy/2026-11-26.json:19"
+   ],
+   "title": "analysis of differential perceived training loads in a rugby union academy",
+   "values": {
+    "abstract_en": [
+     "b9adce67cefc9e7eb586720b685935b5"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a68508fc2f6ada177fd1da686e937fe1"
+    ],
+    "title_zh": [
+     "cd4d4e2c75099be56a87d57429f01d45"
+    ],
+    "topic": [
+     "9d2f98f2b2d195603276335cba9e1d26"
+    ]
+   }
+  },
+  "C-5ccf4ac67552af97a87d": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1123/ijspp.2026-0281",
+   "historical": true,
+   "last_change": "PR103:42",
+   "pmid": "43067340",
+   "revision": 1,
+   "sources": [
+    "PR103:42",
+    "contributions/workbuddy/2026-11-26.json:42"
+   ],
+   "title": "train as you play or play as you train rethinking the role of match data in guiding training prescription",
+   "values": {
+    "abstract_en": [
+     "56880667a218d4847d2d6ad042b06d07"
+    ],
+    "article_type": [
+     "8dfeb16918c7ee90477b94ca92374ed5"
+    ],
+    "journal_en": [
+     "8d1b66463b0d69237be8555aefb6aac8"
+    ],
+    "title_zh": [
+     "303442aedfa46d7e7dd13e0d4785a46c"
+    ],
+    "topic": [
+     "fdbcfaff7bc8d64d6a0246c0cdc56c5c"
+    ]
+   }
+  },
+  "C-5d9cb2588e8069029e39": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fcvm.2026.1953021",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:26",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:26"
+   ],
+   "title": "frailty stratified stepped cardiac rehabilitation and cardiovascular outcomes after primary pci in elderly patients a propensity score matched cohort study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "8dfae9e1941011dd9dc4c140f0abf732"
+    ],
+    "title_zh": [
+     "780507ef50b4d277e0b183d2b7dd1408"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-5fbdd19dba85685d0187": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1111/sms.70410",
+   "historical": true,
+   "last_change": "PR103:43",
+   "pmid": "43066527",
+   "revision": 1,
+   "sources": [
+    "PR103:43",
+    "contributions/workbuddy/2026-11-26.json:43"
+   ],
+   "title": "microdosing in plyometric training effects of frequency distribution on physical performance in team sport athletes a systematic review and meta analysis",
+   "values": {
+    "abstract_en": [
+     "cf4edd35d6a2a8383ab823b56395e891"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "69c3d3290b41b6ed8a1d95e1224d0aaf"
+    ],
+    "title_zh": [
+     "1aced1fae04ed34474b3a0b13cb9b2d1"
+    ],
+    "topic": [
+     "9d2f98f2b2d195603276335cba9e1d26"
+    ]
+   }
+  },
+  "C-6283d2bef9c3120ea32a": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1002/ejsc.70299",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:7",
+   "pmid": "43218155",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR106:7"
+   ],
+   "title": "associations between lower limb strength flexibility and temporal gait parameters in male and female recreational runners",
+   "values": {
+    "abstract_en": [
+     "62d3defb1f86ceb7b16693c6a2a874a6"
+    ],
+    "abstract_zh": [
+     "dcde0834e88839ac3c8a8c7dbb7a7a1c"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "7b2515c45a5bd158bba033dae48f5d2d"
+    ],
+    "title_zh": [
+     "190318c54dca589daed192f52443f7c6"
+    ],
+    "topic": [
+     "146ce786b3ee29e91c0b2778ded57ed0"
+    ]
+   }
+  },
+  "C-62bca719fbaa1ad23829": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1055/a-3039-6126",
+   "first_seen": "2026-12-26",
+   "historical": true,
+   "last_change": "PR109:20",
+   "pmid": "43241766",
+   "revision": 1,
+   "sources": [
+    "PR109:20",
+    "PR110:17"
+   ],
+   "title": "high risk movements leading to ankle sprains in contact team sports a meta analysis",
+   "values": {
+    "abstract_en": [
+     "e31f7fde16859088014fa5865e10d3c9"
+    ],
+    "abstract_zh": [
+     "43c515ca0c4978a420e8aa958954519c"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "322fda67f9921da1539781cd1b825851"
+    ],
+    "title_zh": [
+     "59e3b929b695af651d3fe4bf89c4e19a"
+    ],
+    "topic": [
+     "6c3e9ac2c37768a4cf424cf70830ffec"
+    ]
+   }
+  },
+  "C-6401078e094cdcfefc58": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1136/military-2026-003423",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:21",
+   "pmid": "43228459",
+   "revision": 1,
+   "sources": [
+    "PR108:21"
+   ],
+   "title": "combat diver course elicits higher energy expenditure than other ranger training in a small swedish sample an observational study",
+   "values": {
+    "abstract_en": [
+     "57aac234a487707623d931bac0a1f2aa"
+    ],
+    "abstract_zh": [
+     "9c295627e29f7dc3d358a9f28121209b"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "89e0dca53b3c06d7acb94a11e4bc4048"
+    ],
+    "title_zh": [
+     "2a2a158861ffeba2b5bb15e696544733"
+    ],
+    "topic": [
+     "eb6b29c1899375aa55782e064994c0a5"
+    ]
+   }
+  },
+  "C-6584a911c2f237168ed2": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/02640414.2026.2773893",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:2",
+   "pmid": "43217666",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR106:2"
+   ],
+   "title": "how to manage the impact of heat and altitude on the sleep of elite athletes",
+   "values": {
+    "abstract_en": [
+     "d654f5de360cbd389db74320382f84f6"
+    ],
+    "abstract_zh": [
+     "dcc182b4ca98f85801da3e5daf4d2ab3"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "274a985cdb1add488250227bbe5fba8d"
+    ],
+    "title_zh": [
+     "a567a54c533e3ef350454551ba93da35"
+    ],
+    "topic": [
+     "4abfa123df9ae460d3d70c62c44ef6f0"
+    ]
+   }
+  },
+  "C-66aaf137a1bb1130d300": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/biology15232188",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:12",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:12"
+   ],
+   "title": "changes in blood metabolites in elite chinese shooting athletes before and after competition",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "947f47ddf4b584345d826cd7ecd31057"
+    ],
+    "title_zh": [
+     "d45fe662584b0ba972998ba5df29cb23"
+    ],
+    "topic": [
+     "bb461b5122705dc6c015adee51a2efc7"
+    ]
+   }
+  },
+  "C-66f0d76d1526d7f5d445": {
+   "baseline": 2,
+   "conflict": true,
+   "doi": "10.1186/s40798-026-01158-y",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:5",
+   "pmid": "43097295",
+   "revision": 2,
+   "sources": [
+    "PR104:2",
+    "contributions/codex-2026-11-28-total.json:5"
+   ],
+   "title": "from maximal capacity to physiological durability determinants of ultramarathon performance",
+   "values": {
+    "abstract_en": [
+     "05078f0cf91d5474270b50bdbe4473d8"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9",
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "25fcc5ec5c500f7952dad0cbe61a23b9",
+     "7e4ca20d7c81b58fa1e4af4a9f64dd3e"
+    ],
+    "title_zh": [
+     "90074af76a2f0af20eae97c94eb04b01",
+     "e6383eea72bd28b9d4ed73e3d661c461"
+    ],
+    "topic": [
+     "f6b98c5de67bd5f3ccb99224fae49ea9",
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-677c1db152a0a0c5df20": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1136/bjsports-2026-112687",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:26",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "PR108:26"
+   ],
+   "title": "longitudinal assessment of anterior t wave inversion in 7072 geographically diverse athletes",
+   "values": {
+    "abstract_en": [
+     "f371afa9f107532f3988d770e0744963"
+    ],
+    "abstract_zh": [
+     "83513c901cb0c2b68ca5ecc1fac2e2cd"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "2ea86c4150fe01fa3c30cf30f9124496"
+    ],
+    "title_zh": [
+     "69653c2eba7ba641d998a142e98518d6"
+    ],
+    "topic": [
+     "8fc332be8e373d1ac973adfcbb00f275"
+    ]
+   }
+  },
+  "C-691b94f0e9a157bfcb19": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.ijcard.2026.135194",
+   "first_seen": "2026-12-27",
+   "historical": true,
+   "last_change": "PR110:26",
+   "pmid": "43243269",
+   "revision": 1,
+   "sources": [
+    "PR110:26"
+   ],
+   "title": "not the burden but the behaviour ventricular arrhythmias response to exercise at 24 holter ecg monitoring and pathological cmr findings in elite athletes",
+   "values": {
+    "abstract_en": [
+     "ec72da32c3916e5f37c64321bd4bea94"
+    ],
+    "abstract_zh": [
+     "750db2bbd8ffffd5ed69328376a55e6d"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "83deeb0a2d1571d33900b6bcafc19258"
+    ],
+    "title_zh": [
+     "ae032956a4d0469e32525c27a2e507b9"
+    ],
+    "topic": [
+     "8fc332be8e373d1ac973adfcbb00f275"
+    ]
+   }
+  },
+  "C-70c2b2e3102d50bdd435": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fspor.2026.1925767",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:13",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:13"
+   ],
+   "title": "heart rate responses during non formal physical education according to organized sport participation in children aged 9 10 years",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "27d4d49165c62b0ce29119620100de83"
+    ],
+    "title_zh": [
+     "85b09c8a2120aac6f6bef997670527a5"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-721a5960a3f7e80551eb": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fpsyg.2026.1965328",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:39",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:39"
+   ],
+   "title": "effect of exercise interventions on executive function in children with attention deficit hyperactivity disorder a systematic review and meta analysis",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "36de9eb3eed6c7ec5d6187e5c4430da4"
+    ],
+    "title_zh": [
+     "7377829e5d6031429969f84169403152"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-72cdabd620e8bf67e95c": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1123/ijspp.2026-0166",
+   "historical": true,
+   "last_change": "PR103:29",
+   "pmid": "43078074",
+   "revision": 1,
+   "sources": [
+    "PR103:29",
+    "contributions/workbuddy/2026-11-26.json:29"
+   ],
+   "title": "the impact of race to race fatigue on performance in a 24 hour competitive swimming schedule",
+   "values": {
+    "abstract_en": [
+     "db03e1d177f695e3aa4f13625b404a52"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "8d1b66463b0d69237be8555aefb6aac8"
+    ],
+    "title_zh": [
+     "316f9457ae092beb55b8ece58c4c5eaf"
+    ],
+    "topic": [
+     "bd07cc3774a07cd485588d7b8cd5f68a"
+    ]
+   }
+  },
+  "C-750bc2ec21d91e60f718": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1113/jp292205",
+   "historical": true,
+   "last_change": "PR103:44",
+   "pmid": "43066521",
+   "revision": 1,
+   "sources": [
+    "PR103:44",
+    "contributions/workbuddy/2026-11-26.json:44"
+   ],
+   "title": "sex and respiratory muscle efficiency are associated with costal diaphragm perfusion relative to respiratory work during exercise hyperpnoea",
+   "values": {
+    "abstract_en": [
+     "5775060f4290d8e83572299fe25ce971"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "db20b30698aaaefa5ae78675ad45b765"
+    ],
+    "title_zh": [
+     "ba7d667a6a874baadd4239037f9747c9"
+    ],
+    "topic": [
+     "8fc332be8e373d1ac973adfcbb00f275"
+    ]
+   }
+  },
+  "C-78540bb8744192acc253": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/02640414.2026.2765996",
+   "historical": true,
+   "last_change": "PR103:38",
+   "pmid": "43068386",
+   "revision": 1,
+   "sources": [
+    "PR103:38",
+    "contributions/workbuddy/2026-11-26.json:38"
+   ],
+   "title": "multicomponent predictors of motor competence in university students physical fitness outweighs cognitive and dual task contributions",
+   "values": {
+    "abstract_en": [
+     "988b1f4358d5d7d909d6743eb2e7dfab"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "2c60ffde1d86370851b9c4a4b6d70e0f"
+    ],
+    "title_zh": [
+     "b2b549864c8c51ac85e6dba272aba0fa"
+    ],
+    "topic": [
+     "c111a70a5cf20b0eecf3d20e568bdbfc"
+    ]
+   }
+  },
+  "C-78b26c3dfa2af23ce9aa": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/02640414.2026.2782227",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:13",
+   "pmid": "43224657",
+   "revision": 1,
+   "sources": [
+    "PR108:13",
+    "PR109:10",
+    "PR110:10"
+   ],
+   "title": "effect of unilateral upper limb amputation on body roll in female backstroke swimmers implications for performance and classification",
+   "values": {
+    "abstract_en": [
+     "eff91d6780ae8a1c136bac804a7f6a7c"
+    ],
+    "abstract_zh": [
+     "14649202a669e604af6f70686cb2dc4a"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "274a985cdb1add488250227bbe5fba8d"
+    ],
+    "title_zh": [
+     "dc0f44daacccc148630fcdd6361adac4"
+    ],
+    "topic": [
+     "146ce786b3ee29e91c0b2778ded57ed0"
+    ]
+   }
+  },
+  "C-797c221a339c4f19eac3": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/02640414.2026.2768692",
+   "historical": true,
+   "last_change": "PR103:25",
+   "pmid": "43079761",
+   "revision": 1,
+   "sources": [
+    "PR103:25",
+    "contributions/workbuddy/2026-11-26.json:25"
+   ],
+   "title": "sex specific associations between physical abilities lower limb kinematics and acceleration performance in highly trained sprinters",
+   "values": {
+    "abstract_en": [
+     "b21d12d82f992a74e5d80d2657d77acc"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "2c60ffde1d86370851b9c4a4b6d70e0f"
+    ],
+    "title_zh": [
+     "4645a16f26e58d4a39aa0bd9490b0db3"
+    ],
+    "topic": [
+     "146ce786b3ee29e91c0b2778ded57ed0"
+    ]
+   }
+  },
+  "C-7a7283d9c68f49d6da87": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.ptsp.2026.102029",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:16",
+   "pmid": "43211464",
+   "revision": 1,
+   "sources": [
+    "PR106:16",
+    "PR107:6",
+    "PR108:6"
+   ],
+   "title": "comparative effects of exercise based interventions on hamstring injury incidence in football players a systematic review and bayesian network meta analysis",
+   "values": {
+    "abstract_en": [
+     "a48fa6ddf3a3851659e49d45bbdf1f4c"
+    ],
+    "abstract_zh": [
+     "d310582861275f74d0d45c8e4e3c8f65"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "ce0b1e0cb7efcf34f2f0750719e70589"
+    ],
+    "title_zh": [
+     "ebe1753b573a363184849e2dacc253cf"
+    ],
+    "topic": [
+     "6c3e9ac2c37768a4cf424cf70830ffec"
+    ]
+   }
+  },
+  "C-7ee5ae5742ee516223c4": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fspor.2026.1851034",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:48",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:48"
+   ],
+   "title": "development and preliminary appraisal of an evaluation framework for primary school physical education in china",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "27d4d49165c62b0ce29119620100de83"
+    ],
+    "title_zh": [
+     "12836a5fdcd6b001073c87d9b3e6ae81"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-8229e46ee9da6c8fa936": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.5114/jhk/209540",
+   "historical": true,
+   "last_change": "PR103:20",
+   "pmid": "43080790",
+   "revision": 1,
+   "sources": [
+    "PR103:20",
+    "contributions/workbuddy/2026-11-26.json:20"
+   ],
+   "title": "sprint and high speed running in soccer should we use absolute or normalized thresholds",
+   "values": {
+    "abstract_en": [
+     "bf4444357fdde9e3e6d6751d534dceea"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a68508fc2f6ada177fd1da686e937fe1"
+    ],
+    "title_zh": [
+     "7fb78f950ce11359b83917ebe383f678"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-836fbf2ba33673b1f445": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.5114/jhk/207026",
+   "historical": true,
+   "last_change": "PR103:18",
+   "pmid": "43080801",
+   "revision": 1,
+   "sources": [
+    "PR103:18",
+    "contributions/workbuddy/2026-11-26.json:18"
+   ],
+   "title": "free throw accuracy relates to muscle symmetry activation of masseter and temporalis muscles in amateur female basketball players",
+   "values": {
+    "abstract_en": [
+     "ea5fdbed08c70512fa540d43e47b37e9"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a68508fc2f6ada177fd1da686e937fe1"
+    ],
+    "title_zh": [
+     "c32e30cfc330fcb3012d1b9ceda0df7e"
+    ],
+    "topic": [
+     "fdbcfaff7bc8d64d6a0246c0cdc56c5c"
+    ]
+   }
+  },
+  "C-843b29c408e5f7a4d52b": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.exger.2026.113435",
+   "first_seen": "2026-12-27",
+   "historical": true,
+   "last_change": "PR110:27",
+   "pmid": "43243136",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR110:27"
+   ],
+   "title": "sarcopenia is associated with lower muscle power and greater power loss during knee extensor dynamic contractions in older individuals",
+   "values": {
+    "abstract_en": [
+     "b9f2a5c3595c47598f425fe90b07f1db"
+    ],
+    "abstract_zh": [
+     "c05c3c122c6f98657b9da7130e0eac80"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "bcba9f0e5ad4453db8056ff5a5a9c5aa"
+    ],
+    "title_zh": [
+     "142e101a566a442e5159a9ffd26f82a5"
+    ],
+    "topic": [
+     "997dbfd03e976de5b2ea13597f55c2f1"
+    ]
+   }
+  },
+  "C-85299f6adde58310c990": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s44247-026-00319-z",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:34",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:34"
+   ],
+   "title": "telerehabilitation versus face to face therapy in musculoskeletal disorders a systematic review and meta analysis",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "21540c1870c21b2d08bace8f3986003b"
+    ],
+    "title_zh": [
+     "f28753a0957a36c7f4834f2062fee4be"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-859cea0935e3612fa45c": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s13102-026-02285-5",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:51",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:51"
+   ],
+   "title": "sex and sport type as moderators of the fitness estimated vo2max relationship in multi sport athletes",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "f448ca63789bb64abb69c6eadf74bc6e"
+    ],
+    "title_zh": [
+     "36122e80d0d2a30caf4b672b2347911e"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-87898b7d6deaa28cd9c2": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1210/clinem/dgag482",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:22",
+   "pmid": "43226010",
+   "revision": 1,
+   "sources": [
+    "PR108:22",
+    "PR109:16",
+    "PR110:16"
+   ],
+   "title": "estradiol not testosterone is associated with trabecular bone adaptation in men during us army basic combat training",
+   "values": {
+    "abstract_en": [
+     "afcc5adbc6ff60db6310dbb0a3ba3dd2"
+    ],
+    "abstract_zh": [
+     "b8388a0de0c2fe4d4065260ff796ac0c"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "09e74d3c03214a984713e2ef99890d35"
+    ],
+    "title_zh": [
+     "cfb365418a93727e160807bbdb5d422f"
+    ],
+    "topic": [
+     "6c3e9ac2c37768a4cf424cf70830ffec"
+    ]
+   }
+  },
+  "C-8d29aae6b2df17b23957": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/08037051.2026.2762598",
+   "first_seen": "2026-11-27",
+   "historical": true,
+   "last_change": "PR105:4",
+   "pmid": "43097609",
+   "revision": 1,
+   "sources": [
+    "PR105:4"
+   ],
+   "title": "can oral l citrulline or l citrulline malate augment the post exercise hypotension response a systematic review and meta analysis of randomized controlled trials",
+   "values": {
+    "abstract_en": [
+     "a42a7414f2e151c10a40e4748e9af011"
+    ],
+    "abstract_zh": [
+     "9c655f6388f550a2954d65218c6f4613"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "7a57a4c6f829cd9c363f7393d1f8b95c"
+    ],
+    "title_zh": [
+     "1afcf0d22af521b6f98bfeff9edaa62b"
+    ],
+    "topic": [
+     "eb6b29c1899375aa55782e064994c0a5"
+    ]
+   }
+  },
+  "C-8e32666ee8ecc7373dd0": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/02640414.2026.2765977",
+   "historical": true,
+   "last_change": "PR103:35",
+   "pmid": "43070628",
+   "revision": 1,
+   "sources": [
+    "PR103:35",
+    "contributions/workbuddy/2026-11-26.json:35"
+   ],
+   "title": "howzat sleep patterns nocturnal physiology and performance in professional cricket umpires during a twenty20 cricket tournament",
+   "values": {
+    "abstract_en": [
+     "a6a28cdbead195807e023427bab9d76d"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "2c60ffde1d86370851b9c4a4b6d70e0f"
+    ],
+    "title_zh": [
+     "2ef8d53bcf9dc3e0b65d34c34d172fbf"
+    ],
+    "topic": [
+     "bd07cc3774a07cd485588d7b8cd5f68a"
+    ]
+   }
+  },
+  "C-94769ee67697637d8370": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fmed.2026.1950519",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:40",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:40"
+   ],
+   "title": "effects of exercise interventions on health related quality of life in patients after stroke and transient ischaemic attack a systematic review and meta analysis",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "4495561719024dfe1dc66e35cac90f76"
+    ],
+    "title_zh": [
+     "b804796ac08328ef6744f7d5323e5982"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-94af51e78042064beaaf": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s13102-026-02289-1",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:31",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:31"
+   ],
+   "title": "computational and statistical approaches for sports injury prediction and risk factor identification a systematic review",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "f448ca63789bb64abb69c6eadf74bc6e"
+    ],
+    "title_zh": [
+     "b8c33fcd46eea87cbf5990c2cf4aaf32"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-9524d8bc6d6e4026ddb4": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s40101-026-00459-1",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:7",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:7"
+   ],
+   "title": "reliability of rectal temperature and sprint performance during an intermittent running protocol using motorized and non motorized treadmills in a hot environment",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "e2fc7a6b4c553fd5047fdf1ff9300459"
+    ],
+    "title_zh": [
+     "5e78a6e5de078200e3e153fe53ee83f7"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-98d8f4460aa38a0ff1b2": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/15502783.2026.2780123",
+   "first_seen": "2026-12-22",
+   "historical": true,
+   "last_change": "PR107:15",
+   "pmid": "43222652",
+   "revision": 1,
+   "sources": [
+    "PR107:15"
+   ],
+   "title": "common questions and misconceptions about female training and nutrition what does the scientific evidence really show",
+   "values": {
+    "abstract_en": [
+     "d618bf77bbc68af68d1eafda5a652b96"
+    ],
+    "abstract_zh": [
+     "33d7925e1f3a644511ce9b1735e759f7"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "db7f922b65afebec47884dc9a07873ce"
+    ],
+    "title_zh": [
+     "a65cb67630e2dff1763827121a906e70"
+    ],
+    "topic": [
+     "eb6b29c1899375aa55782e064994c0a5"
+    ]
+   }
+  },
+  "C-994529591974a9dc5dd7": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1136/bjsports-2026-112785",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:27",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "PR108:27"
+   ],
+   "title": "diagnostic yield of the addition of a resting echocardiogram to pre participation cardiovascular screening in young competitive athletes a secondary analysis of a systematic review",
+   "values": {
+    "abstract_en": [
+     "6a3304502ac5038042738a82e8c1305a"
+    ],
+    "abstract_zh": [
+     "aa829fd434a455d1fa91817346e2a5be"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "2ea86c4150fe01fa3c30cf30f9124496"
+    ],
+    "title_zh": [
+     "1b521dee5c57ee8e8e09596ef296ef24"
+    ],
+    "topic": [
+     "8fc332be8e373d1ac973adfcbb00f275"
+    ]
+   }
+  },
+  "C-9aba096f2bf29ec45165": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1136/bjsports-2026-112645",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:25",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "PR108:25"
+   ],
+   "title": "clinical significance of isolated inferior t wave inversion in elite football players",
+   "values": {
+    "abstract_en": [
+     "5cce01539446828f6e5894bd48aacecb"
+    ],
+    "abstract_zh": [
+     "c25c2b38f9f6c41fd84cd91bb0501fb4"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "2ea86c4150fe01fa3c30cf30f9124496"
+    ],
+    "title_zh": [
+     "2d0870193ee465589b90cb28aa332c60"
+    ],
+    "topic": [
+     "8fc332be8e373d1ac973adfcbb00f275"
+    ]
+   }
+  },
+  "C-9add8564f4f8d735f8f3": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/jcm15239279",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:24",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:24"
+   ],
+   "title": "aquatic sport considerations in sports cardiology",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "e934454b180c9997feb1187860aa610d"
+    ],
+    "title_zh": [
+     "b2e0d129bbd8ed747604eef16726eeca"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-9ae41bd9173a27a4679a": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/physiologia6040068",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:18",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:18"
+   ],
+   "title": "from myokines to the muscle signaling phenotype molecular networks of local and systemic communication",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "542da5a89a8b21974eee13dd05b61d59"
+    ],
+    "title_zh": [
+     "91de4406e2eb741024df371f51cc89a4"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-9d7994f5de03e0071825": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s13102-026-02286-4",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:14",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:14"
+   ],
+   "title": "agreement and systematic bias between the inbody 770 and visbody s30 for body composition assessment in competitive athletes a method comparison study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "f448ca63789bb64abb69c6eadf74bc6e"
+    ],
+    "title_zh": [
+     "1ade654d21d333cf603b5dac02fb3394"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-9e0b6ecf5d647dbce2f7": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s12891-026-10354-6",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:28",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:28"
+   ],
+   "title": "isometric muscle strength and inter limb differences in relation to countermovement jump performance during the return to sport phase after acl reconstruction a cross sectional study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "1ab2784e8ac8ba949c905d9de427e835"
+    ],
+    "title_zh": [
+     "9608259505aea52e0887e8e024448eed"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-9e97f2bb2197a3ccb1c1": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s12891-026-10803-2",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:55",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:55"
+   ],
+   "title": "motor control exercises versus general strength training for non specific chronic low back pain a systematic review and meta analysis of lumbopelvic neuromuscular properties",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "1ab2784e8ac8ba949c905d9de427e835"
+    ],
+    "title_zh": [
+     "4ad7f756888e8f6fd1e15f8dfb09884d"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-9f8908c33748619f9d3e": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1007/s11883-026-01484-2",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:22",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:22"
+   ],
+   "title": "artificial intelligence exercise and cardiovascular disease a structured narrative review",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "4b94c557cc668eac5db52e92621495bb"
+    ],
+    "title_zh": [
+     "982743e24b96af3ac32d5f26a664fc0b"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-a009bad03eb5ac4325b2": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fphys.2026.2015441",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:3",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:3"
+   ],
+   "title": "effects of aquatic plyometric training on physical performance a three level meta analysis of randomized controlled trials",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "6bae3d63cb5adb47cc33799ccb68ad4c"
+    ],
+    "title_zh": [
+     "500a7c73b34801869ff1f92bb0ff4756"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-a34f4ddd5680e9a4639e": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1519/jsc.0000000000005761",
+   "first_seen": "2026-12-22",
+   "historical": true,
+   "last_change": "PR107:20",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "PR107:20"
+   ],
+   "title": "workload monitoring in law enforcement officers associations with performance and injury risk",
+   "values": {
+    "abstract_en": [
+     "06e0d93599d11372710afe840196d98e"
+    ],
+    "abstract_zh": [
+     "6e4d32dcf72a5846492b25e7fdca6ac8"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a283628527603c469d7c8a2eb2186b9a"
+    ],
+    "title_zh": [
+     "0d54054e2db3308dd76f06f17b43a26c"
+    ],
+    "topic": [
+     "bd07cc3774a07cd485588d7b8cd5f68a"
+    ]
+   }
+  },
+  "C-a44ea32fa2d58c83ceeb": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.amjcard.2026.11.033",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28.json:6",
+   "pmid": "43067368",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28.json:6"
+   ],
+   "title": "combining structure and performance the lvedv vo2peak ratio across sport categories in olympic athletes",
+   "values": {
+    "abstract_en": [
+     "af54054d34a750465bd82ed65eb086ca"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a96e2a78aa3454a91556e1d49712f32f"
+    ],
+    "title_zh": [
+     "f3dc68783116729d428befdd14567610"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-a74b3160f31dfa2ccbe9": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/jfmk11040496",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:10",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:10"
+   ],
+   "title": "high intensity functional training and health related outcomes in women a systematic review",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "f5750e0375ccfa4315152ac57048c606"
+    ],
+    "title_zh": [
+     "06606b332403c28e5c22ebec54f977aa"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-a772aaea981e2406ca05": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1113/jp292383",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:15",
+   "pmid": "43218928",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR106:15",
+    "PR107:5",
+    "PR108:5",
+    "PR109:5",
+    "PR110:5"
+   ],
+   "title": "the hypoxic response menopause status in women living in nepal",
+   "values": {
+    "journal_en": [
+     "4b796a6932d81c9c14cce2b350fad259"
+    ],
+    "title_zh": [
+     "518a31df0f9874e515e371d77030f153"
+    ],
+    "topic": [
+     "4abfa123df9ae460d3d70c62c44ef6f0"
+    ]
+   }
+  },
+  "C-a7aeae282d8da9212f5c": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/medicina62122334",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:23",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:23"
+   ],
+   "title": "longitudinal changes in acute heart rate variability responses to sequential relaxation techniques during a six month hatha yoga intervention",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "84b15cae1380ec293fa80ad32c2714ab"
+    ],
+    "title_zh": [
+     "466659f9529412e242bb1e734d89d9c3"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-a7b5839213502ebd87ca": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s12889-026-30640-1",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:66",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:66"
+   ],
+   "title": "dysmenorrhea and its associated factors unmet care needs and health related quality of life among high school adolescents in southwest ethiopia",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "030c71dec448c918203f8d94bd19ec96"
+    ],
+    "title_zh": [
+     "03b5053766026bcdaa8ee8ef91e83794"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-a91d49cbb67495f12aa0": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.7717/peerj.22056",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:13",
+   "pmid": "43217482",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR106:13"
+   ],
+   "title": "the effects of photobiomodulation on post exercise muscle fatigue in physically active individuals a systematic review and meta analysis of randomized controlled trials",
+   "values": {
+    "abstract_en": [
+     "71e5e9188fa0d13859730c0afda2b735"
+    ],
+    "abstract_zh": [
+     "f27782af98ca35b2142dc4ddeec7fbe7"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "826827f5e51a448c65e1f269583ca372"
+    ],
+    "title_zh": [
+     "a9ff7256709023d028adef2c3d3e0693"
+    ],
+    "topic": [
+     "bd07cc3774a07cd485588d7b8cd5f68a"
+    ]
+   }
+  },
+  "C-aaf133849db78caba2e6": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fphys.2026.1997479",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:82",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:82"
+   ],
+   "title": "neck specific training is associated with cervical endurance but not maximal strength in athletes and para athletes",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "6bae3d63cb5adb47cc33799ccb68ad4c"
+    ],
+    "title_zh": [
+     "85dad9d25998b8e906f630f8f0b2dbe6"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-ab027a34eda97e4409f6": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s13102-026-02260-0",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:32",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:32"
+   ],
+   "title": "prognostic accuracy of the functional movement screen for subsequent musculoskeletal injuries in tactical personnel a systematic review and meta analysis",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "f448ca63789bb64abb69c6eadf74bc6e"
+    ],
+    "title_zh": [
+     "78ffe7b487d112a685a353978a5afbf9"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-ab7ec35d55b3dd53324d": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/nu18233960",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:17",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:17"
+   ],
+   "title": "intestinal barrier related outcomes in nutritional intervention studies of exercise in the heat a scoping review of outcome coverage and cross domain consistency",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "1122699994af5df4149297ea43df4a97"
+    ],
+    "title_zh": [
+     "473a4d71b34de91b0786225ca7e1120b"
+    ],
+    "topic": [
+     "bb461b5122705dc6c015adee51a2efc7"
+    ]
+   }
+  },
+  "C-abd7a97e6509ab819666": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1055/a-3036-7164",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:11",
+   "pmid": "43217924",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR106:11"
+   ],
+   "title": "effects of lactate guided double threshold training in trained middle distance runners",
+   "values": {
+    "abstract_en": [
+     "93341c53ec3922a1e444603166612e3d"
+    ],
+    "abstract_zh": [
+     "dcc9b548d8d62adf05e953016082452f"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "322fda67f9921da1539781cd1b825851"
+    ],
+    "title_zh": [
+     "cafe7ac2da799c8da542d2b99584df35"
+    ],
+    "topic": [
+     "9d2f98f2b2d195603276335cba9e1d26"
+    ]
+   }
+  },
+  "C-ac0fa67233db86da8dd6": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.5114/jhk/220817",
+   "historical": true,
+   "last_change": "PR103:9",
+   "pmid": "43081148",
+   "revision": 1,
+   "sources": [
+    "PR103:9",
+    "contributions/workbuddy/2026-11-26.json:9"
+   ],
+   "title": "acute effects of long and typical duration static stretching or eccentric exercise on flexibility and performance in young males with hamstring tightness a randomized controlled trial",
+   "values": {
+    "abstract_en": [
+     "773e202c4f8ba4929825cf9a1c9a9e91"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a68508fc2f6ada177fd1da686e937fe1"
+    ],
+    "title_zh": [
+     "1910ebccecebb03ef2ca5c07db101a16"
+    ],
+    "topic": [
+     "146ce786b3ee29e91c0b2778ded57ed0"
+    ]
+   }
+  },
+  "C-af1cf5d90f47c15c289b": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1111/jch.70386",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28.json:7",
+   "pmid": "43070368",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28.json:7"
+   ],
+   "title": "comparative effects of isometric and dynamic resistance training on blood pressure in older adults with hypertension a systematic review and meta analysis",
+   "values": {
+    "abstract_en": [
+     "451140ab7f7dc91f6f092bdca125af35"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "6d58a0b67c57fafd12b17cb2bc8abe2e"
+    ],
+    "title_zh": [
+     "4dac6bb1990d47b3314b7994fe751b57"
+    ],
+    "topic": [
+     "997dbfd03e976de5b2ea13597f55c2f1"
+    ]
+   }
+  },
+  "C-af67c40ee02bfeaa6649": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s40798-026-01162-2",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:74",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:74"
+   ],
+   "title": "converging professional roles and scope in physiotherapy and exercise physiology a narrative review and contemporary case for dual qualification education",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "7e4ca20d7c81b58fa1e4af4a9f64dd3e"
+    ],
+    "title_zh": [
+     "1be2ca4daa9e4a2e1c3e6878d429afc1"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-afb71a89374e9015eb18": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.14814/phy2.71220",
+   "historical": true,
+   "last_change": "PR103:33",
+   "pmid": "43074452",
+   "revision": 1,
+   "sources": [
+    "PR103:33",
+    "contributions/workbuddy/2026-11-26.json:33"
+   ],
+   "title": "acute morning vitamin c supplementation does not influence macrovascular microvascular or hemodynamic function in healthy middle aged adults results from a pilot double blind placebo controlled crossover trial",
+   "values": {
+    "abstract_en": [
+     "145388954a90f955f8f1e18f3e284ad8"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "52c7ea7797619824983481c760c482f0"
+    ],
+    "title_zh": [
+     "91eeeaa79f69779e53071b0817b251ce"
+    ],
+    "topic": [
+     "eb6b29c1899375aa55782e064994c0a5"
+    ]
+   }
+  },
+  "C-b01705221af410886d40": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1123/ijsnem.2026-0128",
+   "historical": true,
+   "last_change": "PR103:40",
+   "pmid": "43067344",
+   "revision": 1,
+   "sources": [
+    "PR103:40",
+    "contributions/workbuddy/2026-11-26.json:40"
+   ],
+   "title": "effects of high intensity interval training combined with mango leaf extract supplementation on inflammatory biomarkers in overweight and obese men a randomized controlled trial",
+   "values": {
+    "abstract_en": [
+     "61687e91d300b91ff9d71d39a4aa2505"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "bb80ab3b0e90c58c8757df5e089bd574"
+    ],
+    "title_zh": [
+     "2f559cb5dbe5cb827eae87d2ba4fa98a"
+    ],
+    "topic": [
+     "9d2f98f2b2d195603276335cba9e1d26"
+    ]
+   }
+  },
+  "C-b1a76116a4f525e78233": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.physbeh.2026.115588",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:10",
+   "pmid": "43217938",
+   "revision": 1,
+   "sources": [
+    "PR106:10",
+    "PR107:4",
+    "PR108:4",
+    "PR109:4",
+    "PR110:4"
+   ],
+   "title": "can we predict exercise tolerance from perceptual responses measured during constant power output exercise",
+   "values": {
+    "abstract_en": [
+     "3d52e3a6d435c98cf969694afda6ddbb"
+    ],
+    "abstract_zh": [
+     "c471c9dc51675e00e1510d409452b905"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "ffee7bf55122add4752633fe503d0e49"
+    ],
+    "title_zh": [
+     "a3d1ad5feb8529bc98b0b013aa765060"
+    ],
+    "topic": [
+     "bd07cc3774a07cd485588d7b8cd5f68a"
+    ]
+   }
+  },
+  "C-b1d30b3866bfd8ce1a94": {
+   "baseline": 2,
+   "conflict": false,
+   "doi": "10.1016/j.ptsp.2026.102038",
+   "first_seen": "2026-12-26",
+   "historical": true,
+   "last_change": "PR110:19",
+   "pmid": "43242817",
+   "revision": 2,
+   "sources": [
+    "PR109:23",
+    "PR110:19"
+   ],
+   "title": "reliability of the isometric copenhagen adductor hold icah test and its associations with anthropometric and hip adductor force and torque measures in male youth football players",
+   "values": {
+    "abstract_en": [
+     "88781784e3145fb1ad6d06d2498411f4"
+    ],
+    "abstract_zh": [
+     "0de0f177b6dfdf71d4e62a7737ecc2d6"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "ce0b1e0cb7efcf34f2f0750719e70589"
+    ],
+    "title_zh": [
+     "4f1f1344f6f1161589ab61ece78f72b4"
+    ],
+    "topic": [
+     "9194cb80349c2e39cca8548896d1d247"
+    ]
+   }
+  },
+  "C-b329f5d87728fbacfbd0": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1155/jare/5035206",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:12",
+   "pmid": "43217336",
+   "repair": true,
+   "revision": 1,
+   "sources": [
+    "PR106:12",
+    "PR108:11",
+    "PR109:17",
+    "PR110:20"
+   ],
+   "title": "resistance training in older adults a narrative review and practical recommendations for overcoming barriers",
+   "values": {
+    "abstract_en": [
+     "a9a57b85b0d49452251a69ed2686b158"
+    ],
+    "abstract_zh": [
+     "d374956a562ad96a7f6690cabe8b9de8"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "009a7e39b7e5f45e9941ecdcc998fa6e"
+    ],
+    "title_zh": [
+     "8ca3b76b0db636dce34b81e9e5513605"
+    ],
+    "topic": [
+     "997dbfd03e976de5b2ea13597f55c2f1"
+    ]
+   }
+  },
+  "C-b58ef2cf18ea3300fc32": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fpsyg.2026.1937269",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:47",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:47"
+   ],
+   "title": "thematic and science mapping of traditional chinese exercises in mental health research a hybrid scientometric and topic modelling synthesis",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "36de9eb3eed6c7ec5d6187e5c4430da4"
+    ],
+    "title_zh": [
+     "89918ccf8d26e50bdd16cd80f0e2139b"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-b5c105161a1ad02d277f": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s13102-026-02291-7",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:8",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:8"
+   ],
+   "title": "training load and postexercise biochemical markers during small sided games with and without a floater in u 18 soccer players",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "f448ca63789bb64abb69c6eadf74bc6e"
+    ],
+    "title_zh": [
+     "cdb2cd718b9330d4ed3e2130129e3a6b"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-b7783fded9f44e03f2fe": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1055/a-3004-6795",
+   "historical": true,
+   "last_change": "PR103:4",
+   "pmid": "43085736",
+   "revision": 1,
+   "sources": [
+    "PR103:4",
+    "contributions/workbuddy/2026-11-26.json:4"
+   ],
+   "title": "the athlete s heart beyond 50 cardiac remodeling and arrhythmic features",
+   "values": {
+    "abstract_en": [
+     "7c5319d8546e32c335c204a3df288631"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "a0d14167f3126a8ca1457edefb7a87d6"
+    ],
+    "title_zh": [
+     "d565d317f647ea512ad0c02ab84ed58a"
+    ],
+    "topic": [
+     "8fc332be8e373d1ac973adfcbb00f275"
+    ]
+   }
+  },
+  "C-b994018b0ebcbcc3eb7d": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.jshs.2026.101197",
+   "historical": true,
+   "last_change": "PR103:27",
+   "pmid": "43078444",
+   "revision": 1,
+   "sources": [
+    "PR103:27",
+    "contributions/workbuddy/2026-11-26.json:27"
+   ],
+   "title": "contraction mode determines local metabolic and neuroendocrine responses to perfusion restricted exercise",
+   "values": {
+    "abstract_en": [
+     "b5337fd9ec768ac60f91aadab23d5975"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "0c997b960330a82faf3fe820295d5aee"
+    ],
+    "title_zh": [
+     "ed0040a5d9b4eaadd8816b6f7ea58a38"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-ba8f127ffde614970841": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.2196/95089",
+   "first_seen": "2026-11-27",
+   "historical": true,
+   "last_change": "PR105:6",
+   "pmid": "43097445",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR105:6"
+   ],
+   "title": "predicting rheumatoid arthritis flares using wearable device data deep learning study",
+   "values": {
+    "abstract_en": [
+     "98b4bb04200bd5e1ba20d05089946120"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "f3e934253f7af0ea806d6652484dbf0b"
+    ],
+    "title_zh": [
+     "b066a1f8244ef33c94bea900e29b9583"
+    ],
+    "topic": [
+     "fc7dc197f9d12ade444417f8097ccbe7"
+    ]
+   }
+  },
+  "C-bab15e9107cf44e37a8f": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/jcm15239322",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:33",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:33"
+   ],
+   "title": "outcomes of ozone injection added to home based exercise in lateral epicondylopathy a retrospective comparative study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "e934454b180c9997feb1187860aa610d"
+    ],
+    "title_zh": [
+     "28a90393d9f41f90383d0af2416d307d"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-bb07e2f3a76a409a0ac8": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/02640414.2026.2782293",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:16",
+   "pmid": "43229623",
+   "revision": 1,
+   "sources": [
+    "PR108:16",
+    "PR109:12",
+    "PR110:12"
+   ],
+   "title": "the influence of physical activity descriptor resolution on associations with outcomes using multivariate pattern analysis",
+   "values": {
+    "abstract_en": [
+     "1c5078f8f0f0875a8a03d37a21a0b051"
+    ],
+    "abstract_zh": [
+     "ba58008fe5b64d3e3cb3610639ffcd0e"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "274a985cdb1add488250227bbe5fba8d"
+    ],
+    "title_zh": [
+     "7f04d35f9f2695cfb669d1d6017c2b02"
+    ],
+    "topic": [
+     "9194cb80349c2e39cca8548896d1d247"
+    ]
+   }
+  },
+  "C-c0ea02fe8e7fcaa21283": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/nu18233959",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:75",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:75"
+   ],
+   "title": "sports nutrition knowledge among chinese collegiate athletes a cross sectional study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "1122699994af5df4149297ea43df4a97"
+    ],
+    "title_zh": [
+     "d738f9a2bcdd1013cb2831063d1bd785"
+    ],
+    "topic": [
+     "bb461b5122705dc6c015adee51a2efc7"
+    ]
+   }
+  },
+  "C-c119aec49df0f66df2fc": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.ptsp.2026.102035",
+   "first_seen": "2026-12-27",
+   "historical": true,
+   "last_change": "PR110:24",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "PR110:24"
+   ],
+   "title": "musculoskeletal injury did not moderate jump and strength performance responses to military training",
+   "values": {
+    "journal_en": [
+     "ce0b1e0cb7efcf34f2f0750719e70589"
+    ],
+    "title_zh": [
+     "f6e5795983af9adb598a45a37c16970e"
+    ],
+    "topic": [
+     "be2513eeada9f56a7a12467ea3dc5c21"
+    ]
+   }
+  },
+  "C-c548d30019b57c446ae4": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/app162311822",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:65",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:65"
+   ],
+   "title": "editorial recent advances in motion analysis gait analysis and associated interventions",
+   "values": {
+    "article_type": [
+     "8dfeb16918c7ee90477b94ca92374ed5"
+    ],
+    "journal_en": [
+     "ed5296672c80234aa37630207e33afd7"
+    ],
+    "title_zh": [
+     "00d9ffc2170fb72cd340f79cd602c151"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-c71e194c4c5e76683be2": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s13102-026-02290-8",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:54",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:54"
+   ],
+   "title": "association between the agt rs699 polymorphism and vo2max among elite athletes an exploratory cross sectional study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "f448ca63789bb64abb69c6eadf74bc6e"
+    ],
+    "title_zh": [
+     "fe35e7b89f463b7aaa45882928d5db30"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-c7fdba3905e4d0f9e803": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1123/ijspp.2026-0223",
+   "historical": true,
+   "last_change": "PR103:28",
+   "pmid": "43078077",
+   "revision": 1,
+   "sources": [
+    "PR103:28",
+    "contributions/workbuddy/2026-11-26.json:28"
+   ],
+   "title": "unilateral versus bilateral squat velocity based training in recreationally trained men effects of a 6 week intervention on strength jump and sprint performance",
+   "values": {
+    "abstract_en": [
+     "074b8fe8f3201cc6c7673b4080e23735"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "8d1b66463b0d69237be8555aefb6aac8"
+    ],
+    "title_zh": [
+     "c21da5594a2e06c2e7ebe3a53ee3fc5e"
+    ],
+    "topic": [
+     "be2513eeada9f56a7a12467ea3dc5c21"
+    ]
+   }
+  },
+  "C-c8c09a8647082e0cb732": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fspor.2026.1996358",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:9",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:9"
+   ],
+   "title": "menstrual cycle time point variations in performance physiological perceptual and neuromuscular outcomes in physically active females a within subject repeated measures study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "27d4d49165c62b0ce29119620100de83"
+    ],
+    "title_zh": [
+     "82a83b3b8ef5b9321e02c4741712ebf6"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-caf212f4db4d689d81cc": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/nu18233991",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:67",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:67"
+   ],
+   "title": "vitamin d status lifestyle oral hygiene habits perceived stress and sleep quality among first and sixth year dental medicine students in osijek croatia a combined cross sectional and longitudinal study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "1122699994af5df4149297ea43df4a97"
+    ],
+    "title_zh": [
+     "fcd0a7f34e263c1fce623824404ceb24"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-cb111e76808c98223dcc": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1093/jbmr/zjag181",
+   "first_seen": "2026-12-22",
+   "historical": true,
+   "last_change": "PR107:19",
+   "pmid": "43221980",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR107:19",
+    "PR108:9",
+    "PR109:8",
+    "PR110:8"
+   ],
+   "title": "machine learning unveils proteomic signatures of recurrent bone stress injuries in female athletes",
+   "values": {
+    "abstract_en": [
+     "1efde861158bdb4c02798f5ecd719825"
+    ],
+    "abstract_zh": [
+     "a7c8561a99e3fefce27fb7e1793bcf84"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "b303dcce1d906cc104ed75220a534859"
+    ],
+    "title_zh": [
+     "9fa35316310ead12510b916c670c81a8"
+    ],
+    "topic": [
+     "6c3e9ac2c37768a4cf424cf70830ffec"
+    ]
+   }
+  },
+  "C-cb6c74f7f05e0c201813": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/app162311828",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:52",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:52"
+   ],
+   "title": "toward closed loop thermal management in sport wearable sensing heat strain modeling and adaptive cooling",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "ed5296672c80234aa37630207e33afd7"
+    ],
+    "title_zh": [
+     "bfb38ea34bbdb126e74f96aae3266349"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-cb87b8cc4ad7d61dc2a3": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fphys.2026.1958509",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:81",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:81"
+   ],
+   "title": "effects of blood flow restriction combined with small sided games training on soccer specific performance and fatigue related responses a randomized controlled trial",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "6bae3d63cb5adb47cc33799ccb68ad4c"
+    ],
+    "title_zh": [
+     "4d42f39deb3b6abbbff62cff2814a2fb"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-cc523ae7457c54ceac9f": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fspor.2026.1997088",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:79",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:79"
+   ],
+   "title": "effects of different fatigue protocols on lower limb kinematics and muscle activation during single leg landing in elite badminton players",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "27d4d49165c62b0ce29119620100de83"
+    ],
+    "title_zh": [
+     "f2db7e5da7694902bd7fb4f5973bd902"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-cd083fcdf2643c1de055": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fspor.2026.1941392",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:69",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:69"
+   ],
+   "title": "effects of different plyometric training modalities on vertical jump performance in volleyball players a systematic review and network meta analysis",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "27d4d49165c62b0ce29119620100de83"
+    ],
+    "title_zh": [
+     "c3081db48f3492414f976891e7d48a24"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-cd65c2716e01e5648180": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fphys.2026.1897978",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:27",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:27"
+   ],
+   "title": "effects of blood flow restriction warm up on phase specific mechanics during the countermovement jump",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "6bae3d63cb5adb47cc33799ccb68ad4c"
+    ],
+    "title_zh": [
+     "e5049fd6102564b45a76b3ca56128a96"
+    ],
+    "topic": [
+     "3dbb45ad731f2187f9d375bdda40d007"
+    ]
+   }
+  },
+  "C-ce04e63fb8a0344a3b33": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1002/ejsc.70289",
+   "historical": true,
+   "last_change": "PR103:8",
+   "pmid": "43081801",
+   "revision": 1,
+   "sources": [
+    "PR103:8",
+    "contributions/workbuddy/2026-11-26.json:8"
+   ],
+   "title": "monitoring jump strategy and performance in youth academy footballers signal to noise ratio analysis across maturation and growth related injuries",
+   "values": {
+    "abstract_en": [
+     "1a0282fc31e4eb350e54da98037a60f7"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "f74b6bf33c38a617ec9a4b1a753b241b"
+    ],
+    "title_zh": [
+     "f221f4a5d47eff4cad5e83fb9018771d"
+    ],
+    "topic": [
+     "fc7dc197f9d12ade444417f8097ccbe7"
+    ]
+   }
+  },
+  "C-ce38eccf5011e4b11567": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fspor.2026.1977923",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:72",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:72"
+   ],
+   "title": "technical output per physical exposure and positional running in k league 1 and k league 2",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "27d4d49165c62b0ce29119620100de83"
+    ],
+    "title_zh": [
+     "a68a8ae5b13fa48f757d5ef0332fd54c"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-ce42380dea1e77055002": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.5114/jhk/209811",
+   "historical": true,
+   "last_change": "PR103:15",
+   "pmid": "43080850",
+   "revision": 1,
+   "sources": [
+    "PR103:15",
+    "contributions/workbuddy/2026-11-26.json:15"
+   ],
+   "title": "effects of house cricket acheta domesticus supplementation on muscle recovery following an exercise induced pain in recreationally active males",
+   "values": {
+    "abstract_en": [
+     "b5d98e703a78822a93651fbf5bed8d9c"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a68508fc2f6ada177fd1da686e937fe1"
+    ],
+    "title_zh": [
+     "6f3813236239c9b35b92c7cd95f19d55"
+    ],
+    "topic": [
+     "bd07cc3774a07cd485588d7b8cd5f68a"
+    ]
+   }
+  },
+  "C-ce6895983222d6e0d565": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.cryobiol.2026.105924",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28.json:1",
+   "pmid": "43097927",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28.json:1"
+   ],
+   "title": "acute effects of a single 85 c whole body cryotherapy session on isokinetic knee performance after running induced fatigue a randomized crossover study",
+   "values": {
+    "abstract_en": [
+     "2acbe06136df9977f8d6c90b6005b458"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "d58593310219ad5492710c07ab3dfa55"
+    ],
+    "title_zh": [
+     "1e1efa8969d8dbf4ba76f4d85e1e241b"
+    ],
+    "topic": [
+     "cd6bb677608c23668795756100335f28"
+    ]
+   }
+  },
+  "C-d12a1ba6f40b414767a1": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/15502783.2026.2780122",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:8",
+   "pmid": "43216098",
+   "revision": 1,
+   "sources": [
+    "PR106:8",
+    "PR107:2",
+    "PR108:2",
+    "PR109:2",
+    "PR110:2"
+   ],
+   "title": "prebiotic gos supplementation supports immunity and improves perceived sleep quality in female team sport athletes",
+   "values": {
+    "abstract_en": [
+     "f90d65c4c6ffeb0647db07e33470e4f7"
+    ],
+    "abstract_zh": [
+     "d8392cf7cd89710a99f5646e4b9352b3"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "db7f922b65afebec47884dc9a07873ce"
+    ],
+    "title_zh": [
+     "c950e35f488e460704f8e586ad91ce0c"
+    ],
+    "topic": [
+     "eb6b29c1899375aa55782e064994c0a5"
+    ]
+   }
+  },
+  "C-d14b5e81cfc1008f804a": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/02640414.2026.2782371",
+   "first_seen": "2026-12-22",
+   "historical": true,
+   "last_change": "PR107:10",
+   "pmid": "43220924",
+   "revision": 1,
+   "sources": [
+    "PR107:10"
+   ],
+   "title": "changes in running biomechanics during a 20 km run and their association with hydration status in recreational runners",
+   "values": {
+    "abstract_en": [
+     "b17199f0ef6b223fb3e9ec9bdaa18b58"
+    ],
+    "abstract_zh": [
+     "ecc514da4fa43331db54fbcd40402b97"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "274a985cdb1add488250227bbe5fba8d"
+    ],
+    "title_zh": [
+     "04d6de47bbd4b3b33b672661857cd89b"
+    ],
+    "topic": [
+     "146ce786b3ee29e91c0b2778ded57ed0"
+    ]
+   }
+  },
+  "C-d5b283960ec3ad2d9615": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.5114/jhk/214816",
+   "historical": true,
+   "last_change": "PR103:22",
+   "pmid": "43080782",
+   "revision": 1,
+   "sources": [
+    "PR103:22",
+    "contributions/workbuddy/2026-11-26.json:22"
+   ],
+   "title": "specific power training vs conventional resistance training in the context of vertical jump performance in young handball players",
+   "values": {
+    "abstract_en": [
+     "37ea058693af2b18c6acb002e527e830"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a68508fc2f6ada177fd1da686e937fe1"
+    ],
+    "title_zh": [
+     "13e9bb933e2be25de30b06e4840b9e2b"
+    ],
+    "topic": [
+     "be2513eeada9f56a7a12467ea3dc5c21"
+    ]
+   }
+  },
+  "C-d5f32f4bb0da517ea4e3": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1519/jsc.0000000000005756",
+   "first_seen": "2026-12-22",
+   "historical": true,
+   "last_change": "PR107:13",
+   "pmid": "43222666",
+   "revision": 1,
+   "sources": [
+    "PR107:13"
+   ],
+   "title": "five weeks of progressive resistance training increases jump height and velocity but does not elicit post activation performance enhancement in recreationally trained females",
+   "values": {
+    "abstract_en": [
+     "be6ac275b6c7b3df3bdf9a38103aff8b"
+    ],
+    "abstract_zh": [
+     "51f8013ec8b16bc93a955a7f76fbe5e1"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a283628527603c469d7c8a2eb2186b9a"
+    ],
+    "title_zh": [
+     "4c50d7b03424acfff1e8f91ead40dd00"
+    ],
+    "topic": [
+     "be2513eeada9f56a7a12467ea3dc5c21"
+    ]
+   }
+  },
+  "C-d89f9f0ae40ae6d0f994": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1055/a-3015-4756",
+   "historical": true,
+   "last_change": "PR103:3",
+   "pmid": "43085745",
+   "revision": 1,
+   "sources": [
+    "PR103:3",
+    "contributions/workbuddy/2026-11-26.json:3"
+   ],
+   "title": "wingate power responses to accumulated exercise in trained cyclists",
+   "values": {
+    "abstract_en": [
+     "a7c24c18d6bf3ce41408dd662b6433d0"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a0d14167f3126a8ca1457edefb7a87d6"
+    ],
+    "title_zh": [
+     "434e90923c61336b2124ffaf8b940a32"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-da409cefc7637c788318": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1177/19417381261512559",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:18",
+   "pmid": "43230500",
+   "revision": 1,
+   "sources": [
+    "PR108:18",
+    "PR109:14",
+    "PR110:14"
+   ],
+   "title": "sleep health is associated with injury incidence and illness related days lost in swiss elite athletes",
+   "values": {
+    "abstract_en": [
+     "de9dba5f0d178abbbf4f277c2f6fd83d"
+    ],
+    "abstract_zh": [
+     "0f4f12f97ea9c373d5b9bb19edf2cfe2"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "b880a52fc309240d4f7a7b594bddc511"
+    ],
+    "title_zh": [
+     "e7f5b93f5770a09aa1c81d2c011384b3"
+    ],
+    "topic": [
+     "bd07cc3774a07cd485588d7b8cd5f68a"
+    ]
+   }
+  },
+  "C-da54dee62c7ab3aad91c": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/02640414.2026.2768686",
+   "historical": true,
+   "last_change": "PR104:3",
+   "pmid": "43096721",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR104:3"
+   ],
+   "title": "variations in world record marathon meteorological conditions",
+   "values": {
+    "abstract_en": [
+     "85e654aa1404f551839224d8d535e01d"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "2c60ffde1d86370851b9c4a4b6d70e0f"
+    ],
+    "title_zh": [
+     "7d0847ec560d384f4e15260d636224d1"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-dbadebe33986e573533b": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1002/jcsm.70445",
+   "historical": true,
+   "last_change": "PR104:4",
+   "pmid": "43095819",
+   "revision": 1,
+   "sources": [
+    "PR104:4"
+   ],
+   "title": "resistance training to failure improves strength and performance in frail older adults regardless of intensity",
+   "values": {
+    "abstract_en": [
+     "747028b0fe96efee29f1628d1b12d8e5"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "d87f1efe96034b5852af8b08e856034a"
+    ],
+    "title_zh": [
+     "519f8ac65266d7e67944ffda5b9744cd"
+    ],
+    "topic": [
+     "be2513eeada9f56a7a12467ea3dc5c21"
+    ]
+   }
+  },
+  "C-ddd7f0e6aba4c9968d82": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/15502783.2026.2772161",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:9",
+   "pmid": "43215973",
+   "revision": 1,
+   "sources": [
+    "PR106:9",
+    "PR107:3",
+    "PR108:3",
+    "PR109:3",
+    "PR110:3"
+   ],
+   "title": "dietary supplements in female soccer players a scoping review of intervention and usage studies",
+   "values": {
+    "abstract_en": [
+     "8c92c13d5af8fbcc422595fe44984aa4"
+    ],
+    "abstract_zh": [
+     "3804b210e083d80c21af3cbc70f3b4b1"
+    ],
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "db7f922b65afebec47884dc9a07873ce"
+    ],
+    "title_zh": [
+     "d15746f4abceb333258a1aaf7d4d88ff"
+    ],
+    "topic": [
+     "eb6b29c1899375aa55782e064994c0a5"
+    ]
+   }
+  },
+  "C-de1d7ed0d5435748f9e8": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1177/19417381261506182",
+   "historical": true,
+   "last_change": "PR103:37",
+   "pmid": "43069560",
+   "revision": 1,
+   "sources": [
+    "PR103:37",
+    "contributions/workbuddy/2026-11-26.json:37"
+   ],
+   "title": "normative thresholds for upper extremity functional testing in adolescent athletes outcome measures of strength",
+   "values": {
+    "abstract_en": [
+     "952957ddba69eccd0d8a7e46043fde0c"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "5ab93befae07f6014230e6bbbd20e1e2"
+    ],
+    "title_zh": [
+     "1c63ec072cdbfea7b632acc1504af3d2"
+    ],
+    "topic": [
+     "c111a70a5cf20b0eecf3d20e568bdbfc"
+    ]
+   }
+  },
+  "C-dec68e907544837ff893": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s40798-026-01169-9",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:53",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:53"
+   ],
+   "title": "health and exercise at moderate altitude current evidence and knowledge gaps",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "7e4ca20d7c81b58fa1e4af4a9f64dd3e"
+    ],
+    "title_zh": [
+     "da44c46767836d498a5aa42af41af71b"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-dfd713f4993f77e65c9e": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1249/mss.0000000000004234",
+   "first_seen": "2026-12-21",
+   "historical": true,
+   "last_change": "PR106:5",
+   "pmid": "43217807",
+   "review": true,
+   "revision": 1,
+   "sources": [
+    "PR106:5"
+   ],
+   "title": "validity of body composition techniques in muscular resistance trained adults",
+   "values": {
+    "abstract_en": [
+     "408e9ffa9dd8c22befdada243e9f06b4"
+    ],
+    "abstract_zh": [
+     "6dabbdb1e1024ab07c3edff9cab4e8e2"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "c06d7b7aea8ff12a0c46c39001197572"
+    ],
+    "title_zh": [
+     "0658a330d5af6e20f4635654607f3879"
+    ],
+    "topic": [
+     "9194cb80349c2e39cca8548896d1d247"
+    ]
+   }
+  },
+  "C-e1ae11ccf0c63b2eda93": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s13102-026-02279-3",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:70",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:70"
+   ],
+   "title": "the effect of different footwork patterns on lower limb load in racket sports a systematic review and meta analysis",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "f448ca63789bb64abb69c6eadf74bc6e"
+    ],
+    "title_zh": [
+     "c52dfba7bbf0a2cdf8d0547b609c7a70"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-e2bfb1ab0a79e8ed12e4": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s40359-026-05863-x",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:64",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:64"
+   ],
+   "title": "separation from children number of children and depression in middle aged and older adults the regulatory role of physical activity",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "9301a5ae7e62d581ff29d8ff3304b447"
+    ],
+    "title_zh": [
+     "11a90e1bffbe10b11dbb5e8ae6d166e5"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-e3f3095206da5fa34cec": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.23736/s0022-4707.26.17633-6",
+   "historical": true,
+   "last_change": "PR103:23",
+   "pmid": "43080182",
+   "revision": 1,
+   "sources": [
+    "PR103:23",
+    "contributions/workbuddy/2026-11-26.json:23"
+   ],
+   "title": "factors influencing sleep architecture following matches in elite male soccer players a longitudinal squad case study",
+   "values": {
+    "abstract_en": [
+     "1c2843b3b5027ad6db918d9f714e2e5b"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "d4be701be226468d948cf8ff4ceb0797"
+    ],
+    "title_zh": [
+     "1fbb68e197f6acd025f9d0fbbf440373"
+    ],
+    "topic": [
+     "fdbcfaff7bc8d64d6a0246c0cdc56c5c"
+    ]
+   }
+  },
+  "C-e488ed245618cae043c1": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1007/s44357-026-00030-6",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:20",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:20"
+   ],
+   "title": "cardiorespiratory fitness is lower in type 2 diabetes independent of age and body mass index a systematic review and meta analysis",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "2d1f1827fcd537bb2e94595775cc504f"
+    ],
+    "title_zh": [
+     "52be08c42caa5e4fcdb9215eeab69182"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-e65a6ef392921c09a460": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3390/medicina62122340",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:71",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:71"
+   ],
+   "title": "longitudinal changes in functional exercise capacity and cardiopulmonary responses following phenotype specific home based exercise in older adults an exploratory secondary analysis of a randomized trial",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "84b15cae1380ec293fa80ad32c2714ab"
+    ],
+    "title_zh": [
+     "6cfe550d47b34527b461126b29a229b2"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-e685cd1f14d7c3e5d8f7": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fpubh.2026.1982827",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:38",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:38"
+   ],
+   "title": "relationships between time reallocations within 24 h movement behaviors and health promoting lifestyle in older adults a compositional isotemporal substitution study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "6c6f8be16ef2f189c03b26f9f9addf37"
+    ],
+    "title_zh": [
+     "ae31f173c8c53e030e7356e771a3c833"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-e7c817673c8ef1ca79a1": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s13034-026-01194-2",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:41",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:41"
+   ],
+   "title": "longitudinal associations among screen time physical fitness and executive function in adolescents a three wave random intercept cross lagged panel study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "8c1ebc541d3c17fef897b42d9784ec2e"
+    ],
+    "title_zh": [
+     "7e67eca1ba91f354ec63e0cc96b0a1f8"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  },
+  "C-e8f80a476cfdecb91854": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fphys.2026.2005916",
+   "first_seen": "2026-12-26",
+   "historical": true,
+   "last_change": "PR109:22",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "PR109:22",
+    "PR110:18"
+   ],
+   "title": "the effect of resistance vibration exercise with and without artificial gravity on sleep and sleep related breathing during 60 days of hypoxic bed rest brave study",
+   "values": {
+    "abstract_en": [
+     "60f90e7bf668e801f5bdf160972a9794"
+    ],
+    "abstract_zh": [
+     "59cb8ad127f7a6cd67e12a299fad3ef9"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "27345712eed352673fea1cb1a40c1472"
+    ],
+    "title_zh": [
+     "226b480958b8d3aeefb4855b442415e0"
+    ],
+    "topic": [
+     "4abfa123df9ae460d3d70c62c44ef6f0"
+    ]
+   }
+  },
+  "C-ebc5e101d9890588aa64": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1519/jsc.0000000000005759",
+   "historical": true,
+   "last_change": "PR103:5",
+   "pmid": "43084089",
+   "revision": 1,
+   "sources": [
+    "PR103:5",
+    "contributions/workbuddy/2026-11-26.json:5"
+   ],
+   "title": "ischemic preconditioning effects in competitive swim athletes a randomized control trial",
+   "values": {
+    "abstract_en": [
+     "a0e0b3a270f64a80740d1945205ed69b"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "8a62e497e826b87728eb616f2645c490"
+    ],
+    "title_zh": [
+     "914f144ebcc4f57ef8d928238346c8c9"
+    ],
+    "topic": [
+     "9d2f98f2b2d195603276335cba9e1d26"
+    ]
+   }
+  },
+  "C-ebc9056a95aad6eb55be": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.37190/abb/221220",
+   "first_seen": "2026-11-27",
+   "historical": true,
+   "last_change": "PR105:2",
+   "pmid": "43096674",
+   "revision": 1,
+   "sources": [
+    "PR105:2"
+   ],
+   "title": "analysis of selected physiological kinematic strength and anthropometric indices influencing 200 m front crawl performance of young female swimmers",
+   "values": {
+    "abstract_en": [
+     "9e3077add1f6e921cec597b9aebd4659"
+    ],
+    "abstract_zh": [
+     "42cf5a8cc50eacccbf7aba0b7dfb36ad"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "11ba5c8be772962334bd66dda8e65efb"
+    ],
+    "title_zh": [
+     "0e4d6205293713a755ea599900497868"
+    ],
+    "topic": [
+     "c111a70a5cf20b0eecf3d20e568bdbfc"
+    ]
+   }
+  },
+  "C-ec009bfbee256255951f": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1016/j.jesf.2026.200564",
+   "first_seen": "2026-12-27",
+   "historical": true,
+   "last_change": "PR110:23",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "PR110:23"
+   ],
+   "title": "effects of bench stepping exercise on physical fitness in apparently healthy adults a systematic review and meta analysis",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "b18d845bba3ab3b54b7e094e466a2d13"
+    ],
+    "title_zh": [
+     "29fb00c5f51111150f7b717dc4140ade"
+    ],
+    "topic": [
+     "9d2f98f2b2d195603276335cba9e1d26"
+    ]
+   }
+  },
+  "C-f178fa120bcfb5a9ae70": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fpubh.2026.1964199",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:37",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:37"
+   ],
+   "title": "optimal exercise types and doses for improving balance function among older adults living in residential care a systematic review and dose response network meta analysis",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "6c6f8be16ef2f189c03b26f9f9addf37"
+    ],
+    "title_zh": [
+     "2a5f97c406f07985db6c65c995cd0358"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-f1e67b9d157e88bef54b": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s12890-026-05054-9",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:21",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:21"
+   ],
+   "title": "right ventricular mechanics at rest and during exercise are associated with exercise intolerance in patients with post pulmonary embolism syndrome a prospective study",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "1b862d50a2278069c71237480cbd72e2"
+    ],
+    "title_zh": [
+     "7d147f5fb0266f950c73acb4f2ae7af7"
+    ],
+    "topic": [
+     "ac8b34b965636eed0d2b26b2298324fe"
+    ]
+   }
+  },
+  "C-f260d326951c835d2530": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1371/journal.pone.0359199",
+   "first_seen": "2026-12-22",
+   "historical": true,
+   "last_change": "PR107:17",
+   "pmid": "43222375",
+   "revision": 1,
+   "sources": [
+    "PR107:17"
+   ],
+   "title": "spinning based high intensity interval training enhances cardiopulmonary fitness and respiratory function assessed by cpet and spirometry in sedentary young men",
+   "values": {
+    "abstract_en": [
+     "9686c3486df59cb217f4c20f36594cc5"
+    ],
+    "abstract_zh": [
+     "5800445a2d54811042a47c88a4f964d1"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "b6db818e56acfe872d118fbf0e070af9"
+    ],
+    "title_zh": [
+     "8b75008eaf59e5481f5e61d055b139e7"
+    ],
+    "topic": [
+     "8fc332be8e373d1ac973adfcbb00f275"
+    ]
+   }
+  },
+  "C-f357ec73fdaea620dfbb": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1519/jsc.0000000000005754",
+   "historical": true,
+   "last_change": "PR103:7",
+   "pmid": "43083641",
+   "revision": 1,
+   "sources": [
+    "PR103:7",
+    "contributions/workbuddy/2026-11-26.json:7"
+   ],
+   "title": "reliability and minimal detectable change of training efficiency index during preseason and in season training in professional rugby league athletes",
+   "values": {
+    "abstract_en": [
+     "8665afe9f89413d9410f327218274088"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "8a62e497e826b87728eb616f2645c490"
+    ],
+    "title_zh": [
+     "0598a11a69c7e0505d2ecfa558a2db33"
+    ],
+    "topic": [
+     "fdbcfaff7bc8d64d6a0246c0cdc56c5c"
+    ]
+   }
+  },
+  "C-f484a8e72d2f1351261c": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1136/bjsports-2026-111898",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:24",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "PR108:24"
+   ],
+   "title": "patient characteristics and short term results from the outcomes registry for cardiac conditions in athletes orcca",
+   "values": {
+    "abstract_en": [
+     "599f6092083196ab469b9132ca23805e"
+    ],
+    "abstract_zh": [
+     "3ef0cd5d4eb2a22383140276182bc734"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "2ea86c4150fe01fa3c30cf30f9124496"
+    ],
+    "title_zh": [
+     "b0f8378a60eb2f0ed2b023e5a2cad86b"
+    ],
+    "topic": [
+     "8fc332be8e373d1ac973adfcbb00f275"
+    ]
+   }
+  },
+  "C-f4deb3e3609dfbb36bda": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.2196/95789",
+   "first_seen": "2026-11-27",
+   "historical": true,
+   "last_change": "PR105:5",
+   "pmid": "43096924",
+   "revision": 1,
+   "sources": [
+    "PR105:5"
+   ],
+   "title": "a structured exercise intervention for individuals with psychotic disorders treated with long acting injectable antipsychotics protocol for a nonrandomized controlled study",
+   "values": {
+    "abstract_en": [
+     "c40cb748eafcf4d30750797d043e8e99"
+    ],
+    "abstract_zh": [
+     "965ef7879b1bac4cb860bc788cb1b616"
+    ],
+    "article_type": [
+     "af90ae487b00839ab4732b951b029a45"
+    ],
+    "journal_en": [
+     "7a467446981fb9df531e798d9a6bf164"
+    ],
+    "title_zh": [
+     "8bc06fff51e50a67bcd98b65208c7cd2"
+    ],
+    "topic": [
+     "997dbfd03e976de5b2ea13597f55c2f1"
+    ]
+   }
+  },
+  "C-f587512089e48364fd42": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.3389/fphys.2026.1944622",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:15",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:15"
+   ],
+   "title": "exercise training and the human lipidome in type 2 diabetes mellitus a scoping review",
+   "values": {
+    "article_type": [
+     "03ddcbb0e706809515fb650fdf7c33d9"
+    ],
+    "journal_en": [
+     "6bae3d63cb5adb47cc33799ccb68ad4c"
+    ],
+    "title_zh": [
+     "52daafce920cba3c8ff250a3c0dbcb5f"
+    ],
+    "topic": [
+     "bb461b5122705dc6c015adee51a2efc7"
+    ]
+   }
+  },
+  "C-f63845bc1cefe22df24b": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.5114/jhk/216051",
+   "historical": true,
+   "last_change": "PR103:10",
+   "pmid": "43081129",
+   "revision": 1,
+   "sources": [
+    "PR103:10",
+    "contributions/workbuddy/2026-11-26.json:10"
+   ],
+   "title": "decoding victory in professional soccer how tactical technical and running performance shape match success in spanish laliga",
+   "values": {
+    "abstract_en": [
+     "9c9ecb991e66b2d03751cd0577d7e95f"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a68508fc2f6ada177fd1da686e937fe1"
+    ],
+    "title_zh": [
+     "481a321cc833cb9ef70404a435c7ce97"
+    ],
+    "topic": [
+     "fdbcfaff7bc8d64d6a0246c0cdc56c5c"
+    ]
+   }
+  },
+  "C-fab2eb09671f82e2210b": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.5114/jhk/208353",
+   "historical": true,
+   "last_change": "PR103:21",
+   "pmid": "43080787",
+   "revision": 1,
+   "sources": [
+    "PR103:21",
+    "contributions/workbuddy/2026-11-26.json:21"
+   ],
+   "title": "kinematic adaptations of low handicap golfers under flat uphill and downhill swing conditions",
+   "values": {
+    "abstract_en": [
+     "0a67ab6cd286ffc6ce2979502fcfa2b0"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a68508fc2f6ada177fd1da686e937fe1"
+    ],
+    "title_zh": [
+     "5dec83168c89e53195c23466319c30b3"
+    ],
+    "topic": [
+     "146ce786b3ee29e91c0b2778ded57ed0"
+    ]
+   }
+  },
+  "C-fb460ba423e28edcfd38": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.5114/jhk/209805",
+   "historical": true,
+   "last_change": "PR103:13",
+   "pmid": "43081113",
+   "revision": 1,
+   "sources": [
+    "PR103:13",
+    "contributions/workbuddy/2026-11-26.json:13"
+   ],
+   "title": "maximizing performance in limited time effects of 30 min superset and repeated sprint training on youth basketball players",
+   "values": {
+    "abstract_en": [
+     "6c179a5f583872df3743b5663fa636ec"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "a68508fc2f6ada177fd1da686e937fe1"
+    ],
+    "title_zh": [
+     "6a0c282eeaabbaa585beab51e093d859"
+    ],
+    "topic": [
+     "fdbcfaff7bc8d64d6a0246c0cdc56c5c"
+    ]
+   }
+  },
+  "C-fbe2fd19010f499d4318": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1152/japplphysiol.90221.2026",
+   "first_seen": "2026-12-22",
+   "historical": true,
+   "last_change": "PR107:12",
+   "pmid": "43222656",
+   "revision": 1,
+   "sources": [
+    "PR107:12"
+   ],
+   "title": "acute changes in circulating estrogens do not alter thermoregulatory responses to passive heating in middle aged pre or postmenopausal women",
+   "values": {
+    "abstract_en": [
+     "8048e8d44865049fb0947320cab088fe"
+    ],
+    "abstract_zh": [
+     "343cb236773ed10c83441d08d6987134"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "cf2efd06b840751d7a44092c083e9b7e"
+    ],
+    "title_zh": [
+     "cf1e8604a022d54de790b09347b3d814"
+    ],
+    "topic": [
+     "4abfa123df9ae460d3d70c62c44ef6f0"
+    ]
+   }
+  },
+  "C-fdc9ceb20fba4efd30fd": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1080/02640414.2026.2782389",
+   "first_seen": "2026-12-23",
+   "historical": true,
+   "last_change": "PR108:15",
+   "pmid": "43229399",
+   "revision": 1,
+   "sources": [
+    "PR108:15",
+    "PR109:11",
+    "PR110:11"
+   ],
+   "title": "phase specific differences in interlimb force asymmetries during the countermovement jump in american style football players",
+   "values": {
+    "abstract_en": [
+     "0d581d6344a40439c8602b0772e15d08"
+    ],
+    "abstract_zh": [
+     "2845b79c42f891483a112e5c5b446fd2"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "274a985cdb1add488250227bbe5fba8d"
+    ],
+    "title_zh": [
+     "b1f786038cfd0609658cda83e6bff9f8"
+    ],
+    "topic": [
+     "be2513eeada9f56a7a12467ea3dc5c21"
+    ]
+   }
+  },
+  "C-fdcd89375242b9632ad0": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1113/ep093682",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28.json:3",
+   "pmid": "43077359",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28.json:3"
+   ],
+   "title": "combined resistance and aerobic exercise in chronic kidney disease an exploratory study of physical activity as a moderator of adaptations",
+   "values": {
+    "abstract_en": [
+     "592bfc93314a5f25a62e18b12b1a5b74"
+    ],
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "56111e90faaa93e00d211fc4f3867006"
+    ],
+    "title_zh": [
+     "2d842c0b794afd98b8557d308fb6101e"
+    ],
+    "topic": [
+     "997dbfd03e976de5b2ea13597f55c2f1"
+    ]
+   }
+  },
+  "C-fee23a22b0f65464c0b3": {
+   "baseline": 1,
+   "conflict": false,
+   "doi": "10.1186/s40359-026-05994-1",
+   "first_seen": "2026-11-28",
+   "historical": true,
+   "last_change": "contributions/codex-2026-11-28-total.json:44",
+   "pmid": "",
+   "revision": 1,
+   "sources": [
+    "contributions/codex-2026-11-28-total.json:44"
+   ],
+   "title": "fitness app use and exercise adherence among college students the longitudinal mediating role of basic psychological need satisfaction",
+   "values": {
+    "article_type": [
+     "ec461e635b30d50e2ca89955420f6dc8"
+    ],
+    "journal_en": [
+     "9301a5ae7e62d581ff29d8ff3304b447"
+    ],
+    "title_zh": [
+     "09c8ce63d8c5c38f1d60b5bf24bb4fe5"
+    ],
+    "topic": [
+     "6bf6bf38d75b691dda1a2eb6b2efb138"
+    ]
+   }
+  }
+ },
+ "snapshot": {
+  "102": {
+   "files": [
+    "docs/daily-cooperation-brief.md"
+   ],
+   "sha": "75c288b5605b7b67fba15027932b4d2de7076c68"
+  },
+  "103": {
+   "events": {
+    "first": 44
+   },
+   "files": [
+    "contributions/workbuddy/2026-11-26.json",
+    "contributions/workbuddy/2026-11-26.md"
+   ],
+   "rows": 44,
+   "sha": "abcc55d776e09d366477c37c52f58f12ab6a609d"
+  },
+  "104": {
+   "events": {
+    "first": 4
+   },
+   "files": [
+    "contributions/workbuddy/pending/2026-11-27-0700-workbuddy.json",
+    "contributions/workbuddy/pending/2026-11-27-0700-workbuddy.md"
+   ],
+   "rows": 4,
+   "sha": "765eae9ccd2c262f4515421407c0ec4f9e059581"
+  },
+  "105": {
+   "events": {
+    "first": 6
+   },
+   "files": [
+    "contributions/claude/2026-11-27.json",
+    "contributions/claude/2026-11-27.md"
+   ],
+   "rows": 6,
+   "sha": "fea73c809682e311242272599115e9b9a2fee891"
+  },
+  "106": {
+   "events": {
+    "first": 19
+   },
+   "files": [
+    "contributions/epw-lit/2026-12-21.json",
+    "contributions/epw-lit/2026-12-21.md"
+   ],
+   "rows": 19,
+   "sha": "1419683014295e5c083aaa46feebb3e06b527e90"
+  },
+  "107": {
+   "events": {
+    "first": 12,
+    "repeat": 9
+   },
+   "files": [
+    "contributions/epw-lit/2026-12-22.json",
+    "contributions/epw-lit/2026-12-22.md"
+   ],
+   "rows": 21,
+   "sha": "5d68e57391892e536d8bb7cc62396d89c49487d9"
+  },
+  "108": {
+   "events": {
+    "first": 17,
+    "repeat": 12
+   },
+   "files": [
+    "contributions/epw-lit/2026-12-23.json",
+    "contributions/epw-lit/2026-12-23.md"
+   ],
+   "rows": 29,
+   "sha": "5ba6a2e886aaf179b715390974b0f8adb9742a6c"
+  },
+  "109": {
+   "events": {
+    "first": 5,
+    "repeat": 18
+   },
+   "files": [
+    "contributions/epw-lit/2026-12-26.json",
+    "contributions/epw-lit/2026-12-26.md"
+   ],
+   "rows": 23,
+   "sha": "2c09b30eb23e3a7143b9153cb19e3f450e038f96"
+  },
+  "110": {
+   "events": {
+    "changed": 1,
+    "first": 6,
+    "repeat": 20
+   },
+   "files": [
+    "contributions/epw-lit/2026-12-27.json",
+    "contributions/epw-lit/2026-12-27.md"
+   ],
+   "rows": 27,
+   "sha": "0b6c5230cf19ff6f2d5e1b7493fa97b0a1b72364"
+  }
+ }
+}
