@@ -18,6 +18,8 @@ def encode(data):
 
 def decode(log):
     tokens = re.findall(r"EPW_STATE_V1 ([A-Za-z0-9+/=]+)", log)
+    if not tokens:
+        raise ValueError("no state line")
     raw = zlib.decompressobj().decompress(base64.b64decode(tokens[-1], validate=True), 2_000_000)
     data = json.loads(raw)
     date.fromisoformat(data["day"])
@@ -39,8 +41,8 @@ def restore():
     branch = os.environ["GITHUB_REF_NAME"]
     result = {}
     try:
-        runs = json.loads(api("workflows/literature-recovery.yml/runs?per_page=30"))["workflow_runs"]
-        prior = [r for r in runs if r["head_branch"] == branch and
+        runs = json.loads(api("runs?per_page=60"))["workflow_runs"]
+        prior = [r for r in runs if r["head_branch"] == branch and r["path"] == ".github/workflows/literature-recovery.yml" and
                  r["event"] in {"schedule","workflow_dispatch","workflow_run","push"} and
                  str(r["id"]) != os.environ["GITHUB_RUN_ID"] and r["status"] == "completed"]
         for r in prior[:4]:
@@ -50,12 +52,13 @@ def restore():
                 result = decode(api(f'jobs/{int(job["id"])}/logs'))
                 print("Previous checkpoint", r["id"])
                 break
-            except Exception:
+            except Exception as error:
+                print("Checkpoint unavailable", int(r["id"]), type(error).__name__)
                 continue
         if prior and not result:
             raise ValueError("no usable state")
-    except Exception:
-        print("::warning::No prior checkpoint accessible. Replaying the full rolling window.")
+    except Exception as error:
+        print("::warning::No prior checkpoint accessible. Replaying the full rolling window.", type(error).__name__)
     target.write_text(json.dumps(result), encoding="utf-8")
 
 
