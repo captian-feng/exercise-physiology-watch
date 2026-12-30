@@ -1,0 +1,85 @@
+name: Literature recovery and alerts
+on:
+  workflow_run:
+    workflows: ["Daily journal watch"]
+    branches: [main]
+    types: [completed]
+  schedule:
+    - cron: "15 14 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, maintenance/literature-recovery-v2]
+    paths:
+      - ".github/workflows/literature-recovery.yml"
+      - "scripts/literature_recovery.py"
+      - "scripts/recovery_sources.py"
+      - "scripts/recovery_state.py"
+      - "scripts/test_literature_recovery.py"
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: epw-recovery-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  reconcile:
+    if: >-
+      github.repository == 'captian-feng/exercise-physiology-watch' &&
+      github.event.repository.private == false &&
+      (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/maintenance/literature-recovery-v2')
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          ref: ${{ github.ref }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Run offline tests
+        run: python -m unittest discover -s scripts -p 'test_literature_recovery.py' -v
+      - name: Restore recovery dates and fingerprints
+        uses: actions/cache/restore@v4
+        continue-on-error: true
+        with:
+          path: ${{ runner.temp }}/epw-window.json
+          key: epw-v2-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            epw-v2-${{ github.ref_name }}-
+      - name: Audit metadata and report gaps
+        env:
+          OPENALEX_API_KEY: ${{ github.ref == 'refs/heads/main' && secrets.OPENALEX_API_KEY || '' }}
+          OFFICIAL_RESULT: ${{ github.event.workflow_run.conclusion }}
+        run: python -u scripts/literature_recovery.py
+      - name: Check free cache headroom
+        if: always()
+        id: headroom
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/recovery_state.py
+      - name: Save bounded checkpoint
+        if: always() && steps.headroom.outputs.save == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/epw-window.json
+          key: epw-v2-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Clear disposable checkpoint copy
+        if: success() && steps.headroom.outputs.save == 'true'
+        run: mv "$RUNNER_TEMP/epw-window.json" "$RUNNER_TEMP/epw-before-readback.json"
+      - name: Verify saved checkpoint
+        if: success() && steps.headroom.outputs.save == 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/epw-window.json
+          key: epw-v2-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+          fail-on-cache-miss: true
+      - name: Check recovered bytes
+        if: success() && steps.headroom.outputs.save == 'true'
+        run: cmp "$RUNNER_TEMP/epw-next.json" "$RUNNER_TEMP/epw-window.json"
+      - name: Verify repository files
+        if: always()
+        run: git diff --exit-code

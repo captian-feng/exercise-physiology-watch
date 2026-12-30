@@ -31,6 +31,10 @@
 
 协调者在仓库外保存增量台账和回执。命令、状态判读及旧任务迁移见[当前任务](.ai/CURRENT_TASK.md)。
 
+### 备用检索与历史补漏
+
+官方采集结束后，[独立核验流程](https://github.com/captian-feng/exercise-physiology-watch/actions/workflows/literature-recovery.yml) 按期刊检查异常，用 OpenAlex 免费额度、Crossref 和 PubMed 回查。未配置 OpenAlex 密钥时保留公开来源。新增线索只显示在核验摘要和日志，不进入自动翻译、数据库或网页。[配置密钥、预算和告警说明](docs/literature-recovery.md)
+
 ## 维护者可调整的配置
 
 | 目标 | 位置 |
