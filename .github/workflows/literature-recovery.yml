@@ -1,0 +1,56 @@
+name: Literature recovery and alerts
+on:
+  workflow_run:
+    workflows: ["Daily journal watch"]
+    branches: [main]
+    types: [completed]
+  schedule:
+    - cron: "15 14 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, maintenance/literature-recovery-v2]
+    paths:
+      - ".github/workflows/literature-recovery.yml"
+      - "scripts/literature_recovery.py"
+      - "scripts/recovery_sources.py"
+      - "scripts/recovery_state.py"
+      - "scripts/test_literature_recovery.py"
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: epw-recovery-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  reconcile:
+    if: >-
+      github.repository == 'captian-feng/exercise-physiology-watch' &&
+      github.event.repository.private == false &&
+      (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/maintenance/literature-recovery-v2')
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          ref: ${{ github.ref }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Run offline tests
+        run: python -m unittest discover -s scripts -p 'test_literature_recovery.py' -v
+      - name: Recover prior coverage from this workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/recovery_state.py
+      - name: Audit metadata and report gaps
+        env:
+          OPENALEX_API_KEY: ${{ github.ref == 'refs/heads/main' && secrets.OPENALEX_API_KEY || '' }}
+          OFFICIAL_RESULT: ${{ github.event.workflow_run.conclusion }}
+        run: python -u scripts/literature_recovery.py
+      - name: Verify repository files
+        if: always()
+        run: git diff --exit-code
