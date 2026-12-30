@@ -1,5 +1,6 @@
 """Supplement official collection only. Write no catalog, queue, site or repository files."""
 from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, date, timedelta, timezone
 import html
 import json
@@ -90,53 +91,63 @@ def load_journals():
 
 def coverage(topics, history, affected, today, previous, oa, deadline):
     # Roll overlapping ranges. On failure replay the entire unclosed window, including page 1.
-    sources = {"OpenAlex":oa.rows,"Crossref":crossref,"PubMed":pubmed}
+    sources = {"PubMed":pubmed,"Crossref":crossref,"OpenAlex":oa.rows}
     retry = dict(previous.get("retry", {}))
     scans, rows = {}, []
-    blocked = set()
-    for name, issns in sorted(topics.items(), key=lambda t:(t[0] not in affected,t[0])):
-        for src in ("PubMed","Crossref","OpenAlex"):
-            key = src+"|"+name
-            if src != "OpenAlex" and name not in affected and key not in retry and oa._key:
-                continue
-            if src == "OpenAlex" and oa.stop == "key_missing":
-                continue
-            start = today - (44 if name in affected else 29)*DAY
-            if key in retry:
-                start = min(start,date.fromisoformat(retry[key]))
-            if previous.get("day") and today-date.fromisoformat(previous["day"]) > 25*DAY:
-                start = min(start, date.fromisoformat(previous["day"])-7*DAY)
-            end = min(today,start+59*DAY)
-            reason = ""
-            raw = 0
-            try:
+    # Source hosts run independently. All pages on each host stay serial.
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        work = [pool.submit(scan_host,src,fn,topics,affected,today,previous,deadline)
+                for src,fn in sources.items() if src!="OpenAlex" or oa.stop!="key_missing"]
+        for job in work:
+            states, records = job.result()
+            scans.update(states)
+            rows.extend(records)
+            for key, item in states.items():
+                if item["error"] == "catching_up":
+                    retry[key] = str(date.fromisoformat(item["end"])+DAY)
+                elif item["error"]:
+                    retry[key] = item["start"]
+                else:
+                    retry.pop(key,None)
+    return scans,rows,retry
+
+
+def scan_host(src,get_rows,topics,affected,today,previous,deadline):
+    scans, rows, blocked = {}, [], False
+    retry = previous.get("retry", {})
+    for name, issns in sorted(topics.items(),key=lambda t:(t[0] not in affected,t[0])):
+        key = src+"|"+name
+        start = today - (44 if name in affected else 29)*DAY
+        if key in retry:
+            start = min(start,date.fromisoformat(retry[key]))
+        if previous.get("day") and today-date.fromisoformat(previous["day"]) > 25*DAY:
+            start = min(start, date.fromisoformat(previous["day"])-7*DAY)
+        end = min(today,start+59*DAY)
+        reason = ""
+        raw = 0
+        try:
+            if time.monotonic() > deadline:
+                raise Stop("time_limit")
+            if blocked:
+                raise Stop("host_paused")
+            for r in get_rows(issns, start.isoformat(), end.isoformat()):
+                raw += 1
+                if r["title"] and (r["doi"] or r["pmid"]):
+                    rows.append({**r,"journal":name,"source":src})
+                else:
+                    reason = "invalid_record"
                 if time.monotonic() > deadline:
                     raise Stop("time_limit")
-                if src in blocked:
-                    raise Stop("host_paused")
-                for r in sources[src](issns, start.isoformat(), end.isoformat()):
-                    raw += 1
-                    if r["title"] and (r["doi"] or r["pmid"]):
-                        rows.append({**r,"journal":name,"source":src})
-                    else:
-                        reason = "invalid_record"
-                    if time.monotonic() > deadline:
-                        raise Stop("time_limit")
-            except Stop as e:
-                reason = str(e)
-                if reason in {"http_429","http_401","http_403"}:
-                    blocked.add(src)
-            except Exception:
-                reason = "invalid_response"
-            if reason:
-                retry[key] = start.isoformat()
-            elif end < today:
-                retry[key] = (end+DAY).isoformat()
-                reason = "catching_up"
-            else:
-                retry.pop(key,None)
-            scans[key] = dict(start=str(start),end=str(end),count=raw,error=reason)
-    return scans,rows,retry
+        except Stop as e:
+            reason = str(e)
+            if reason in {"http_429","http_401","http_403"}:
+                blocked = True
+        except Exception:
+            reason = "invalid_response"
+        if not reason and end < today:
+            reason = "catching_up"
+        scans[key] = dict(start=str(start),end=str(end),count=raw,error=reason)
+    return scans,rows
 
 
 def filter_rows(rows, references, history, previous, today):
@@ -159,7 +170,7 @@ def filter_rows(rows, references, history, previous, today):
         if (strong or hs) and not conflict:
             counts["known"] += 1
             continue
-        if not conflict and not relevance_tier(r):
+        if not relevance_tier(r):
             counts["screened"] += 1
             continue
         s,w = ledger.match(matches,ident)
@@ -236,6 +247,9 @@ def main():
     out += ["","### 逐刊核验","","期刊 | 原始来源 | 备用来源（条数或原因）","---|---|---"]
     for name in journals:
         status = "降级" if name in current or "全部重点刊" in current else "未见异常"
+        if not any(not v["error"] for k,v in scans.items() if k.endswith("|"+name)):
+            status += " · 备用未覆盖"
+            issues.add("journal_without_backup")
         values = [k.split("|")[0]+" "+str(v["error"] or v["count"]) for k,v in scans.items() if k.endswith("|"+name)]
         out.append(f"{safe(name)} | {status} | {', '.join(values) or '未运行'}")
     out += ["","### 待核线索（最多展示前 150 条，完整条目见日志 EPW_ROW）",""]

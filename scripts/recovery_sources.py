@@ -1,5 +1,6 @@
 """Fixed-host metadata clients. No payment, translation, publishing or full-text calls."""
-from datetime import date
+from datetime import date, timedelta
+import html
 from decimal import Decimal, InvalidOperation
 import json
 import os
@@ -146,16 +147,31 @@ class OpenAlex:
 
 
 def paper(d, p, title, day="", kind=""):
-    return dict(doi=doi(d), pmid=pmid(p), title=clean(title), date=clean(day), type=clean(kind))
+    return dict(doi=doi(d), pmid=pmid(p), title=clean(re.sub(r"<[^>]{1,100}>", "", html.unescape(title or ""))), date=clean(day), type=clean(kind))
 
 
-def crossref(issns, start, end):
+def crossref(issns, start, end, depth=0):
+    # Some Crossref pages are shorter than total-results. Never skip those offsets.
+    try:
+        page = list(_crossref_range(issns, start, end))
+    except Stop as exc:
+        if str(exc) not in {"incomplete_page", "pagination_limit"} or start == end or depth >= 4:
+            raise
+        a, b = date.fromisoformat(start), date.fromisoformat(end)
+        mid = a + timedelta(days=(b-a).days // 2)
+        yield from crossref(issns, start, mid.isoformat(), depth+1)
+        yield from crossref(issns, (mid+timedelta(days=1)).isoformat(), end, depth+1)
+    else:
+        yield from page
+
+
+def _crossref_range(issns, start, end):
     # Repeated ISSN filters are OR'd. Only electronic publication dates are requested.
     filters = [*("issn:"+i for i in issns), "from-online-pub-date:"+start, "until-online-pub-date:"+end]
     n = 0
-    for offset in range(0, 1200, 100):
+    for offset in range(0, 1500, 500):
         time.sleep(1.15)
-        data = request(CR, {"filter": ",".join(filters), "rows":100, "offset":offset,
+        data = request(CR, {"filter": ",".join(filters), "rows":500, "offset":offset,
                             "select":"DOI,ISSN,title,published-online,type"})[0]["message"]
         for r in data["items"]:
             if not set(r.get("ISSN") or []).intersection(issns):
@@ -166,7 +182,7 @@ def crossref(issns, start, end):
             yield paper(r.get("DOI"), "", (r.get("title") or [""])[0], day, r.get("type"))
         if n >= int(data["total-results"]):
             return
-        if len(data["items"]) < 100:
+        if len(data["items"]) < 500:
             raise Stop("incomplete_page")
     raise Stop("pagination_limit")
 

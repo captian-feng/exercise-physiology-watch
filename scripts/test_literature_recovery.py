@@ -87,6 +87,13 @@ class FreeOnly(unittest.TestCase):
 
 
 class Recovery(unittest.TestCase):
+    def test_short_page_split(self):
+        with patch.object(src,"_crossref_range",side_effect=[src.Stop("incomplete_page"),[1],[2]]) as get:
+            self.assertEqual(list(src.crossref(["x"],"2026-12-01","2026-12-30")),[1,2])
+            self.assertEqual(get.call_args_list[1].args[2],"2026-12-15")
+            self.assertEqual(get.call_args_list[2].args[1],"2026-12-16")
+        self.assertEqual(src.paper("","","<i>Training</i> &amp; recovery")["title"],"Training & recovery")
+
     def test_state(self):
         c={"day":"2026-12-30","seen":{"x":"2026-12-29"},"retry":{"OpenAlex|J":"2026-12-01"}}
         self.assertEqual(state.decode("time "+state.encode(c)),c)
